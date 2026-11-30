@@ -1,10 +1,6 @@
 {
  "bandeiras": [
   {
-   "mes": "2024-12",
-   "bandeira": "Verde"
-  },
-  {
    "mes": "2025-01",
    "bandeira": "Verde"
   },
@@ -95,6 +91,11 @@
   {
    "mes": "2026-11",
    "bandeira": "Verde"
+  },
+  {
+   "mes": "2026-12",
+   "bandeira": "Verde",
+   "anunciada": true
   }
  ],
  "adicional_100kwh": {
@@ -685,5 +686,6 @@
    "vigencia": "2026-01-25",
    "kwh_sem_impostos": 0.78947
   }
- ]
+ ],
+ "tarifas_coletadas_em": "2026-11-19"
 }

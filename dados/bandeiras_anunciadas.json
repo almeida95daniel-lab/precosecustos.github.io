@@ -1,9 +1,11 @@
 {
   "nota": "Bandeiras anunciadas pela ANEEL que ainda não estão nos dados abertos. O robô usa este registro só até o dado oficial chegar.",
   "meses": {
-    "2026-11": "Verde"
+    "2026-11": "Verde",
+    "2026-12": "Verde"
   },
   "fontes": {
-    "2026-11": "Anúncio da ANEEL em 30/10/2026"
+    "2026-11": "Anúncio da ANEEL em 30/10/2026",
+    "2026-12": "Anúncio da ANEEL em 27/11/2026 (Agência Brasil, 27-28/11/2026)"
   }
 }

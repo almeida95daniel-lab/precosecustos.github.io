@@ -158,6 +158,14 @@
           "contextos": [
             "luz"
           ]
+        },
+        {
+          "nome": "Temporizador de tomada",
+          "busca": "temporizador de tomada digital",
+          "por_que": "desliga o pisca-pisca sozinho de madrugada e evita gasto à toa",
+          "contextos": [
+            "luz"
+          ]
         }
       ]
     },
@@ -222,6 +230,21 @@
           "nome": "Guarda-sol e cadeira de praia",
           "busca": "kit guarda sol cadeira praia",
           "por_que": "alugar na praia todo dia sai mais caro que comprar"
+        }
+      ]
+    },
+    {
+      "nome": "Verão de moto",
+      "de": "12-01",
+      "ate": "02-28",
+      "contextos": [
+        "moto"
+      ],
+      "itens": [
+        {
+          "nome": "Lubrificante de corrente para moto",
+          "busca": "lubrificante corrente moto",
+          "por_que": "corrente limpa e lubrificada dura mais e evita troca antes da hora"
         }
       ]
     },

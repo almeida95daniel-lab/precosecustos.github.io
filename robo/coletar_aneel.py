@@ -3,6 +3,7 @@
 Fonte: portal de dados abertos da ANEEL (CKAN) — https://dadosabertos.aneel.gov.br
 É um módulo opcional: se falhar, o site é gerado sem a seção de energia.
 """
+from datetime import date
 import json
 import sys
 from urllib.parse import quote
@@ -176,6 +177,7 @@ def main():
         tarifas = coletar_tarifas()
         if tarifas:
             saida["tarifas"] = tarifas
+            saida["tarifas_coletadas_em"] = date.today().isoformat()
             print(f"[ANEEL] tarifas de {len(tarifas)} distribuidoras")
     except Exception as e:
         print(f"::warning::[ANEEL] tarifas indisponíveis (mantidas as da última coleta): {e}")

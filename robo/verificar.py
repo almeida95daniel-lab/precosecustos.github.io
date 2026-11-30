@@ -62,8 +62,12 @@ aneel = ler_json(DADOS / "aneel.json") or {}
 band = (aneel.get("bandeiras") or [{}])[-1].get("mes")
 item("ANEEL: bandeira tarifária", band, (band or "") >= (mes_atual if HOJE.day >= 8 else mes_passado),
      "bandeira do mês a partir do dia 8")
-item("ANEEL: tarifas das distribuidoras", f"{len(aneel.get('tarifas', []) or [])} distribuidoras",
-     len(aneel.get("tarifas", []) or []) >= 50, "pelo menos 50 distribuidoras")
+n_tar = len(aneel.get("tarifas", []) or [])
+tar_em = aneel.get("tarifas_coletadas_em")
+# As tarifas mudam pouco (reajustes anuais), mas uma coleta parada há mais de 45 dias perde reajustes.
+item("ANEEL: tarifas das distribuidoras", f"{n_tar} distribuidoras" + (f" (coleta de {tar_em})" if tar_em else ""),
+     n_tar >= 50 and (not tar_em or dias_desde(tar_em) <= 45),
+     "pelo menos 50 distribuidoras, coletadas nos últimos 45 dias (o portal de dados abertos da ANEEL pode estar fora do ar)")
 
 problemas = [i for i in itens if not i["ok"]]
 salvar_json(DADOS / "saude.json", {"verificado": HOJE.isoformat(), "itens": itens})
