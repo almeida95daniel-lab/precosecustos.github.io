@@ -24,9 +24,16 @@ sys.path.insert(0, str(__import__("pathlib").Path(__file__).parent))
 from comum import (CONFIG, DADOS, baixar, ler_json, normalizar, numero, produto_de,
                    salvar_json, titulo, uf_de)
 
-PAGINA = ("https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/"
-          "levantamento-de-precos-de-combustiveis-ultimas-semanas-pesquisadas")
-BASE = "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/arquivos-lpc"
+# Em dez/2026 a ANP mudou a página e os arquivos de ".../precos/" para ".../arquivos-precos/".
+# A lista tem o endereço atual primeiro e os antigos como reserva.
+_RAIZ = "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia"
+_NOME_PAGINA = "levantamento-de-precos-de-combustiveis-ultimas-semanas-pesquisadas"
+PAGINAS = [f"{_RAIZ}/arquivos-precos/{_NOME_PAGINA}", f"{_RAIZ}/precos/{_NOME_PAGINA}"]
+PAGINA = PAGINAS[0]
+# Páginas "índice" onde procurar o link novo se todos os endereços acima mudarem de novo.
+INDICES = [f"{_RAIZ}/precos", f"{_RAIZ}/arquivos-precos", _RAIZ]
+BASES = [f"{_RAIZ}/arquivos-precos/arquivos-lpc", f"{_RAIZ}/precos/arquivos-lpc"]
+BASE = BASES[0]
 PASTA = DADOS / "anp"
 # A ANP já usou "2026-10-04_2026-10-10" e "2026_10_11-2026_10_17": aceita qualquer separador.
 RE_SEMANA = re.compile(r"(\d{4})[-_.](\d{1,2})[-_.](\d{1,2})[-_.](\d{4})[-_.](\d{1,2})[-_.](\d{1,2})\.xlsx", re.I)
@@ -58,11 +65,45 @@ def semana_do_nome(url):
     return a, b
 
 
+def baixar_pagina_lista():
+    """Baixa a página com a lista das semanas. Tenta os endereços conhecidos e, se todos
+    sumirem (404), procura o link novo nas páginas-índice da ANP."""
+    erros = []
+    for url in PAGINAS:
+        try:
+            html = baixar(url).decode("utf-8", "ignore")
+            if "lpc_" in html:
+                if url != PAGINAS[0]:
+                    print(f"[ANP] lista lida no endereço de reserva {url}")
+                return html
+            erros.append(f"{url}: sem links de planilha")
+        except Exception as e:
+            erros.append(f"{url}: {type(e).__name__}")
+    for indice in INDICES:
+        try:
+            html = baixar(indice, tentativas=1, timeout=30).decode("utf-8", "ignore")
+        except Exception:
+            continue
+        for link in dict.fromkeys(re.findall(r'href\s*=\s*["\']([^"\']*%s[^"\'#?]*)' % _NOME_PAGINA, html)):
+            if link.startswith("/"):
+                link = "https://www.gov.br" + link
+            if link in PAGINAS:
+                continue
+            try:
+                pagina = baixar(link, tentativas=1).decode("utf-8", "ignore")
+            except Exception:
+                continue
+            if "lpc_" in pagina:
+                print(f"::warning::[ANP] a página da lista mudou de endereço para {link}; atualize PAGINAS em coletar_anp.py")
+                return pagina
+    raise RuntimeError("; ".join(erros))
+
+
 def descobrir_semanas():
     """Devolve {(inicio, fim): {"resumo": url, "revendas": url}} das semanas publicadas."""
     semanas = {}
     try:
-        html = baixar(PAGINA).decode("utf-8", "ignore")
+        html = baixar_pagina_lista()
         for tipo in ("resumo_semanal_lpc", "revendas_lpc"):
             padrao = re.compile(r"""(?:href\s*=\s*["'])?((?:https?:)?//?[^\s"'<>]*%s_[^\s"'<>]+?\.xlsx)""" % tipo, re.I)
             for url in padrao.findall(html):
@@ -74,7 +115,7 @@ def descobrir_semanas():
                 if s:
                     semanas.setdefault(s, {})["resumo" if tipo.startswith("resumo") else "revendas"] = url
     except Exception as e:
-        print(f"[ANP] página de listagem indisponível ({e}); vou tentar adivinhar os endereços.")
+        print(f"::warning::[ANP] página de listagem indisponível ({e}); vou tentar adivinhar os endereços.")
 
     # A semana da ANP vai de domingo a sábado. Além dos links da página (que às vezes
     # demora a ser atualizada), testa o endereço padrão das semanas mais recentes.
@@ -89,10 +130,11 @@ def descobrir_semanas():
             continue
         nomes = [f"{ini:%Y_%m_%d}-{fim:%Y_%m_%d}.xlsx", f"{ini:%Y-%m-%d}_{fim:%Y-%m-%d}.xlsx"]
         if k < 2:  # semanas mais novas: a ANP às vezes troca o separador; testa variações
-            nomes += [f"{ini:%Y-%m-%d}-{fim:%Y-%m-%d}.xlsx", f"{ini:%Y_%m_%d}_{fim:%Y_%m_%d}.xlsx"]
+            nomes += [f"{ini:%Y-%m-%d}-{fim:%Y-%m-%d}.xlsx", f"{ini:%Y_%m_%d}_{fim:%Y_%m_%d}.xlsx",
+                      f"{ini:%Y_%m_%d}_{fim:%Y-%m-%d}.xlsx"]
         semanas[(ini, fim)] = {
-            "resumo": [f"{BASE}/{fim.year}/resumo_semanal_lpc_{n}" for n in nomes],
-            "revendas": [f"{BASE}/{fim.year}/revendas_lpc_{n}" for n in nomes],
+            "resumo": [f"{b}/{fim.year}/resumo_semanal_lpc_{n}" for b in BASES for n in nomes],
+            "revendas": [f"{b}/{fim.year}/revendas_lpc_{n}" for b in BASES for n in nomes],
             "adivinhado": True,
         }
     print(f"[ANP] semanas na página: {len(achadas)} (mais recente {mais_nova}); testando também {sum(1 for v in semanas.values() if v.get('adivinhado'))} endereços prováveis")

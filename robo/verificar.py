@@ -33,8 +33,8 @@ def item(nome, valor, ok, regra):
 
 
 anp = ler_json(DADOS / "anp" / "ultima.json") or {}
-item("ANP: pesquisa semanal de combustíveis", anp.get("semana_fim"), dias_desde(anp.get("semana_fim")) <= 13,
-     "semana encerrada há no máximo 13 dias (a ANP publica toda sexta)")
+item("ANP: pesquisa semanal de combustíveis", anp.get("semana_fim"), dias_desde(anp.get("semana_fim")) <= 10,
+     "semana encerrada há no máximo 10 dias (a ANP publica toda sexta a semana que termina no sábado)")
 rev = ler_json(DADOS / "anp" / "revendas.json") or {}
 item("ANP: preços por posto", rev.get("semana_fim"), rev.get("semana_fim") == anp.get("semana_fim"),
      "mesma semana da pesquisa")

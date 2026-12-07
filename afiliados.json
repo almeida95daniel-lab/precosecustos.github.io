@@ -135,9 +135,9 @@
       ],
       "itens": [
         {
-          "nome": "Kindle (presente que dura)",
-          "busca": "kindle",
-          "por_que": "livros digitais costumam custar menos que os impressos",
+          "nome": "Cofrinho digital que conta moedas",
+          "busca": "cofrinho digital contador de moedas",
+          "por_que": "presente que ajuda a criar o hábito de guardar dinheiro",
           "contextos": [
             "dinheiro"
           ]
@@ -188,6 +188,22 @@
           "busca": "ar condicionado inverter",
           "por_que": "para quem usa muitas horas por dia, o inverter gasta menos energia",
           "ml": "ar condicionado inverter"
+        }
+      ]
+    },
+    {
+      "nome": "Começo de ano (IPVA)",
+      "de": "01-01",
+      "ate": "03-31",
+      "contextos": [
+        "carro"
+      ],
+      "itens": [
+        {
+          "nome": "Scanner OBD2 Bluetooth",
+          "busca": "scanner obd2 bluetooth",
+          "por_que": "ajuda a evitar oficina por defeito simples",
+          "ml": "scanner obd2 bluetooth"
         }
       ]
     },
@@ -265,22 +281,6 @@
           "nome": "Mochila escolar",
           "busca": "mochila escolar",
           "por_que": "uma boa mochila dura mais de um ano"
-        }
-      ]
-    },
-    {
-      "nome": "Começo de ano (IPVA)",
-      "de": "01-01",
-      "ate": "03-31",
-      "contextos": [
-        "carro"
-      ],
-      "itens": [
-        {
-          "nome": "Scanner OBD2 Bluetooth",
-          "busca": "scanner obd2 bluetooth",
-          "por_que": "ajuda a evitar oficina por defeito simples",
-          "ml": "scanner obd2 bluetooth"
         }
       ]
     },

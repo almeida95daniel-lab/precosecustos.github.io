@@ -24,7 +24,7 @@
   </tbody>
 </table>
 </div>
-<p class="nota">Cotações de {{ usd.data|data_br }}. Fonte: {{ usd.fonte }}{% for m in moedas if m.fonte != usd.fonte %}{% if loop.first %}; algumas moedas pelo Banco Central Europeu{% endif %}{% endfor %}.</p>
+<p class="nota">Cotações de {{ usd.data|data_br }}. Fonte: {{ usd.fonte }}{% for m in moedas if m.fonte != usd.fonte %}{% if loop.first %}; algumas moedas por outras fontes, indicadas na página de cada uma{% endif %}{% endfor %}.</p>
 
 <section class="calc" aria-labelledby="conv-t">
   <h2 id="conv-t" style="margin-top:0">Conversor de moedas</h2>
