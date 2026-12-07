@@ -24,15 +24,15 @@ sys.path.insert(0, str(__import__("pathlib").Path(__file__).parent))
 from comum import (CONFIG, DADOS, baixar, ler_json, normalizar, numero, produto_de,
                    salvar_json, titulo, uf_de)
 
-# Em dez/2026 a ANP mudou a página e os arquivos de ".../precos/" para ".../arquivos-precos/".
-# A lista tem o endereço atual primeiro e os antigos como reserva.
+# No começo de dez/2026 a página ".../precos/..." passou dias dando 404 enquanto uma cópia
+# em ".../arquivos-precos/..." aparecia nas buscas. Tenta os dois (o que funcionou por último primeiro).
 _RAIZ = "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia"
 _NOME_PAGINA = "levantamento-de-precos-de-combustiveis-ultimas-semanas-pesquisadas"
-PAGINAS = [f"{_RAIZ}/arquivos-precos/{_NOME_PAGINA}", f"{_RAIZ}/precos/{_NOME_PAGINA}"]
+PAGINAS = [f"{_RAIZ}/precos/{_NOME_PAGINA}", f"{_RAIZ}/arquivos-precos/{_NOME_PAGINA}"]
 PAGINA = PAGINAS[0]
 # Páginas "índice" onde procurar o link novo se todos os endereços acima mudarem de novo.
 INDICES = [f"{_RAIZ}/precos", f"{_RAIZ}/arquivos-precos", _RAIZ]
-BASES = [f"{_RAIZ}/arquivos-precos/arquivos-lpc", f"{_RAIZ}/precos/arquivos-lpc"]
+BASES = [f"{_RAIZ}/precos/arquivos-lpc", f"{_RAIZ}/arquivos-precos/arquivos-lpc"]
 BASE = BASES[0]
 PASTA = DADOS / "anp"
 # A ANP já usou "2026-10-04_2026-10-10" e "2026_10_11-2026_10_17": aceita qualquer separador.
