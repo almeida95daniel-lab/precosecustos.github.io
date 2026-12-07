@@ -118,8 +118,8 @@
   },
   {
    "distribuidora": "CEDRAP",
-   "vigencia": "2026-01-01",
-   "kwh_sem_impostos": 1.09084
+   "vigencia": "2026-11-30",
+   "kwh_sem_impostos": 1.21912
   },
   {
    "distribuidora": "CEDRI",
@@ -128,8 +128,8 @@
   },
   {
    "distribuidora": "CEEE-D",
-   "vigencia": "2026-01-01",
-   "kwh_sem_impostos": 0.822
+   "vigencia": "2026-11-22",
+   "kwh_sem_impostos": 1.00431
   },
   {
    "distribuidora": "CEGERO",
@@ -168,8 +168,8 @@
   },
   {
    "distribuidora": "CERAL ANITÁPOLIS",
-   "vigencia": "2026-01-01",
-   "kwh_sem_impostos": 1.0019
+   "vigencia": "2026-11-30",
+   "kwh_sem_impostos": 0.89356
   },
   {
    "distribuidora": "CERAL ARARUAMA",
@@ -233,8 +233,8 @@
   },
   {
    "distribuidora": "CERIM",
-   "vigencia": "2026-01-01",
-   "kwh_sem_impostos": 0.88226
+   "vigencia": "2026-11-30",
+   "kwh_sem_impostos": 0.93006
   },
   {
    "distribuidora": "CERIPa",
@@ -248,8 +248,8 @@
   },
   {
    "distribuidora": "CERMC",
-   "vigencia": "2026-01-01",
-   "kwh_sem_impostos": 0.96908
+   "vigencia": "2026-11-30",
+   "kwh_sem_impostos": 1.01101
   },
   {
    "distribuidora": "CERMISSÕES",
@@ -323,8 +323,8 @@
   },
   {
    "distribuidora": "CETRIL",
-   "vigencia": "2026-01-01",
-   "kwh_sem_impostos": 0.90998
+   "vigencia": "2026-11-30",
+   "kwh_sem_impostos": 0.95939
   },
   {
    "distribuidora": "CFLO",
@@ -333,8 +333,8 @@
   },
   {
    "distribuidora": "CHESP",
-   "vigencia": "2026-01-01",
-   "kwh_sem_impostos": 0.81975
+   "vigencia": "2026-11-22",
+   "kwh_sem_impostos": 0.78246
   },
   {
    "distribuidora": "CNEE",
@@ -478,8 +478,8 @@
   },
   {
    "distribuidora": "DMED",
-   "vigencia": "2026-01-01",
-   "kwh_sem_impostos": 0.61757
+   "vigencia": "2026-11-22",
+   "kwh_sem_impostos": 0.70388
   },
   {
    "distribuidora": "EAC",
@@ -598,8 +598,8 @@
   },
   {
    "distribuidora": "EQUATORIAL PI",
-   "vigencia": "2026-01-01",
-   "kwh_sem_impostos": 0.94669
+   "vigencia": "2026-12-02",
+   "kwh_sem_impostos": 1.00533
   },
   {
    "distribuidora": "ERO",
@@ -687,5 +687,5 @@
    "kwh_sem_impostos": 0.78947
   }
  ],
- "tarifas_coletadas_em": "2026-11-19"
+ "tarifas_coletadas_em": "2026-12-07"
 }
