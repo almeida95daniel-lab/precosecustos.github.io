@@ -178,6 +178,11 @@
       ],
       "itens": [
         {
+          "nome": "Tomada inteligente com medidor de consumo",
+          "busca": "tomada inteligente medidor de consumo",
+          "por_que": "mostra quanto o ar-condicionado, a geladeira ou o ventilador gastam de verdade, para cortar o desperdício no calor"
+        },
+        {
           "nome": "Ventilador de teto",
           "busca": "ventilador de teto",
           "por_que": "refresca gastando uma fração do que gasta um ar-condicionado",

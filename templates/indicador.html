@@ -1,11 +1,11 @@
 {% extends "base.html" %}
 {% import "_macros.html" as mc %}
 {% if ind == "selic" %}
-  {% set nome, valor, unidade, data = "Selic", bcb.selic.valor, "% ao ano", bcb.selic.data %}
+  {% set nome, valor, unidade, data = "Selic", bcb.selic.valor, "ao ano", bcb.selic.data %}
 {% elif ind == "cdi" %}
-  {% set nome, valor, unidade, data = "CDI", bcb.cdi.valor, "% ao ano", bcb.cdi.data %}
+  {% set nome, valor, unidade, data = "CDI", bcb.cdi.valor, "ao ano", bcb.cdi.data %}
 {% else %}
-  {% set nome, valor, unidade, data = "IPCA", bcb.ipca12.valor, "% em 12 meses", bcb.ipca12.data %}
+  {% set nome, valor, unidade, data = "IPCA", bcb.ipca12.valor, "em 12 meses", bcb.ipca12.data %}
 {% endif %}
 {% block titulo %}{% if ind == "ipca" %}Inflação hoje: IPCA de {{ valor|num(2) }}% em 12 meses{% else %}{{ nome }} hoje: {{ valor|num(2) }}% ao ano{% endif %} | {{ cfg.nome_site }}{% endblock %}
 {% block descricao %}{% if ind == "ipca" %}IPCA acumulado em 12 meses, inflação do mês e do ano, com gráfico e calculadora de correção de valores.{% else %}Taxa {{ nome }} atual ({{ valor|num(2) }}% ao ano), histórico e o que ela muda nos seus investimentos e empréstimos.{% endif %} Dados do Banco Central.{% endblock %}
@@ -26,7 +26,7 @@
   <div class="placa-linha">
     <span class="placa-nome">{{ nome }}</span>
     <span class="placa-preco">{{ valor|num(2) }}<small style="vertical-align:baseline;margin-left:4px">%</small></span>
-    <span class="placa-sub">{{ unidade }}, dado de {{ data|data_br }}</span>
+    <span class="placa-sub">{{ unidade }}, {% if ind == "ipca" %}até {{ data|data_br("mes") }}{% else %}dado de {{ data|data_br }}{% endif %}</span>
   </div>
   {% if ind == "ipca" and bcb.ipca_mes %}
   <div class="placa-linha">
