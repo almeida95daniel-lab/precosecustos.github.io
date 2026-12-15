@@ -8,6 +8,11 @@ on:
     - cron: "47 0 * * 2-6"
     - cron: "17 2,10,14,18,22 * * 0,6"
   workflow_dispatch:   # botão "Run workflow" para rodar na hora
+    inputs:
+      relogio:
+        description: "Disparado pelo relógio do robô (publica só se algo mudou)"
+        required: false
+        default: "false"
   push:
     branches: [main]
     paths-ignore: ["dados/**"]
@@ -18,6 +23,7 @@ permissions:
   pages: write
   id-token: write
   deployments: read
+  actions: write
 
 concurrency:
   group: atualizar
@@ -91,6 +97,17 @@ jobs:
           fi
           rm -f alerta.md
 
+      - name: Manter o relógio do robô andando
+        env:
+          GH_TOKEN: ${{ github.token }}
+        continue-on-error: true
+        run: |
+          rodando=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/relogio.yml/runs?per_page=5" -q '[.workflow_runs[] | select(.status != "completed")] | length' 2>/dev/null || echo 1)
+          if [ "$rodando" = "0" ]; then
+            echo "::warning::O relógio do robô estava parado; religando."
+            gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/relogio.yml/dispatches" -f ref=main || true
+          fi
+
       - name: Impressão digital do conteúdo (dados + código do site)
         id: hash
         run: |
@@ -116,7 +133,7 @@ jobs:
       - name: Decidir se precisa publicar
         id: mudou
         run: |
-          if [ "${{ github.event_name }}" != "schedule" ] || [ "${{ steps.ja.outputs.cache-hit }}" != "true" ]; then
+          if [ "${{ github.event_name }}" != "schedule" ] && [ "${{ inputs.relogio }}" != "true" ] || [ "${{ steps.ja.outputs.cache-hit }}" != "true" ]; then
             echo "publicar=true" >> $GITHUB_OUTPUT
           else
             echo "Nada mudou desde a última publicação. Site mantido como está."
