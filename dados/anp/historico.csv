@@ -54644,3 +54644,2524 @@ semana_fim,nivel,uf,municipio,produto,postos,medio,minimo,maximo
 2026-12-12,municipio,TO,Porto Nacional,gasolina,8,6.63,6.48,6.99
 2026-12-12,municipio,TO,Porto Nacional,gasolina_aditivada,5,6.99,6.48,7.29
 2026-12-12,municipio,TO,Porto Nacional,glp,7,132.14,130.0,140.0
+2026-12-19,brasil,,,diesel,1726,6.8,5.75,8.89
+2026-12-19,brasil,,,diesel_s10,2950,7.05,5.79,9.19
+2026-12-19,brasil,,,etanol,3661,4.38,3.59,6.6
+2026-12-19,brasil,,,gasolina,4289,6.45,5.19,8.99
+2026-12-19,brasil,,,gasolina_aditivada,3312,6.65,5.39,8.99
+2026-12-19,brasil,,,glp,3134,116.06,79.99,161.0
+2026-12-19,brasil,,,gnv,318,4.84,3.99,6.55
+2026-12-19,estado,AC,,diesel,10,7.92,7.54,8.75
+2026-12-19,estado,AC,,diesel_s10,7,8.0,7.79,8.19
+2026-12-19,estado,AC,,etanol,12,4.88,4.58,6.6
+2026-12-19,estado,AC,,gasolina,15,7.37,6.99,8.26
+2026-12-19,estado,AC,,gasolina_aditivada,15,7.38,7.09,8.39
+2026-12-19,estado,AC,,glp,28,127.65,115.0,140.0
+2026-12-19,estado,AL,,diesel,8,7.4,7.19,7.99
+2026-12-19,estado,AL,,diesel_s10,28,7.19,6.98,8.09
+2026-12-19,estado,AL,,etanol,49,4.86,4.69,5.98
+2026-12-19,estado,AL,,gasolina,59,6.46,6.22,7.67
+2026-12-19,estado,AL,,gasolina_aditivada,39,6.72,6.22,8.04
+2026-12-19,estado,AL,,glp,48,107.72,87.99,120.0
+2026-12-19,estado,AL,,gnv,12,4.39,4.39,4.94
+2026-12-19,estado,AM,,diesel,9,6.84,6.59,7.89
+2026-12-19,estado,AM,,diesel_s10,35,7.03,6.59,8.99
+2026-12-19,estado,AM,,etanol,31,4.64,4.39,5.1
+2026-12-19,estado,AM,,gasolina,54,6.45,5.97,8.99
+2026-12-19,estado,AM,,gasolina_aditivada,48,6.55,6.05,8.99
+2026-12-19,estado,AM,,glp,78,132.43,118.0,150.0
+2026-12-19,estado,AP,,diesel_s10,6,7.4,7.05,7.69
+2026-12-19,estado,AP,,gasolina,6,6.44,6.15,6.6
+2026-12-19,estado,AP,,gasolina_aditivada,2,6.73,6.62,6.85
+2026-12-19,estado,AP,,glp,3,136.66,135.0,138.0
+2026-12-19,estado,BA,,diesel,127,6.76,5.89,8.89
+2026-12-19,estado,BA,,diesel_s10,153,6.81,5.99,8.99
+2026-12-19,estado,BA,,etanol,185,4.69,4.15,5.59
+2026-12-19,estado,BA,,gasolina,212,6.46,5.88,7.39
+2026-12-19,estado,BA,,gasolina_aditivada,152,6.61,5.93,7.29
+2026-12-19,estado,BA,,glp,157,123.22,85.99,150.0
+2026-12-19,estado,BA,,gnv,14,4.64,4.55,6.49
+2026-12-19,estado,CE,,diesel,16,7.33,6.34,7.99
+2026-12-19,estado,CE,,diesel_s10,109,7.13,6.39,8.4
+2026-12-19,estado,CE,,etanol,119,4.86,4.64,6.19
+2026-12-19,estado,CE,,gasolina,133,6.73,5.62,7.2
+2026-12-19,estado,CE,,gasolina_aditivada,122,6.89,5.62,7.99
+2026-12-19,estado,CE,,glp,78,117.28,100.0,135.0
+2026-12-19,estado,CE,,gnv,4,5.55,5.55,5.55
+2026-12-19,estado,DF,,diesel,16,7.06,6.59,7.48
+2026-12-19,estado,DF,,diesel_s10,22,7.2,6.84,7.59
+2026-12-19,estado,DF,,etanol,30,4.46,4.25,4.79
+2026-12-19,estado,DF,,gasolina,50,6.5,6.18,6.69
+2026-12-19,estado,DF,,gasolina_aditivada,43,6.64,6.26,7.16
+2026-12-19,estado,DF,,glp,32,107.39,100.0,119.99
+2026-12-19,estado,ES,,diesel,27,6.83,6.49,7.39
+2026-12-19,estado,ES,,diesel_s10,44,6.94,6.59,7.49
+2026-12-19,estado,ES,,etanol,65,4.95,4.49,5.99
+2026-12-19,estado,ES,,gasolina,86,6.44,6.09,7.19
+2026-12-19,estado,ES,,gasolina_aditivada,72,6.62,6.12,7.49
+2026-12-19,estado,ES,,glp,62,106.71,96.99,120.0
+2026-12-19,estado,ES,,gnv,10,4.45,4.39,4.98
+2026-12-19,estado,GO,,diesel,93,6.56,5.75,7.95
+2026-12-19,estado,GO,,diesel_s10,136,6.71,5.79,7.99
+2026-12-19,estado,GO,,etanol,174,4.45,3.59,4.97
+2026-12-19,estado,GO,,gasolina,177,6.46,5.19,6.87
+2026-12-19,estado,GO,,gasolina_aditivada,110,6.71,5.79,7.54
+2026-12-19,estado,GO,,glp,138,112.91,84.0,138.0
+2026-12-19,estado,MA,,diesel,68,6.86,6.25,8.39
+2026-12-19,estado,MA,,diesel_s10,99,6.95,6.29,8.39
+2026-12-19,estado,MA,,etanol,58,4.92,4.55,5.89
+2026-12-19,estado,MA,,gasolina,108,6.17,5.59,7.54
+2026-12-19,estado,MA,,gasolina_aditivada,64,6.26,5.83,7.54
+2026-12-19,estado,MA,,glp,88,132.32,110.0,140.0
+2026-12-19,estado,MG,,diesel,200,6.58,5.97,7.59
+2026-12-19,estado,MG,,diesel_s10,287,6.86,6.26,7.99
+2026-12-19,estado,MG,,etanol,410,4.4,3.89,5.12
+2026-12-19,estado,MG,,gasolina,436,6.36,5.67,6.99
+2026-12-19,estado,MG,,gasolina_aditivada,294,6.61,5.78,7.29
+2026-12-19,estado,MG,,glp,354,112.42,80.0,148.0
+2026-12-19,estado,MG,,gnv,8,5.42,4.89,5.49
+2026-12-19,estado,MS,,diesel,34,6.78,6.48,7.58
+2026-12-19,estado,MS,,diesel_s10,35,7.22,6.5,7.79
+2026-12-19,estado,MS,,etanol,42,4.17,3.94,4.97
+2026-12-19,estado,MS,,gasolina,58,6.41,6.05,7.29
+2026-12-19,estado,MS,,gasolina_aditivada,43,6.59,6.05,7.49
+2026-12-19,estado,MS,,glp,63,119.39,100.0,160.0
+2026-12-19,estado,MS,,gnv,2,4.54,4.49,4.59
+2026-12-19,estado,MT,,diesel,51,7.02,6.29,7.69
+2026-12-19,estado,MT,,diesel_s10,54,7.25,6.29,7.99
+2026-12-19,estado,MT,,etanol,82,4.29,3.72,4.39
+2026-12-19,estado,MT,,gasolina,83,6.7,5.73,7.07
+2026-12-19,estado,MT,,gasolina_aditivada,50,6.88,6.39,7.49
+2026-12-19,estado,MT,,glp,84,127.77,95.0,145.0
+2026-12-19,estado,MT,,gnv,2,3.99,3.99,3.99
+2026-12-19,estado,PA,,diesel,32,7.3,6.55,8.33
+2026-12-19,estado,PA,,diesel_s10,59,7.32,6.33,8.53
+2026-12-19,estado,PA,,etanol,50,4.65,4.13,5.82
+2026-12-19,estado,PA,,gasolina,90,6.34,5.57,7.42
+2026-12-19,estado,PA,,gasolina_aditivada,56,6.66,5.89,7.89
+2026-12-19,estado,PA,,glp,96,116.68,89.5,145.0
+2026-12-19,estado,PB,,diesel,30,6.97,6.59,7.39
+2026-12-19,estado,PB,,diesel_s10,52,7.11,6.79,7.79
+2026-12-19,estado,PB,,etanol,57,4.43,4.24,5.59
+2026-12-19,estado,PB,,gasolina,67,6.23,5.99,6.55
+2026-12-19,estado,PB,,gasolina_aditivada,41,6.47,5.99,6.99
+2026-12-19,estado,PB,,glp,52,109.81,92.99,125.0
+2026-12-19,estado,PB,,gnv,12,4.99,4.89,6.15
+2026-12-19,estado,PE,,diesel,10,7.11,6.59,7.29
+2026-12-19,estado,PE,,diesel_s10,144,6.73,6.19,7.69
+2026-12-19,estado,PE,,etanol,151,4.92,4.39,6.49
+2026-12-19,estado,PE,,gasolina,175,6.64,5.79,7.29
+2026-12-19,estado,PE,,gasolina_aditivada,137,6.83,5.85,7.39
+2026-12-19,estado,PE,,glp,127,105.06,90.0,130.0
+2026-12-19,estado,PE,,gnv,29,4.88,4.79,4.89
+2026-12-19,estado,PI,,diesel,19,7.15,6.79,7.95
+2026-12-19,estado,PI,,diesel_s10,32,7.44,6.79,7.99
+2026-12-19,estado,PI,,etanol,37,4.69,4.38,5.4
+2026-12-19,estado,PI,,gasolina,54,6.47,5.85,6.89
+2026-12-19,estado,PI,,gasolina_aditivada,37,6.67,5.89,7.19
+2026-12-19,estado,PI,,glp,22,112.64,99.99,130.0
+2026-12-19,estado,PR,,diesel,114,6.64,6.09,7.49
+2026-12-19,estado,PR,,diesel_s10,167,7.18,6.39,8.68
+2026-12-19,estado,PR,,etanol,254,4.49,3.75,4.99
+2026-12-19,estado,PR,,gasolina,257,6.67,5.57,7.38
+2026-12-19,estado,PR,,gasolina_aditivada,200,6.83,5.59,7.49
+2026-12-19,estado,PR,,glp,216,114.8,95.0,135.0
+2026-12-19,estado,PR,,gnv,3,4.69,4.69,4.99
+2026-12-19,estado,RJ,,diesel,93,6.95,6.19,7.89
+2026-12-19,estado,RJ,,diesel_s10,183,7.13,6.49,7.99
+2026-12-19,estado,RJ,,etanol,246,4.96,4.09,5.79
+2026-12-19,estado,RJ,,gasolina,285,6.6,6.08,7.59
+2026-12-19,estado,RJ,,gasolina_aditivada,253,6.82,6.25,7.69
+2026-12-19,estado,RJ,,glp,147,105.0,85.0,151.99
+2026-12-19,estado,RJ,,gnv,129,4.69,4.27,6.49
+2026-12-19,estado,RN,,diesel,15,7.14,6.79,7.79
+2026-12-19,estado,RN,,diesel_s10,26,7.13,6.69,7.99
+2026-12-19,estado,RN,,etanol,26,4.6,4.37,6.25
+2026-12-19,estado,RN,,gasolina,28,5.99,5.78,6.79
+2026-12-19,estado,RN,,gasolina_aditivada,24,6.03,5.87,6.99
+2026-12-19,estado,RN,,glp,29,118.17,97.0,135.0
+2026-12-19,estado,RN,,gnv,3,4.98,4.97,4.99
+2026-12-19,estado,RO,,diesel,43,7.3,6.71,8.24
+2026-12-19,estado,RO,,diesel_s10,52,7.49,6.79,8.29
+2026-12-19,estado,RO,,etanol,39,5.13,4.87,5.99
+2026-12-19,estado,RO,,gasolina,63,7.4,6.99,8.29
+2026-12-19,estado,RO,,gasolina_aditivada,56,7.5,7.14,7.98
+2026-12-19,estado,RO,,glp,57,130.91,115.0,150.0
+2026-12-19,estado,RR,,diesel,13,7.38,7.26,7.55
+2026-12-19,estado,RR,,diesel_s10,11,7.54,7.38,7.65
+2026-12-19,estado,RR,,etanol,8,5.37,5.37,5.4
+2026-12-19,estado,RR,,gasolina,15,7.57,7.57,7.57
+2026-12-19,estado,RR,,gasolina_aditivada,15,7.61,7.59,7.69
+2026-12-19,estado,RR,,glp,21,145.04,135.0,156.0
+2026-12-19,estado,RS,,diesel,190,6.85,6.17,7.69
+2026-12-19,estado,RS,,diesel_s10,220,7.0,6.39,7.96
+2026-12-19,estado,RS,,etanol,170,4.84,4.29,6.16
+2026-12-19,estado,RS,,gasolina,333,6.32,5.85,7.43
+2026-12-19,estado,RS,,gasolina_aditivada,315,6.52,5.89,7.63
+2026-12-19,estado,RS,,glp,273,119.24,95.0,161.0
+2026-12-19,estado,RS,,gnv,19,5.43,5.09,5.79
+2026-12-19,estado,SC,,diesel,57,6.8,6.29,7.85
+2026-12-19,estado,SC,,diesel_s10,113,7.12,6.49,7.99
+2026-12-19,estado,SC,,etanol,115,4.66,4.17,5.37
+2026-12-19,estado,SC,,gasolina,167,6.33,5.75,6.99
+2026-12-19,estado,SC,,gasolina_aditivada,157,6.48,5.75,7.19
+2026-12-19,estado,SC,,glp,91,121.58,94.99,145.0
+2026-12-19,estado,SC,,gnv,24,4.71,4.49,5.29
+2026-12-19,estado,SE,,diesel,8,6.8,6.69,7.27
+2026-12-19,estado,SE,,diesel_s10,16,6.95,6.77,7.49
+2026-12-19,estado,SE,,etanol,18,5.12,5.1,5.29
+2026-12-19,estado,SE,,gasolina,32,6.83,6.7,6.92
+2026-12-19,estado,SE,,gasolina_aditivada,28,6.9,6.7,7.27
+2026-12-19,estado,SE,,glp,35,112.69,100.0,120.0
+2026-12-19,estado,SE,,gnv,7,4.75,4.75,4.75
+2026-12-19,estado,SP,,diesel,414,6.85,5.89,8.69
+2026-12-19,estado,SP,,diesel_s10,822,7.12,5.99,9.19
+2026-12-19,estado,SP,,etanol,1196,4.23,3.59,5.99
+2026-12-19,estado,SP,,gasolina,1201,6.37,5.29,8.97
+2026-12-19,estado,SP,,gasolina_aditivada,910,6.68,5.39,8.99
+2026-12-19,estado,SP,,glp,718,117.68,79.99,150.0
+2026-12-19,estado,SP,,gnv,40,5.78,4.59,6.55
+2026-12-19,estado,TO,,diesel,29,6.93,6.29,7.79
+2026-12-19,estado,TO,,diesel_s10,38,6.99,6.29,7.99
+2026-12-19,estado,TO,,etanol,37,4.97,4.4,5.49
+2026-12-19,estado,TO,,gasolina,45,6.79,5.85,7.29
+2026-12-19,estado,TO,,gasolina_aditivada,29,6.91,5.92,7.49
+2026-12-19,estado,TO,,glp,37,134.1,120.0,145.0
+2026-12-19,municipio,AC,Cruzeiro do Sul,diesel,2,8.75,8.75,8.75
+2026-12-19,municipio,AC,Cruzeiro do Sul,etanol,2,6.49,6.39,6.6
+2026-12-19,municipio,AC,Cruzeiro do Sul,gasolina,3,8.24,8.23,8.26
+2026-12-19,municipio,AC,Cruzeiro do Sul,gasolina_aditivada,3,8.32,8.26,8.39
+2026-12-19,municipio,AC,Cruzeiro do Sul,glp,3,133.0,130.0,135.0
+2026-12-19,municipio,AC,Rio Branco,diesel,8,7.74,7.54,7.95
+2026-12-19,municipio,AC,Rio Branco,diesel_s10,7,8.0,7.79,8.19
+2026-12-19,municipio,AC,Rio Branco,etanol,10,4.8,4.58,4.99
+2026-12-19,municipio,AC,Rio Branco,gasolina,12,7.19,6.99,7.39
+2026-12-19,municipio,AC,Rio Branco,gasolina_aditivada,12,7.3,7.09,7.43
+2026-12-19,municipio,AC,Rio Branco,glp,25,126.2,115.0,140.0
+2026-12-19,municipio,AL,Arapiraca,diesel,1,7.39,7.39,7.39
+2026-12-19,municipio,AL,Arapiraca,diesel_s10,6,7.32,7.07,7.69
+2026-12-19,municipio,AL,Arapiraca,etanol,11,4.89,4.69,5.39
+2026-12-19,municipio,AL,Arapiraca,gasolina,15,6.37,6.22,6.99
+2026-12-19,municipio,AL,Arapiraca,gasolina_aditivada,6,6.62,6.22,7.19
+2026-12-19,municipio,AL,Arapiraca,glp,8,106.24,104.99,110.0
+2026-12-19,municipio,AL,Arapiraca,gnv,1,4.39,4.39,4.39
+2026-12-19,municipio,AL,Delmiro Gouveia,diesel,5,7.99,7.99,7.99
+2026-12-19,municipio,AL,Delmiro Gouveia,diesel_s10,8,8.05,7.94,8.09
+2026-12-19,municipio,AL,Delmiro Gouveia,etanol,10,5.35,4.88,5.98
+2026-12-19,municipio,AL,Delmiro Gouveia,gasolina,10,7.6,7.32,7.67
+2026-12-19,municipio,AL,Delmiro Gouveia,gasolina_aditivada,6,7.72,7.32,8.04
+2026-12-19,municipio,AL,Delmiro Gouveia,glp,4,106.25,100.0,120.0
+2026-12-19,municipio,AL,Maceio,diesel_s10,7,7.11,6.98,7.29
+2026-12-19,municipio,AL,Maceio,etanol,16,4.84,4.84,4.93
+2026-12-19,municipio,AL,Maceio,gasolina,19,6.45,6.44,6.59
+2026-12-19,municipio,AL,Maceio,gasolina_aditivada,17,6.73,6.54,6.94
+2026-12-19,municipio,AL,Maceio,glp,26,107.11,87.99,120.0
+2026-12-19,municipio,AL,Maceio,gnv,8,4.39,4.39,4.39
+2026-12-19,municipio,AL,Palmeira dos Indios,diesel,1,7.65,7.65,7.65
+2026-12-19,municipio,AL,Palmeira dos Indios,diesel_s10,4,7.3,7.19,7.56
+2026-12-19,municipio,AL,Palmeira dos Indios,etanol,6,4.8,4.69,4.88
+2026-12-19,municipio,AL,Palmeira dos Indios,gasolina,8,6.28,6.25,6.37
+2026-12-19,municipio,AL,Palmeira dos Indios,gasolina_aditivada,5,6.39,6.25,6.48
+2026-12-19,municipio,AL,Palmeira dos Indios,glp,3,113.33,110.0,115.0
+2026-12-19,municipio,AL,Palmeira dos Indios,gnv,1,4.94,4.94,4.94
+2026-12-19,municipio,AL,Rio Largo,diesel,1,7.19,7.19,7.19
+2026-12-19,municipio,AL,Rio Largo,diesel_s10,3,7.08,6.99,7.19
+2026-12-19,municipio,AL,Rio Largo,etanol,6,4.98,4.79,5.29
+2026-12-19,municipio,AL,Rio Largo,gasolina,7,6.51,6.39,6.99
+2026-12-19,municipio,AL,Rio Largo,gasolina_aditivada,5,6.6,6.54,6.68
+2026-12-19,municipio,AL,Rio Largo,glp,7,110.0,110.0,110.0
+2026-12-19,municipio,AL,Rio Largo,gnv,2,4.39,4.39,4.39
+2026-12-19,municipio,AM,Manacapuru,diesel,4,7.21,6.99,7.89
+2026-12-19,municipio,AM,Manacapuru,diesel_s10,7,7.19,6.99,8.05
+2026-12-19,municipio,AM,Manacapuru,etanol,7,4.68,4.48,5.1
+2026-12-19,municipio,AM,Manacapuru,gasolina,8,6.36,6.25,6.79
+2026-12-19,municipio,AM,Manacapuru,gasolina_aditivada,6,6.58,6.25,6.89
+2026-12-19,municipio,AM,Manacapuru,glp,7,138.0,131.0,145.0
+2026-12-19,municipio,AM,Manaus,diesel,5,6.83,6.59,6.99
+2026-12-19,municipio,AM,Manaus,diesel_s10,21,6.98,6.59,7.39
+2026-12-19,municipio,AM,Manaus,etanol,24,4.64,4.39,4.99
+2026-12-19,municipio,AM,Manaus,gasolina,39,6.37,5.97,6.79
+2026-12-19,municipio,AM,Manaus,gasolina_aditivada,36,6.53,6.05,7.29
+2026-12-19,municipio,AM,Manaus,glp,65,132.66,124.0,150.0
+2026-12-19,municipio,AM,Parintins,diesel_s10,7,8.49,8.29,8.99
+2026-12-19,municipio,AM,Parintins,gasolina,7,8.99,8.99,8.99
+2026-12-19,municipio,AM,Parintins,gasolina_aditivada,6,8.99,8.99,8.99
+2026-12-19,municipio,AM,Parintins,glp,6,120.33,118.0,124.0
+2026-12-19,municipio,AP,Santana,diesel_s10,6,7.4,7.05,7.69
+2026-12-19,municipio,AP,Santana,gasolina,6,6.44,6.15,6.6
+2026-12-19,municipio,AP,Santana,gasolina_aditivada,2,6.73,6.62,6.85
+2026-12-19,municipio,AP,Santana,glp,3,136.66,135.0,138.0
+2026-12-19,municipio,BA,Alagoinhas,diesel,6,6.32,6.14,6.85
+2026-12-19,municipio,BA,Alagoinhas,diesel_s10,7,6.44,6.19,6.95
+2026-12-19,municipio,BA,Alagoinhas,etanol,7,4.51,4.35,4.79
+2026-12-19,municipio,BA,Alagoinhas,gasolina,8,6.18,6.09,6.3
+2026-12-19,municipio,BA,Alagoinhas,gasolina_aditivada,7,6.28,6.09,6.59
+2026-12-19,municipio,BA,Alagoinhas,glp,7,117.57,113.99,120.0
+2026-12-19,municipio,BA,Alagoinhas,gnv,2,4.69,4.69,4.69
+2026-12-19,municipio,BA,Barreiras,diesel,8,7.16,6.79,7.79
+2026-12-19,municipio,BA,Barreiras,diesel_s10,9,7.23,6.89,7.99
+2026-12-19,municipio,BA,Barreiras,etanol,6,4.49,4.39,4.59
+2026-12-19,municipio,BA,Barreiras,gasolina,8,6.61,6.49,6.79
+2026-12-19,municipio,BA,Barreiras,gasolina_aditivada,9,6.74,6.57,6.89
+2026-12-19,municipio,BA,Barreiras,glp,7,135.0,135.0,135.0
+2026-12-19,municipio,BA,Brumado,diesel,11,7.02,6.6,8.89
+2026-12-19,municipio,BA,Brumado,diesel_s10,13,7.06,6.65,8.99
+2026-12-19,municipio,BA,Brumado,etanol,14,4.61,4.49,4.89
+2026-12-19,municipio,BA,Brumado,gasolina,14,6.57,6.49,6.99
+2026-12-19,municipio,BA,Brumado,gasolina_aditivada,9,6.68,6.49,7.19
+2026-12-19,municipio,BA,Brumado,glp,4,120.0,115.0,125.0
+2026-12-19,municipio,BA,Caetite,diesel,6,7.18,7.18,7.19
+2026-12-19,municipio,BA,Caetite,diesel_s10,5,7.28,7.28,7.29
+2026-12-19,municipio,BA,Caetite,etanol,7,4.88,4.88,4.89
+2026-12-19,municipio,BA,Caetite,gasolina,8,6.89,6.88,6.92
+2026-12-19,municipio,BA,Caetite,gasolina_aditivada,7,6.96,6.89,7.02
+2026-12-19,municipio,BA,Caetite,glp,7,115.0,115.0,115.0
+2026-12-19,municipio,BA,Feira de Santana,diesel,6,6.43,5.89,7.39
+2026-12-19,municipio,BA,Feira de Santana,diesel_s10,14,6.38,5.99,7.49
+2026-12-19,municipio,BA,Feira de Santana,etanol,17,4.65,4.39,4.79
+2026-12-19,municipio,BA,Feira de Santana,gasolina,18,5.96,5.88,6.19
+2026-12-19,municipio,BA,Feira de Santana,gasolina_aditivada,14,6.14,5.93,6.69
+2026-12-19,municipio,BA,Feira de Santana,glp,2,109.99,99.99,119.99
+2026-12-19,municipio,BA,Feira de Santana,gnv,4,4.79,4.79,4.79
+2026-12-19,municipio,BA,Guanambi,diesel,7,7.01,6.55,7.59
+2026-12-19,municipio,BA,Guanambi,diesel_s10,7,7.03,6.6,7.35
+2026-12-19,municipio,BA,Guanambi,etanol,8,4.57,4.29,4.79
+2026-12-19,municipio,BA,Guanambi,gasolina,8,6.52,6.49,6.59
+2026-12-19,municipio,BA,Guanambi,gasolina_aditivada,4,6.59,6.49,6.69
+2026-12-19,municipio,BA,Guanambi,glp,8,113.12,110.0,115.0
+2026-12-19,municipio,BA,Ilheus,diesel,2,6.95,6.95,6.95
+2026-12-19,municipio,BA,Ilheus,diesel_s10,3,6.99,6.99,6.99
+2026-12-19,municipio,BA,Ilheus,etanol,7,4.73,4.67,4.99
+2026-12-19,municipio,BA,Ilheus,gasolina,7,6.78,6.77,6.79
+2026-12-19,municipio,BA,Ilheus,gasolina_aditivada,7,6.84,6.77,6.89
+2026-12-19,municipio,BA,Ilheus,glp,4,142.49,135.0,150.0
+2026-12-19,municipio,BA,Ipira,diesel,1,6.46,6.46,6.46
+2026-12-19,municipio,BA,Ipira,diesel_s10,1,6.51,6.51,6.51
+2026-12-19,municipio,BA,Ipira,etanol,1,4.36,4.36,4.36
+2026-12-19,municipio,BA,Ipira,gasolina,1,5.99,5.99,5.99
+2026-12-19,municipio,BA,Ipira,gasolina_aditivada,1,5.99,5.99,5.99
+2026-12-19,municipio,BA,Ipira,glp,4,117.0,98.0,135.0
+2026-12-19,municipio,BA,Irece,diesel,6,7.57,7.29,7.86
+2026-12-19,municipio,BA,Irece,diesel_s10,7,7.66,7.39,8.09
+2026-12-19,municipio,BA,Irece,etanol,5,4.55,4.35,4.7
+2026-12-19,municipio,BA,Irece,gasolina,7,6.48,6.37,6.8
+2026-12-19,municipio,BA,Irece,gasolina_aditivada,4,6.55,6.38,6.8
+2026-12-19,municipio,BA,Irece,glp,7,132.42,130.0,135.0
+2026-12-19,municipio,BA,Itabuna,diesel,3,6.64,6.29,7.32
+2026-12-19,municipio,BA,Itabuna,diesel_s10,3,6.69,6.35,7.33
+2026-12-19,municipio,BA,Itabuna,etanol,4,4.53,4.43,4.73
+2026-12-19,municipio,BA,Itabuna,gasolina,4,6.47,6.43,6.53
+2026-12-19,municipio,BA,Itabuna,gasolina_aditivada,4,6.52,6.44,6.63
+2026-12-19,municipio,BA,Itabuna,glp,6,119.0,110.0,137.0
+2026-12-19,municipio,BA,Itabuna,gnv,2,5.44,5.2,5.69
+2026-12-19,municipio,BA,Itamaraju,diesel,4,6.47,6.39,6.55
+2026-12-19,municipio,BA,Itamaraju,diesel_s10,4,6.73,6.44,7.39
+2026-12-19,municipio,BA,Itamaraju,etanol,6,4.72,4.44,4.99
+2026-12-19,municipio,BA,Itamaraju,gasolina,7,6.84,6.64,6.99
+2026-12-19,municipio,BA,Itamaraju,gasolina_aditivada,5,6.91,6.76,7.16
+2026-12-19,municipio,BA,Itamaraju,glp,4,102.5,100.0,105.0
+2026-12-19,municipio,BA,Jaguaquara,diesel,6,7.03,6.19,7.89
+2026-12-19,municipio,BA,Jaguaquara,diesel_s10,6,7.13,6.29,7.99
+2026-12-19,municipio,BA,Jaguaquara,etanol,6,4.6,4.22,5.59
+2026-12-19,municipio,BA,Jaguaquara,gasolina,7,6.36,6.19,6.59
+2026-12-19,municipio,BA,Jaguaquara,gasolina_aditivada,1,6.89,6.89,6.89
+2026-12-19,municipio,BA,Jaguaquara,glp,7,121.42,120.0,130.0
+2026-12-19,municipio,BA,Jequie,diesel,8,7.31,6.59,8.49
+2026-12-19,municipio,BA,Jequie,diesel_s10,8,7.39,6.69,8.59
+2026-12-19,municipio,BA,Jequie,etanol,12,4.44,4.15,4.99
+2026-12-19,municipio,BA,Jequie,gasolina,12,6.54,6.4,6.99
+2026-12-19,municipio,BA,Jequie,gasolina_aditivada,5,6.65,6.4,6.99
+2026-12-19,municipio,BA,Jequie,glp,6,119.16,99.99,135.0
+2026-12-19,municipio,BA,Juazeiro,diesel,2,6.97,6.65,7.3
+2026-12-19,municipio,BA,Juazeiro,diesel_s10,3,6.92,6.7,7.38
+2026-12-19,municipio,BA,Juazeiro,etanol,4,5.18,5.09,5.25
+2026-12-19,municipio,BA,Juazeiro,gasolina,4,6.91,6.84,6.99
+2026-12-19,municipio,BA,Juazeiro,gasolina_aditivada,3,6.99,6.95,7.04
+2026-12-19,municipio,BA,Juazeiro,glp,3,111.66,110.0,115.0
+2026-12-19,municipio,BA,Paulo Afonso,diesel,4,7.07,6.97,7.38
+2026-12-19,municipio,BA,Paulo Afonso,diesel_s10,2,6.95,6.95,6.95
+2026-12-19,municipio,BA,Paulo Afonso,etanol,6,4.87,4.73,4.98
+2026-12-19,municipio,BA,Paulo Afonso,gasolina,8,6.31,6.28,6.34
+2026-12-19,municipio,BA,Paulo Afonso,gasolina_aditivada,8,6.42,6.34,6.52
+2026-12-19,municipio,BA,Paulo Afonso,glp,7,112.57,110.0,120.0
+2026-12-19,municipio,BA,Pocoes,diesel,7,6.26,6.17,6.75
+2026-12-19,municipio,BA,Pocoes,diesel_s10,5,6.18,6.18,6.19
+2026-12-19,municipio,BA,Pocoes,etanol,8,4.43,4.37,4.6
+2026-12-19,municipio,BA,Pocoes,gasolina,8,6.21,6.1,6.39
+2026-12-19,municipio,BA,Pocoes,gasolina_aditivada,2,6.22,6.1,6.35
+2026-12-19,municipio,BA,Pocoes,glp,7,120.0,115.0,130.0
+2026-12-19,municipio,BA,Porto Seguro,diesel,3,7.95,7.89,7.99
+2026-12-19,municipio,BA,Porto Seguro,diesel_s10,5,7.91,7.29,8.09
+2026-12-19,municipio,BA,Porto Seguro,etanol,4,4.68,4.59,4.75
+2026-12-19,municipio,BA,Porto Seguro,gasolina,5,6.61,6.49,6.69
+2026-12-19,municipio,BA,Porto Seguro,gasolina_aditivada,5,6.75,6.49,6.99
+2026-12-19,municipio,BA,Porto Seguro,glp,5,113.0,110.0,120.0
+2026-12-19,municipio,BA,Salvador,diesel_s10,8,6.89,6.53,7.69
+2026-12-19,municipio,BA,Salvador,etanol,13,4.76,4.21,5.09
+2026-12-19,municipio,BA,Salvador,gasolina,20,6.34,5.99,6.99
+2026-12-19,municipio,BA,Salvador,gasolina_aditivada,19,6.5,6.11,7.19
+2026-12-19,municipio,BA,Salvador,glp,28,132.78,120.0,150.0
+2026-12-19,municipio,BA,Salvador,gnv,5,4.61,4.55,4.69
+2026-12-19,municipio,BA,Santo Antonio de Jesus,diesel,4,6.48,6.29,6.88
+2026-12-19,municipio,BA,Santo Antonio de Jesus,diesel_s10,6,6.61,6.37,6.98
+2026-12-19,municipio,BA,Santo Antonio de Jesus,etanol,6,4.9,4.88,4.99
+2026-12-19,municipio,BA,Santo Antonio de Jesus,gasolina,6,6.79,6.79,6.79
+2026-12-19,municipio,BA,Santo Antonio de Jesus,gasolina_aditivada,5,6.83,6.79,6.89
+2026-12-19,municipio,BA,Santo Antonio de Jesus,glp,4,114.99,99.99,135.0
+2026-12-19,municipio,BA,Senhor do Bonfim,diesel,12,7.32,7.07,7.59
+2026-12-19,municipio,BA,Senhor do Bonfim,diesel_s10,9,7.47,7.18,7.69
+2026-12-19,municipio,BA,Senhor do Bonfim,etanol,12,4.66,4.45,5.09
+2026-12-19,municipio,BA,Senhor do Bonfim,gasolina,15,6.57,6.28,6.99
+2026-12-19,municipio,BA,Senhor do Bonfim,gasolina_aditivada,6,6.5,6.28,6.89
+2026-12-19,municipio,BA,Senhor do Bonfim,glp,2,136.5,135.0,138.0
+2026-12-19,municipio,BA,Serrinha,diesel,5,6.47,6.37,6.75
+2026-12-19,municipio,BA,Serrinha,diesel_s10,8,6.74,6.48,7.59
+2026-12-19,municipio,BA,Serrinha,etanol,8,4.55,4.21,4.92
+2026-12-19,municipio,BA,Serrinha,gasolina,9,6.52,6.18,6.65
+2026-12-19,municipio,BA,Serrinha,gasolina_aditivada,6,6.57,6.18,6.85
+2026-12-19,municipio,BA,Serrinha,glp,7,125.0,110.0,135.0
+2026-12-19,municipio,BA,Teixeira de Freitas,diesel,3,7.14,6.85,7.59
+2026-12-19,municipio,BA,Teixeira de Freitas,diesel_s10,4,7.25,6.95,7.69
+2026-12-19,municipio,BA,Teixeira de Freitas,etanol,5,4.83,4.69,4.99
+2026-12-19,municipio,BA,Teixeira de Freitas,gasolina,6,7.0,6.97,7.08
+2026-12-19,municipio,BA,Teixeira de Freitas,gasolina_aditivada,3,7.15,7.07,7.29
+2026-12-19,municipio,BA,Teixeira de Freitas,glp,9,94.33,85.99,96.0
+2026-12-19,municipio,BA,Valenca,diesel,6,6.7,6.64,7.04
+2026-12-19,municipio,BA,Valenca,diesel_s10,7,6.87,6.69,7.59
+2026-12-19,municipio,BA,Valenca,etanol,7,4.9,4.86,4.99
+2026-12-19,municipio,BA,Valenca,gasolina,7,6.86,6.77,7.39
+2026-12-19,municipio,BA,Valenca,gasolina_aditivada,6,6.86,6.77,6.97
+2026-12-19,municipio,BA,Valenca,glp,3,131.66,130.0,135.0
+2026-12-19,municipio,BA,Vitoria da Conquista,diesel,7,6.42,6.2,6.89
+2026-12-19,municipio,BA,Vitoria da Conquista,diesel_s10,9,6.73,6.34,7.29
+2026-12-19,municipio,BA,Vitoria da Conquista,etanol,12,4.49,4.35,4.69
+2026-12-19,municipio,BA,Vitoria da Conquista,gasolina,15,6.97,6.95,6.99
+2026-12-19,municipio,BA,Vitoria da Conquista,gasolina_aditivada,12,7.07,6.95,7.19
+2026-12-19,municipio,BA,Vitoria da Conquista,glp,9,127.77,115.0,145.0
+2026-12-19,municipio,BA,Vitoria da Conquista,gnv,1,6.49,6.49,6.49
+2026-12-19,municipio,CE,Caucaia,diesel_s10,13,6.93,6.65,7.75
+2026-12-19,municipio,CE,Caucaia,etanol,14,4.82,4.69,4.99
+2026-12-19,municipio,CE,Caucaia,gasolina,14,6.58,6.29,6.99
+2026-12-19,municipio,CE,Caucaia,gasolina_aditivada,13,6.8,6.49,7.11
+2026-12-19,municipio,CE,Caucaia,glp,10,114.49,100.0,135.0
+2026-12-19,municipio,CE,Caucaia,gnv,1,5.55,5.55,5.55
+2026-12-19,municipio,CE,Crateus,diesel,5,6.69,6.34,7.09
+2026-12-19,municipio,CE,Crateus,diesel_s10,8,7.37,6.39,8.4
+2026-12-19,municipio,CE,Crateus,etanol,6,5.75,5.29,6.19
+2026-12-19,municipio,CE,Crateus,gasolina,8,6.17,5.62,6.39
+2026-12-19,municipio,CE,Crateus,gasolina_aditivada,8,6.44,5.62,7.99
+2026-12-19,municipio,CE,Crateus,glp,7,122.14,115.0,125.0
+2026-12-19,municipio,CE,Fortaleza,diesel_s10,38,6.96,6.66,7.19
+2026-12-19,municipio,CE,Fortaleza,etanol,47,4.82,4.64,5.09
+2026-12-19,municipio,CE,Fortaleza,gasolina,44,6.78,6.66,7.09
+2026-12-19,municipio,CE,Fortaleza,gasolina_aditivada,45,6.94,6.73,7.29
+2026-12-19,municipio,CE,Fortaleza,glp,22,113.04,104.99,125.0
+2026-12-19,municipio,CE,Fortaleza,gnv,3,5.55,5.55,5.55
+2026-12-19,municipio,CE,Ico,diesel,3,7.89,7.79,7.99
+2026-12-19,municipio,CE,Ico,diesel_s10,5,7.88,7.78,7.99
+2026-12-19,municipio,CE,Ico,etanol,5,5.68,5.48,5.79
+2026-12-19,municipio,CE,Ico,gasolina,9,6.83,6.75,6.95
+2026-12-19,municipio,CE,Ico,gasolina_aditivada,5,6.89,6.77,7.05
+2026-12-19,municipio,CE,Ico,glp,4,126.5,120.0,133.0
+2026-12-19,municipio,CE,Iguatu,diesel,3,7.15,6.99,7.29
+2026-12-19,municipio,CE,Iguatu,diesel_s10,9,7.19,6.99,7.39
+2026-12-19,municipio,CE,Iguatu,etanol,5,5.15,4.99,5.39
+2026-12-19,municipio,CE,Iguatu,gasolina,10,7.06,6.99,7.09
+2026-12-19,municipio,CE,Iguatu,gasolina_aditivada,8,7.1,6.99,7.19
+2026-12-19,municipio,CE,Iguatu,glp,3,125.0,125.0,125.0
+2026-12-19,municipio,CE,Itapipoca,diesel_s10,8,7.87,7.67,7.95
+2026-12-19,municipio,CE,Itapipoca,etanol,9,5.58,5.48,5.88
+2026-12-19,municipio,CE,Itapipoca,gasolina,8,7.18,7.18,7.2
+2026-12-19,municipio,CE,Itapipoca,gasolina_aditivada,9,7.22,7.19,7.28
+2026-12-19,municipio,CE,Itapipoca,glp,7,127.14,105.0,135.0
+2026-12-19,municipio,CE,Juazeiro do Norte,diesel,2,7.04,6.99,7.09
+2026-12-19,municipio,CE,Juazeiro do Norte,diesel_s10,10,7.51,7.28,7.99
+2026-12-19,municipio,CE,Juazeiro do Norte,etanol,13,4.98,4.69,5.49
+2026-12-19,municipio,CE,Juazeiro do Norte,gasolina,15,6.33,6.3,6.35
+2026-12-19,municipio,CE,Juazeiro do Norte,gasolina_aditivada,13,6.49,6.34,6.99
+2026-12-19,municipio,CE,Juazeiro do Norte,glp,10,127.0,120.0,133.0
+2026-12-19,municipio,CE,Limoeiro do Norte,diesel,3,7.75,7.74,7.79
+2026-12-19,municipio,CE,Limoeiro do Norte,diesel_s10,10,7.65,7.37,7.99
+2026-12-19,municipio,CE,Limoeiro do Norte,etanol,9,5.39,5.09,5.69
+2026-12-19,municipio,CE,Limoeiro do Norte,gasolina,11,6.62,6.45,6.79
+2026-12-19,municipio,CE,Limoeiro do Norte,gasolina_aditivada,9,6.66,6.56,6.79
+2026-12-19,municipio,CE,Limoeiro do Norte,glp,6,126.66,110.0,130.0
+2026-12-19,municipio,CE,Quixada,diesel_s10,2,7.42,7.17,7.68
+2026-12-19,municipio,CE,Quixada,etanol,4,4.94,4.79,4.99
+2026-12-19,municipio,CE,Quixada,gasolina,6,6.64,6.54,6.99
+2026-12-19,municipio,CE,Quixada,gasolina_aditivada,4,6.71,6.64,6.79
+2026-12-19,municipio,CE,Quixada,glp,7,121.71,113.99,125.0
+2026-12-19,municipio,CE,Sobral,diesel_s10,6,7.37,7.08,7.49
+2026-12-19,municipio,CE,Sobral,etanol,7,5.32,4.99,5.59
+2026-12-19,municipio,CE,Sobral,gasolina,8,6.82,6.49,6.99
+2026-12-19,municipio,CE,Sobral,gasolina_aditivada,8,7.08,6.65,7.29
+2026-12-19,municipio,CE,Sobral,glp,2,115.0,115.0,115.0
+2026-12-19,municipio,DF,Brasilia,diesel,16,7.06,6.59,7.48
+2026-12-19,municipio,DF,Brasilia,diesel_s10,22,7.2,6.84,7.59
+2026-12-19,municipio,DF,Brasilia,etanol,30,4.46,4.25,4.79
+2026-12-19,municipio,DF,Brasilia,gasolina,50,6.5,6.18,6.69
+2026-12-19,municipio,DF,Brasilia,gasolina_aditivada,43,6.64,6.26,7.16
+2026-12-19,municipio,DF,Brasilia,glp,32,107.39,100.0,119.99
+2026-12-19,municipio,ES,Aracruz,diesel,2,6.99,6.99,6.99
+2026-12-19,municipio,ES,Aracruz,diesel_s10,2,7.09,7.09,7.09
+2026-12-19,municipio,ES,Aracruz,etanol,1,5.19,5.19,5.19
+2026-12-19,municipio,ES,Aracruz,gasolina,2,6.66,6.64,6.69
+2026-12-19,municipio,ES,Aracruz,gasolina_aditivada,2,6.96,6.94,6.99
+2026-12-19,municipio,ES,Aracruz,glp,7,107.14,100.0,120.0
+2026-12-19,municipio,ES,Cariacica,diesel,4,6.67,6.59,6.76
+2026-12-19,municipio,ES,Cariacica,diesel_s10,8,6.82,6.69,6.99
+2026-12-19,municipio,ES,Cariacica,etanol,11,4.88,4.54,4.99
+2026-12-19,municipio,ES,Cariacica,gasolina,12,6.27,6.09,6.47
+2026-12-19,municipio,ES,Cariacica,gasolina_aditivada,10,6.42,6.12,6.69
+2026-12-19,municipio,ES,Cariacica,glp,8,101.62,97.99,110.0
+2026-12-19,municipio,ES,Cariacica,gnv,5,4.68,4.68,4.69
+2026-12-19,municipio,ES,Colatina,diesel,6,6.77,6.55,6.89
+2026-12-19,municipio,ES,Colatina,diesel_s10,4,6.82,6.65,6.99
+2026-12-19,municipio,ES,Colatina,etanol,5,5.07,4.59,5.29
+2026-12-19,municipio,ES,Colatina,gasolina,8,6.66,6.55,6.79
+2026-12-19,municipio,ES,Colatina,gasolina_aditivada,6,6.78,6.65,6.89
+2026-12-19,municipio,ES,Colatina,glp,7,108.28,99.99,110.0
+2026-12-19,municipio,ES,Guarapari,diesel,1,7.39,7.39,7.39
+2026-12-19,municipio,ES,Guarapari,diesel_s10,4,7.34,7.19,7.49
+2026-12-19,municipio,ES,Guarapari,etanol,4,5.53,5.28,5.99
+2026-12-19,municipio,ES,Guarapari,gasolina,8,7.01,6.74,7.19
+2026-12-19,municipio,ES,Guarapari,gasolina_aditivada,8,7.3,6.93,7.49
+2026-12-19,municipio,ES,Guarapari,glp,3,112.66,109.99,118.0
+2026-12-19,municipio,ES,Linhares,diesel,3,6.59,6.59,6.59
+2026-12-19,municipio,ES,Linhares,etanol,4,4.91,4.69,4.99
+2026-12-19,municipio,ES,Linhares,gasolina,6,6.69,6.69,6.69
+2026-12-19,municipio,ES,Linhares,gasolina_aditivada,4,6.74,6.69,6.89
+2026-12-19,municipio,ES,Linhares,glp,10,113.9,110.0,120.0
+2026-12-19,municipio,ES,Sao Mateus,diesel,2,6.99,6.89,7.09
+2026-12-19,municipio,ES,Sao Mateus,diesel_s10,7,7.06,6.62,7.39
+2026-12-19,municipio,ES,Sao Mateus,etanol,7,5.17,4.89,5.5
+2026-12-19,municipio,ES,Sao Mateus,gasolina,8,6.69,6.49,6.99
+2026-12-19,municipio,ES,Sao Mateus,gasolina_aditivada,3,6.95,6.89,7.09
+2026-12-19,municipio,ES,Sao Mateus,glp,1,119.99,119.99,119.99
+2026-12-19,municipio,ES,Sao Mateus,gnv,1,4.98,4.98,4.98
+2026-12-19,municipio,ES,Serra,diesel,3,6.79,6.49,6.99
+2026-12-19,municipio,ES,Serra,diesel_s10,7,6.82,6.59,6.99
+2026-12-19,municipio,ES,Serra,etanol,12,4.92,4.59,4.99
+2026-12-19,municipio,ES,Serra,gasolina,14,6.24,6.12,6.49
+2026-12-19,municipio,ES,Serra,gasolina_aditivada,13,6.47,6.15,6.79
+2026-12-19,municipio,ES,Serra,glp,7,100.85,98.0,105.0
+2026-12-19,municipio,ES,Vila Velha,diesel,6,6.64,6.49,6.79
+2026-12-19,municipio,ES,Vila Velha,diesel_s10,10,6.81,6.59,6.99
+2026-12-19,municipio,ES,Vila Velha,etanol,14,4.89,4.49,5.09
+2026-12-19,municipio,ES,Vila Velha,gasolina,16,6.35,6.09,6.49
+2026-12-19,municipio,ES,Vila Velha,gasolina_aditivada,14,6.55,6.13,6.99
+2026-12-19,municipio,ES,Vila Velha,glp,13,104.23,100.0,115.0
+2026-12-19,municipio,ES,Vila Velha,gnv,2,4.49,4.49,4.49
+2026-12-19,municipio,ES,Vitoria,diesel_s10,2,6.87,6.75,6.99
+2026-12-19,municipio,ES,Vitoria,etanol,7,4.85,4.49,5.09
+2026-12-19,municipio,ES,Vitoria,gasolina,12,6.36,6.19,6.49
+2026-12-19,municipio,ES,Vitoria,gasolina_aditivada,12,6.57,6.19,6.89
+2026-12-19,municipio,ES,Vitoria,glp,6,104.33,96.99,119.0
+2026-12-19,municipio,ES,Vitoria,gnv,2,4.44,4.39,4.49
+2026-12-19,municipio,GO,Aguas Lindas de Goias,diesel,5,7.03,6.95,7.29
+2026-12-19,municipio,GO,Aguas Lindas de Goias,diesel_s10,7,7.15,6.95,7.59
+2026-12-19,municipio,GO,Aguas Lindas de Goias,etanol,7,4.01,3.89,4.59
+2026-12-19,municipio,GO,Aguas Lindas de Goias,gasolina,8,5.97,5.79,6.49
+2026-12-19,municipio,GO,Aguas Lindas de Goias,gasolina_aditivada,6,5.96,5.79,6.14
+2026-12-19,municipio,GO,Aguas Lindas de Goias,glp,13,106.76,94.99,115.0
+2026-12-19,municipio,GO,Anapolis,diesel,9,6.34,6.07,6.69
+2026-12-19,municipio,GO,Anapolis,diesel_s10,12,6.55,6.07,7.0
+2026-12-19,municipio,GO,Anapolis,etanol,15,4.67,4.59,4.69
+2026-12-19,municipio,GO,Anapolis,gasolina,16,6.66,6.49,6.69
+2026-12-19,municipio,GO,Anapolis,gasolina_aditivada,13,6.77,6.67,6.94
+2026-12-19,municipio,GO,Anapolis,glp,17,115.0,115.0,115.0
+2026-12-19,municipio,GO,Aparecida de Goiania,diesel,12,6.4,5.75,7.95
+2026-12-19,municipio,GO,Aparecida de Goiania,diesel_s10,17,6.49,5.79,7.99
+2026-12-19,municipio,GO,Aparecida de Goiania,etanol,19,4.55,3.99,4.94
+2026-12-19,municipio,GO,Aparecida de Goiania,gasolina,19,6.55,5.99,6.84
+2026-12-19,municipio,GO,Aparecida de Goiania,gasolina_aditivada,8,6.59,6.0,7.54
+2026-12-19,municipio,GO,Aparecida de Goiania,glp,20,112.5,95.0,125.0
+2026-12-19,municipio,GO,Caldas Novas,diesel,6,6.87,6.44,6.99
+2026-12-19,municipio,GO,Caldas Novas,diesel_s10,5,6.87,6.55,6.99
+2026-12-19,municipio,GO,Caldas Novas,etanol,9,4.39,4.29,4.49
+2026-12-19,municipio,GO,Caldas Novas,gasolina,10,6.52,6.19,6.79
+2026-12-19,municipio,GO,Caldas Novas,gasolina_aditivada,9,6.56,6.39,6.79
+2026-12-19,municipio,GO,Caldas Novas,glp,10,115.4,98.0,125.0
+2026-12-19,municipio,GO,Catalao,diesel,2,7.09,6.99,7.19
+2026-12-19,municipio,GO,Catalao,diesel_s10,4,7.11,6.69,7.39
+2026-12-19,municipio,GO,Catalao,etanol,6,4.27,4.19,4.29
+2026-12-19,municipio,GO,Catalao,gasolina,6,6.36,6.29,6.49
+2026-12-19,municipio,GO,Catalao,gasolina_aditivada,3,6.6,6.59,6.64
+2026-12-19,municipio,GO,Catalao,glp,6,113.5,105.0,120.0
+2026-12-19,municipio,GO,Formosa,diesel,3,6.57,6.55,6.59
+2026-12-19,municipio,GO,Formosa,diesel_s10,5,6.86,6.76,7.05
+2026-12-19,municipio,GO,Formosa,etanol,5,4.11,3.99,4.49
+2026-12-19,municipio,GO,Formosa,gasolina,6,6.04,5.89,6.49
+2026-12-19,municipio,GO,Formosa,gasolina_aditivada,3,6.32,5.89,6.59
+2026-12-19,municipio,GO,Formosa,glp,7,112.85,105.0,125.0
+2026-12-19,municipio,GO,Goiania,diesel,12,6.56,5.79,6.99
+2026-12-19,municipio,GO,Goiania,diesel_s10,39,6.79,5.84,7.69
+2026-12-19,municipio,GO,Goiania,etanol,44,4.47,3.84,4.97
+2026-12-19,municipio,GO,Goiania,gasolina,43,6.58,5.85,6.87
+2026-12-19,municipio,GO,Goiania,gasolina_aditivada,31,6.96,6.12,7.54
+2026-12-19,municipio,GO,Goiania,glp,19,113.94,99.9,125.0
+2026-12-19,municipio,GO,Goiatuba,diesel,1,5.89,5.89,5.89
+2026-12-19,municipio,GO,Goiatuba,diesel_s10,3,6.4,5.89,6.99
+2026-12-19,municipio,GO,Goiatuba,etanol,4,3.77,3.59,3.99
+2026-12-19,municipio,GO,Goiatuba,gasolina,3,5.4,5.19,5.84
+2026-12-19,municipio,GO,Goiatuba,gasolina_aditivada,1,6.59,6.59,6.59
+2026-12-19,municipio,GO,Goiatuba,glp,5,120.19,117.99,123.0
+2026-12-19,municipio,GO,Itumbiara,diesel,8,6.25,6.09,6.49
+2026-12-19,municipio,GO,Itumbiara,diesel_s10,8,6.37,6.14,6.59
+2026-12-19,municipio,GO,Itumbiara,etanol,10,4.11,3.89,4.29
+2026-12-19,municipio,GO,Itumbiara,gasolina,10,6.1,5.65,6.27
+2026-12-19,municipio,GO,Itumbiara,gasolina_aditivada,2,6.29,6.19,6.39
+2026-12-19,municipio,GO,Itumbiara,glp,6,119.16,115.0,125.0
+2026-12-19,municipio,GO,Luziania,diesel,7,6.74,6.4,7.19
+2026-12-19,municipio,GO,Luziania,diesel_s10,7,6.83,6.49,7.29
+2026-12-19,municipio,GO,Luziania,etanol,10,4.46,4.29,4.55
+2026-12-19,municipio,GO,Luziania,gasolina,10,6.46,6.29,6.55
+2026-12-19,municipio,GO,Luziania,gasolina_aditivada,8,6.62,6.39,6.73
+2026-12-19,municipio,GO,Luziania,glp,6,100.82,89.0,115.0
+2026-12-19,municipio,GO,Mineiros,diesel,8,6.77,6.39,6.99
+2026-12-19,municipio,GO,Mineiros,diesel_s10,7,6.83,6.49,7.19
+2026-12-19,municipio,GO,Mineiros,etanol,7,4.43,4.27,4.49
+2026-12-19,municipio,GO,Mineiros,gasolina,8,6.29,6.22,6.39
+2026-12-19,municipio,GO,Mineiros,gasolina_aditivada,8,6.45,6.32,6.69
+2026-12-19,municipio,GO,Mineiros,glp,6,138.0,138.0,138.0
+2026-12-19,municipio,GO,Morrinhos,diesel,7,6.54,6.09,6.89
+2026-12-19,municipio,GO,Morrinhos,diesel_s10,5,6.59,6.19,6.89
+2026-12-19,municipio,GO,Morrinhos,etanol,7,3.8,3.69,3.99
+2026-12-19,municipio,GO,Morrinhos,gasolina,7,6.11,6.09,6.29
+2026-12-19,municipio,GO,Morrinhos,gasolina_aditivada,2,6.1,6.09,6.12
+2026-12-19,municipio,GO,Morrinhos,glp,6,115.0,115.0,115.0
+2026-12-19,municipio,GO,Rio Verde,diesel,3,6.65,6.37,6.99
+2026-12-19,municipio,GO,Rio Verde,diesel_s10,5,6.79,6.39,7.09
+2026-12-19,municipio,GO,Rio Verde,etanol,14,4.1,3.98,4.49
+2026-12-19,municipio,GO,Rio Verde,gasolina,14,6.14,5.98,6.49
+2026-12-19,municipio,GO,Rio Verde,gasolina_aditivada,7,6.43,5.99,7.09
+2026-12-19,municipio,GO,Rio Verde,glp,6,119.16,95.0,135.0
+2026-12-19,municipio,GO,Trindade,diesel,8,6.33,6.19,6.79
+2026-12-19,municipio,GO,Trindade,diesel_s10,7,6.55,6.39,6.99
+2026-12-19,municipio,GO,Trindade,etanol,8,4.94,4.94,4.94
+2026-12-19,municipio,GO,Trindade,gasolina,8,6.84,6.84,6.84
+2026-12-19,municipio,GO,Trindade,gasolina_aditivada,3,6.97,6.84,7.24
+2026-12-19,municipio,GO,Trindade,glp,6,103.16,84.0,130.0
+2026-12-19,municipio,GO,Valparaiso de Goias,diesel,2,6.89,6.79,6.99
+2026-12-19,municipio,GO,Valparaiso de Goias,diesel_s10,5,7.07,6.49,7.29
+2026-12-19,municipio,GO,Valparaiso de Goias,etanol,9,4.53,4.53,4.53
+2026-12-19,municipio,GO,Valparaiso de Goias,gasolina,9,6.55,6.55,6.55
+2026-12-19,municipio,GO,Valparaiso de Goias,gasolina_aditivada,6,6.8,6.65,7.0
+2026-12-19,municipio,GO,Valparaiso de Goias,glp,5,101.97,84.99,110.0
+2026-12-19,municipio,MA,Acailandia,diesel,9,6.46,6.25,6.99
+2026-12-19,municipio,MA,Acailandia,diesel_s10,9,6.5,6.35,6.99
+2026-12-19,municipio,MA,Acailandia,etanol,7,5.09,4.79,5.49
+2026-12-19,municipio,MA,Acailandia,gasolina,10,6.37,5.89,6.79
+2026-12-19,municipio,MA,Acailandia,gasolina_aditivada,6,6.54,6.39,6.59
+2026-12-19,municipio,MA,Acailandia,glp,5,128.0,125.0,140.0
+2026-12-19,municipio,MA,Bacabal,diesel,3,6.71,6.65,6.79
+2026-12-19,municipio,MA,Bacabal,diesel_s10,8,6.81,6.65,7.15
+2026-12-19,municipio,MA,Bacabal,etanol,1,4.72,4.72,4.72
+2026-12-19,municipio,MA,Bacabal,gasolina,8,6.09,6.08,6.11
+2026-12-19,municipio,MA,Bacabal,gasolina_aditivada,4,6.22,6.12,6.35
+2026-12-19,municipio,MA,Bacabal,glp,7,132.85,125.0,135.0
+2026-12-19,municipio,MA,Balsas,diesel,8,7.24,6.79,7.89
+2026-12-19,municipio,MA,Balsas,diesel_s10,9,7.31,6.89,7.99
+2026-12-19,municipio,MA,Balsas,etanol,7,5.32,4.99,5.69
+2026-12-19,municipio,MA,Balsas,gasolina,9,6.9,6.84,7.05
+2026-12-19,municipio,MA,Balsas,gasolina_aditivada,3,6.96,6.85,7.05
+2026-12-19,municipio,MA,Balsas,glp,6,130.0,130.0,130.0
+2026-12-19,municipio,MA,Barra do Corda,diesel,7,6.83,6.44,7.1
+2026-12-19,municipio,MA,Barra do Corda,diesel_s10,9,6.96,6.44,7.59
+2026-12-19,municipio,MA,Barra do Corda,etanol,2,5.49,5.4,5.58
+2026-12-19,municipio,MA,Barra do Corda,gasolina,9,6.2,6.09,6.49
+2026-12-19,municipio,MA,Barra do Corda,gasolina_aditivada,4,6.42,6.19,6.99
+2026-12-19,municipio,MA,Barra do Corda,glp,7,125.71,120.0,130.0
+2026-12-19,municipio,MA,Codo,diesel,5,7.77,7.6,7.91
+2026-12-19,municipio,MA,Codo,diesel_s10,7,7.82,7.64,7.98
+2026-12-19,municipio,MA,Codo,etanol,5,5.43,5.05,5.89
+2026-12-19,municipio,MA,Codo,gasolina,7,7.03,6.95,7.09
+2026-12-19,municipio,MA,Codo,gasolina_aditivada,5,7.07,7.04,7.11
+2026-12-19,municipio,MA,Codo,glp,7,125.0,125.0,125.0
+2026-12-19,municipio,MA,Imperatriz,diesel,7,6.82,6.69,6.99
+2026-12-19,municipio,MA,Imperatriz,diesel_s10,12,6.96,6.66,7.49
+2026-12-19,municipio,MA,Imperatriz,etanol,13,5.15,4.89,5.49
+2026-12-19,municipio,MA,Imperatriz,gasolina,16,6.14,5.81,6.99
+2026-12-19,municipio,MA,Imperatriz,gasolina_aditivada,8,6.35,5.99,6.99
+2026-12-19,municipio,MA,Imperatriz,glp,11,119.09,110.0,125.0
+2026-12-19,municipio,MA,Pinheiro,diesel,6,7.52,7.19,8.39
+2026-12-19,municipio,MA,Pinheiro,diesel_s10,6,7.63,7.25,8.39
+2026-12-19,municipio,MA,Pinheiro,etanol,3,5.53,5.29,5.65
+2026-12-19,municipio,MA,Pinheiro,gasolina,7,6.98,6.85,7.54
+2026-12-19,municipio,MA,Pinheiro,gasolina_aditivada,6,7.02,6.85,7.54
+2026-12-19,municipio,MA,Pinheiro,glp,7,135.7,129.9,140.0
+2026-12-19,municipio,MA,Presidente Dutra,diesel,7,6.99,6.7,7.43
+2026-12-19,municipio,MA,Presidente Dutra,diesel_s10,9,7.02,6.7,7.45
+2026-12-19,municipio,MA,Presidente Dutra,etanol,3,5.41,5.39,5.45
+2026-12-19,municipio,MA,Presidente Dutra,gasolina,11,6.52,6.3,6.78
+2026-12-19,municipio,MA,Presidente Dutra,gasolina_aditivada,6,6.54,6.4,6.8
+2026-12-19,municipio,MA,Presidente Dutra,glp,4,119.0,115.0,125.0
+2026-12-19,municipio,MA,Sao Jose de Ribamar,diesel,1,6.58,6.58,6.58
+2026-12-19,municipio,MA,Sao Jose de Ribamar,diesel_s10,10,7.02,6.63,7.59
+2026-12-19,municipio,MA,Sao Jose de Ribamar,etanol,7,4.62,4.58,4.69
+2026-12-19,municipio,MA,Sao Jose de Ribamar,gasolina,10,5.94,5.83,6.05
+2026-12-19,municipio,MA,Sao Jose de Ribamar,gasolina_aditivada,9,6.16,5.83,6.68
+2026-12-19,municipio,MA,Sao Jose de Ribamar,glp,8,134.86,129.0,140.0
+2026-12-19,municipio,MA,Sao Luis,diesel,15,6.77,6.26,7.27
+2026-12-19,municipio,MA,Sao Luis,diesel_s10,20,6.87,6.29,7.39
+2026-12-19,municipio,MA,Sao Luis,etanol,10,4.86,4.55,5.18
+2026-12-19,municipio,MA,Sao Luis,gasolina,21,6.0,5.59,6.25
+2026-12-19,municipio,MA,Sao Luis,gasolina_aditivada,13,6.17,5.88,6.5
+2026-12-19,municipio,MA,Sao Luis,glp,26,137.97,130.0,140.0
+2026-12-19,municipio,MG,Alfenas,diesel,2,7.06,6.94,7.19
+2026-12-19,municipio,MG,Alfenas,diesel_s10,7,7.37,6.79,7.79
+2026-12-19,municipio,MG,Alfenas,etanol,9,4.4,4.15,4.69
+2026-12-19,municipio,MG,Alfenas,gasolina,9,6.44,6.25,6.69
+2026-12-19,municipio,MG,Alfenas,gasolina_aditivada,8,6.63,6.28,6.89
+2026-12-19,municipio,MG,Alfenas,glp,7,105.71,95.0,115.0
+2026-12-19,municipio,MG,Araguari,diesel,7,6.43,6.24,6.89
+2026-12-19,municipio,MG,Araguari,diesel_s10,7,6.56,6.34,6.89
+2026-12-19,municipio,MG,Araguari,etanol,10,4.21,4.09,4.59
+2026-12-19,municipio,MG,Araguari,gasolina,7,6.13,5.75,6.99
+2026-12-19,municipio,MG,Araguari,gasolina_aditivada,3,5.92,5.9,5.97
+2026-12-19,municipio,MG,Araguari,glp,6,103.0,95.0,110.0
+2026-12-19,municipio,MG,Araxa,diesel,8,6.47,6.39,6.59
+2026-12-19,municipio,MG,Araxa,diesel_s10,7,6.68,6.58,6.89
+2026-12-19,municipio,MG,Araxa,etanol,10,4.5,4.19,5.12
+2026-12-19,municipio,MG,Araxa,gasolina,10,6.25,5.95,6.71
+2026-12-19,municipio,MG,Araxa,gasolina_aditivada,5,6.35,5.95,7.2
+2026-12-19,municipio,MG,Araxa,glp,7,114.14,110.0,115.0
+2026-12-19,municipio,MG,Barbacena,etanol,3,4.19,4.19,4.19
+2026-12-19,municipio,MG,Barbacena,gasolina,4,6.59,6.59,6.59
+2026-12-19,municipio,MG,Barbacena,gasolina_aditivada,3,6.92,6.79,6.99
+2026-12-19,municipio,MG,Belo Horizonte,diesel,5,6.54,6.28,6.99
+2026-12-19,municipio,MG,Belo Horizonte,diesel_s10,19,6.87,6.58,7.49
+2026-12-19,municipio,MG,Belo Horizonte,etanol,39,4.48,4.15,4.89
+2026-12-19,municipio,MG,Belo Horizonte,gasolina,41,6.49,6.15,6.99
+2026-12-19,municipio,MG,Belo Horizonte,gasolina_aditivada,40,6.79,6.32,7.29
+2026-12-19,municipio,MG,Belo Horizonte,glp,23,113.55,99.0,145.0
+2026-12-19,municipio,MG,Belo Horizonte,gnv,3,5.42,5.39,5.49
+2026-12-19,municipio,MG,Betim,diesel,2,6.37,6.25,6.49
+2026-12-19,municipio,MG,Betim,diesel_s10,2,6.67,6.55,6.79
+2026-12-19,municipio,MG,Betim,etanol,10,4.41,4.19,4.59
+2026-12-19,municipio,MG,Betim,gasolina,10,6.26,5.95,6.49
+2026-12-19,municipio,MG,Betim,gasolina_aditivada,6,6.53,6.05,7.0
+2026-12-19,municipio,MG,Betim,glp,9,120.44,105.0,135.0
+2026-12-19,municipio,MG,Campo Belo,diesel,2,7.19,6.89,7.49
+2026-12-19,municipio,MG,Campo Belo,diesel_s10,3,7.15,6.89,7.69
+2026-12-19,municipio,MG,Campo Belo,etanol,7,4.47,4.39,4.49
+2026-12-19,municipio,MG,Campo Belo,gasolina,8,6.18,6.09,6.87
+2026-12-19,municipio,MG,Campo Belo,gasolina_aditivada,1,6.09,6.09,6.09
+2026-12-19,municipio,MG,Campo Belo,glp,7,120.71,120.0,125.0
+2026-12-19,municipio,MG,Caratinga,diesel,3,6.69,6.59,6.79
+2026-12-19,municipio,MG,Caratinga,diesel_s10,4,7.01,6.89,7.19
+2026-12-19,municipio,MG,Caratinga,etanol,7,4.43,4.37,4.49
+2026-12-19,municipio,MG,Caratinga,gasolina,7,6.37,6.29,6.39
+2026-12-19,municipio,MG,Caratinga,gasolina_aditivada,3,6.49,6.39,6.59
+2026-12-19,municipio,MG,Caratinga,glp,7,121.85,115.0,130.0
+2026-12-19,municipio,MG,Contagem,diesel,3,6.42,6.39,6.49
+2026-12-19,municipio,MG,Contagem,diesel_s10,3,6.79,6.69,6.99
+2026-12-19,municipio,MG,Contagem,etanol,9,4.25,4.17,4.49
+2026-12-19,municipio,MG,Contagem,gasolina,9,6.31,6.16,6.49
+2026-12-19,municipio,MG,Contagem,gasolina_aditivada,2,6.78,6.78,6.79
+2026-12-19,municipio,MG,Contagem,glp,7,120.57,103.99,140.0
+2026-12-19,municipio,MG,Contagem,gnv,2,4.99,4.89,5.09
+2026-12-19,municipio,MG,Coronel Fabriciano,diesel,4,6.22,6.2,6.29
+2026-12-19,municipio,MG,Coronel Fabriciano,diesel_s10,3,6.72,6.69,6.77
+2026-12-19,municipio,MG,Coronel Fabriciano,etanol,5,4.35,4.17,4.49
+2026-12-19,municipio,MG,Coronel Fabriciano,gasolina,7,6.18,6.15,6.26
+2026-12-19,municipio,MG,Coronel Fabriciano,gasolina_aditivada,3,6.53,6.46,6.6
+2026-12-19,municipio,MG,Coronel Fabriciano,glp,7,131.14,120.0,148.0
+2026-12-19,municipio,MG,Curvelo,diesel,6,6.72,6.39,6.87
+2026-12-19,municipio,MG,Curvelo,diesel_s10,6,6.96,6.58,7.14
+2026-12-19,municipio,MG,Curvelo,etanol,8,4.45,4.29,4.59
+2026-12-19,municipio,MG,Curvelo,gasolina,7,6.43,6.37,6.49
+2026-12-19,municipio,MG,Curvelo,gasolina_aditivada,6,6.6,6.49,6.69
+2026-12-19,municipio,MG,Curvelo,glp,7,105.42,95.0,125.0
+2026-12-19,municipio,MG,Divinopolis,diesel,4,6.72,6.49,6.89
+2026-12-19,municipio,MG,Divinopolis,diesel_s10,6,6.97,6.79,7.19
+2026-12-19,municipio,MG,Divinopolis,etanol,13,4.24,4.04,4.59
+2026-12-19,municipio,MG,Divinopolis,gasolina,14,6.05,5.89,6.39
+2026-12-19,municipio,MG,Divinopolis,gasolina_aditivada,6,6.16,5.99,6.34
+2026-12-19,municipio,MG,Divinopolis,glp,9,101.99,89.99,115.0
+2026-12-19,municipio,MG,Formiga,diesel,4,6.76,6.49,7.29
+2026-12-19,municipio,MG,Formiga,diesel_s10,3,6.89,6.69,6.99
+2026-12-19,municipio,MG,Formiga,etanol,7,4.43,4.29,4.69
+2026-12-19,municipio,MG,Formiga,gasolina,8,6.27,6.07,6.59
+2026-12-19,municipio,MG,Formiga,gasolina_aditivada,5,6.37,6.09,6.69
+2026-12-19,municipio,MG,Formiga,glp,7,113.85,105.0,120.0
+2026-12-19,municipio,MG,Governador Valadares,diesel,2,6.62,6.59,6.65
+2026-12-19,municipio,MG,Governador Valadares,diesel_s10,7,6.93,6.69,7.19
+2026-12-19,municipio,MG,Governador Valadares,etanol,9,4.25,4.08,4.39
+2026-12-19,municipio,MG,Governador Valadares,gasolina,9,6.15,5.97,6.49
+2026-12-19,municipio,MG,Governador Valadares,gasolina_aditivada,5,6.49,6.17,6.69
+2026-12-19,municipio,MG,Governador Valadares,glp,7,124.0,115.0,130.0
+2026-12-19,municipio,MG,Guaxupe,diesel,5,6.81,6.59,7.09
+2026-12-19,municipio,MG,Guaxupe,diesel_s10,8,6.93,6.65,7.29
+2026-12-19,municipio,MG,Guaxupe,etanol,8,4.2,4.09,4.49
+2026-12-19,municipio,MG,Guaxupe,gasolina,8,6.12,6.07,6.39
+2026-12-19,municipio,MG,Guaxupe,gasolina_aditivada,5,6.25,6.09,6.49
+2026-12-19,municipio,MG,Guaxupe,glp,5,102.0,100.0,105.0
+2026-12-19,municipio,MG,Ipatinga,diesel,3,6.27,6.27,6.27
+2026-12-19,municipio,MG,Ipatinga,diesel_s10,4,6.79,6.77,6.87
+2026-12-19,municipio,MG,Ipatinga,etanol,6,4.46,4.19,4.59
+2026-12-19,municipio,MG,Ipatinga,gasolina,9,6.23,6.09,6.29
+2026-12-19,municipio,MG,Ipatinga,gasolina_aditivada,6,6.51,6.36,6.63
+2026-12-19,municipio,MG,Ipatinga,glp,4,121.5,104.0,132.0
+2026-12-19,municipio,MG,Itajuba,diesel,3,6.9,6.89,6.93
+2026-12-19,municipio,MG,Itajuba,diesel_s10,6,7.09,6.86,7.44
+2026-12-19,municipio,MG,Itajuba,etanol,5,4.47,4.42,4.5
+2026-12-19,municipio,MG,Itajuba,gasolina,6,6.44,6.33,6.49
+2026-12-19,municipio,MG,Itajuba,gasolina_aditivada,6,6.58,6.35,6.89
+2026-12-19,municipio,MG,Itajuba,glp,5,97.8,80.0,115.0
+2026-12-19,municipio,MG,Itauna,diesel,3,6.59,6.49,6.79
+2026-12-19,municipio,MG,Itauna,diesel_s10,8,6.94,6.69,7.37
+2026-12-19,municipio,MG,Itauna,etanol,8,4.4,4.29,4.58
+2026-12-19,municipio,MG,Itauna,gasolina,8,6.25,6.09,6.29
+2026-12-19,municipio,MG,Itauna,gasolina_aditivada,5,6.58,6.49,6.79
+2026-12-19,municipio,MG,Itauna,glp,7,127.57,118.0,135.0
+2026-12-19,municipio,MG,Ituiutaba,diesel,6,6.65,6.39,6.89
+2026-12-19,municipio,MG,Ituiutaba,diesel_s10,8,6.86,6.39,7.39
+2026-12-19,municipio,MG,Ituiutaba,etanol,10,4.23,4.09,4.49
+2026-12-19,municipio,MG,Ituiutaba,gasolina,10,6.09,5.99,6.39
+2026-12-19,municipio,MG,Ituiutaba,gasolina_aditivada,2,6.14,6.09,6.19
+2026-12-19,municipio,MG,Ituiutaba,glp,8,104.74,94.99,118.0
+2026-12-19,municipio,MG,Janauba,diesel,5,7.0,6.59,7.59
+2026-12-19,municipio,MG,Janauba,diesel_s10,6,7.28,6.79,7.99
+2026-12-19,municipio,MG,Janauba,etanol,6,4.35,4.05,4.99
+2026-12-19,municipio,MG,Janauba,gasolina,6,6.13,5.85,6.99
+2026-12-19,municipio,MG,Janauba,gasolina_aditivada,2,6.87,6.56,7.19
+2026-12-19,municipio,MG,Janauba,glp,5,125.0,125.0,125.0
+2026-12-19,municipio,MG,Januaria,diesel,8,6.99,6.95,7.09
+2026-12-19,municipio,MG,Januaria,diesel_s10,7,7.47,7.39,7.69
+2026-12-19,municipio,MG,Januaria,etanol,8,4.37,4.29,4.49
+2026-12-19,municipio,MG,Januaria,gasolina,8,6.48,6.47,6.49
+2026-12-19,municipio,MG,Januaria,gasolina_aditivada,2,6.62,6.59,6.65
+2026-12-19,municipio,MG,Januaria,glp,7,131.85,119.0,138.0
+2026-12-19,municipio,MG,Joao Monlevade,diesel,4,6.65,6.59,6.69
+2026-12-19,municipio,MG,Joao Monlevade,diesel_s10,6,7.0,6.78,7.11
+2026-12-19,municipio,MG,Joao Monlevade,etanol,8,4.52,4.47,4.69
+2026-12-19,municipio,MG,Joao Monlevade,gasolina,8,6.29,6.19,6.35
+2026-12-19,municipio,MG,Joao Monlevade,gasolina_aditivada,6,6.45,6.29,6.69
+2026-12-19,municipio,MG,Joao Monlevade,glp,7,112.14,110.0,125.0
+2026-12-19,municipio,MG,Juiz de Fora,diesel,7,6.66,6.19,6.79
+2026-12-19,municipio,MG,Juiz de Fora,diesel_s10,13,6.89,6.39,7.29
+2026-12-19,municipio,MG,Juiz de Fora,etanol,13,4.78,4.44,4.89
+2026-12-19,municipio,MG,Juiz de Fora,gasolina,17,6.68,6.09,6.79
+2026-12-19,municipio,MG,Juiz de Fora,gasolina_aditivada,15,6.88,6.19,7.09
+2026-12-19,municipio,MG,Juiz de Fora,glp,15,100.86,84.99,115.0
+2026-12-19,municipio,MG,Lavras,diesel_s10,4,7.03,6.85,7.39
+2026-12-19,municipio,MG,Lavras,etanol,8,4.47,4.29,4.69
+2026-12-19,municipio,MG,Lavras,gasolina,10,6.22,5.78,6.39
+2026-12-19,municipio,MG,Lavras,gasolina_aditivada,9,6.41,5.78,6.74
+2026-12-19,municipio,MG,Lavras,glp,5,112.97,99.88,145.0
+2026-12-19,municipio,MG,Leopoldina,diesel,4,6.58,6.27,6.79
+2026-12-19,municipio,MG,Leopoldina,diesel_s10,5,6.73,6.47,6.89
+2026-12-19,municipio,MG,Leopoldina,etanol,8,4.83,4.59,4.89
+2026-12-19,municipio,MG,Leopoldina,gasolina,8,6.81,6.49,6.89
+2026-12-19,municipio,MG,Leopoldina,gasolina_aditivada,6,7.08,7.05,7.09
+2026-12-19,municipio,MG,Leopoldina,glp,7,108.14,100.0,120.0
+2026-12-19,municipio,MG,Monte Carmelo,diesel,3,6.55,6.49,6.63
+2026-12-19,municipio,MG,Monte Carmelo,diesel_s10,3,6.87,6.64,6.99
+2026-12-19,municipio,MG,Monte Carmelo,etanol,8,4.25,3.95,4.49
+2026-12-19,municipio,MG,Monte Carmelo,gasolina,7,6.07,5.89,6.29
+2026-12-19,municipio,MG,Monte Carmelo,gasolina_aditivada,4,6.29,6.09,6.49
+2026-12-19,municipio,MG,Monte Carmelo,glp,6,106.33,95.0,110.0
+2026-12-19,municipio,MG,Montes Claros,diesel,12,6.48,5.97,6.99
+2026-12-19,municipio,MG,Montes Claros,diesel_s10,10,6.8,6.26,7.39
+2026-12-19,municipio,MG,Montes Claros,etanol,13,4.36,4.15,4.49
+2026-12-19,municipio,MG,Montes Claros,gasolina,14,6.31,5.99,6.46
+2026-12-19,municipio,MG,Montes Claros,gasolina_aditivada,10,6.41,5.99,6.86
+2026-12-19,municipio,MG,Montes Claros,glp,23,116.99,99.0,128.0
+2026-12-19,municipio,MG,Muriae,diesel,3,6.79,6.79,6.79
+2026-12-19,municipio,MG,Muriae,diesel_s10,4,6.86,6.79,6.89
+2026-12-19,municipio,MG,Muriae,etanol,8,4.88,4.87,4.89
+2026-12-19,municipio,MG,Muriae,gasolina,8,6.79,6.77,6.8
+2026-12-19,municipio,MG,Muriae,gasolina_aditivada,8,6.89,6.77,7.09
+2026-12-19,municipio,MG,Muriae,glp,6,108.33,105.0,110.0
+2026-12-19,municipio,MG,Nova Lima,diesel_s10,7,6.91,6.59,7.19
+2026-12-19,municipio,MG,Nova Lima,etanol,8,4.48,4.38,4.69
+2026-12-19,municipio,MG,Nova Lima,gasolina,8,6.37,6.25,6.69
+2026-12-19,municipio,MG,Nova Lima,gasolina_aditivada,5,6.73,6.35,6.99
+2026-12-19,municipio,MG,Nova Lima,glp,7,114.55,108.0,134.9
+2026-12-19,municipio,MG,Oliveira,glp,4,110.0,110.0,110.0
+2026-12-19,municipio,MG,Ouro Preto,diesel,3,7.0,6.84,7.19
+2026-12-19,municipio,MG,Ouro Preto,diesel_s10,4,7.22,7.09,7.29
+2026-12-19,municipio,MG,Ouro Preto,etanol,5,4.43,4.37,4.59
+2026-12-19,municipio,MG,Ouro Preto,gasolina,6,6.25,6.19,6.28
+2026-12-19,municipio,MG,Ouro Preto,gasolina_aditivada,5,6.43,6.35,6.69
+2026-12-19,municipio,MG,Ouro Preto,glp,4,109.75,105.0,114.0
+2026-12-19,municipio,MG,Para de Minas,diesel,7,6.63,6.39,6.99
+2026-12-19,municipio,MG,Para de Minas,diesel_s10,6,6.98,6.74,7.29
+2026-12-19,municipio,MG,Para de Minas,etanol,6,4.44,4.39,4.69
+2026-12-19,municipio,MG,Para de Minas,gasolina,8,6.3,6.27,6.39
+2026-12-19,municipio,MG,Para de Minas,gasolina_aditivada,7,6.48,6.37,6.69
+2026-12-19,municipio,MG,Para de Minas,glp,7,104.71,94.99,129.0
+2026-12-19,municipio,MG,Paracatu,diesel,4,6.63,6.49,6.8
+2026-12-19,municipio,MG,Paracatu,diesel_s10,6,6.86,6.59,6.99
+2026-12-19,municipio,MG,Paracatu,etanol,6,4.26,4.19,4.59
+2026-12-19,municipio,MG,Paracatu,gasolina,6,6.19,6.09,6.34
+2026-12-19,municipio,MG,Paracatu,gasolina_aditivada,3,6.33,6.19,6.47
+2026-12-19,municipio,MG,Paracatu,glp,6,114.16,105.0,120.0
+2026-12-19,municipio,MG,Passos,diesel,8,6.55,6.39,6.79
+2026-12-19,municipio,MG,Passos,diesel_s10,9,6.92,6.59,7.49
+2026-12-19,municipio,MG,Passos,etanol,10,4.21,3.99,4.69
+2026-12-19,municipio,MG,Passos,gasolina,10,6.05,5.89,6.79
+2026-12-19,municipio,MG,Passos,gasolina_aditivada,6,6.26,5.89,6.99
+2026-12-19,municipio,MG,Passos,glp,7,112.14,105.0,120.0
+2026-12-19,municipio,MG,Patrocinio,diesel,8,6.88,6.59,7.29
+2026-12-19,municipio,MG,Patrocinio,diesel_s10,7,7.1,6.59,7.59
+2026-12-19,municipio,MG,Patrocinio,etanol,8,4.63,4.19,4.89
+2026-12-19,municipio,MG,Patrocinio,gasolina,8,6.5,6.29,6.89
+2026-12-19,municipio,MG,Patrocinio,gasolina_aditivada,5,6.58,6.29,6.99
+2026-12-19,municipio,MG,Patrocinio,glp,7,114.85,110.0,119.0
+2026-12-19,municipio,MG,Pocos de Caldas,diesel,6,6.89,6.79,7.0
+2026-12-19,municipio,MG,Pocos de Caldas,diesel_s10,9,7.18,6.39,7.69
+2026-12-19,municipio,MG,Pocos de Caldas,etanol,10,4.37,4.09,4.59
+2026-12-19,municipio,MG,Pocos de Caldas,gasolina,10,6.51,6.09,6.69
+2026-12-19,municipio,MG,Pocos de Caldas,gasolina_aditivada,7,6.74,6.39,6.89
+2026-12-19,municipio,MG,Pocos de Caldas,glp,7,123.99,120.0,125.0
+2026-12-19,municipio,MG,Sabara,diesel,2,6.59,6.39,6.79
+2026-12-19,municipio,MG,Sabara,diesel_s10,5,6.88,6.69,7.29
+2026-12-19,municipio,MG,Sabara,etanol,7,4.49,4.28,4.59
+2026-12-19,municipio,MG,Sabara,gasolina,8,6.41,6.28,6.49
+2026-12-19,municipio,MG,Sabara,gasolina_aditivada,4,6.64,6.39,6.79
+2026-12-19,municipio,MG,Sabara,glp,6,131.66,130.0,135.0
+2026-12-19,municipio,MG,Sao Joao Del Rei,diesel,5,6.44,6.39,6.49
+2026-12-19,municipio,MG,Sao Joao Del Rei,diesel_s10,6,6.92,6.87,6.99
+2026-12-19,municipio,MG,Sao Joao Del Rei,etanol,6,4.33,4.27,4.49
+2026-12-19,municipio,MG,Sao Joao Del Rei,gasolina,8,6.45,6.4,6.49
+2026-12-19,municipio,MG,Sao Joao Del Rei,gasolina_aditivada,4,6.73,6.65,6.85
+2026-12-19,municipio,MG,Sao Joao Del Rei,glp,7,111.42,109.99,115.0
+2026-12-19,municipio,MG,Sao Sebastiao do Paraiso,diesel,1,6.79,6.79,6.79
+2026-12-19,municipio,MG,Sao Sebastiao do Paraiso,diesel_s10,2,6.99,6.99,6.99
+2026-12-19,municipio,MG,Sao Sebastiao do Paraiso,etanol,2,4.29,4.29,4.29
+2026-12-19,municipio,MG,Sao Sebastiao do Paraiso,gasolina,2,6.09,6.09,6.09
+2026-12-19,municipio,MG,Sao Sebastiao do Paraiso,gasolina_aditivada,1,6.09,6.09,6.09
+2026-12-19,municipio,MG,Sao Sebastiao do Paraiso,glp,8,110.0,100.0,120.0
+2026-12-19,municipio,MG,Sete Lagoas,diesel,7,6.24,6.19,6.39
+2026-12-19,municipio,MG,Sete Lagoas,diesel_s10,8,6.7,6.49,6.99
+2026-12-19,municipio,MG,Sete Lagoas,etanol,9,4.14,3.98,4.39
+2026-12-19,municipio,MG,Sete Lagoas,gasolina,14,5.94,5.85,6.09
+2026-12-19,municipio,MG,Sete Lagoas,gasolina_aditivada,13,6.01,5.89,6.29
+2026-12-19,municipio,MG,Sete Lagoas,glp,8,108.74,95.0,120.0
+2026-12-19,municipio,MG,Sete Lagoas,gnv,2,5.19,5.19,5.19
+2026-12-19,municipio,MG,Teofilo Otoni,diesel,4,6.62,6.42,6.79
+2026-12-19,municipio,MG,Teofilo Otoni,diesel_s10,7,6.88,6.52,7.39
+2026-12-19,municipio,MG,Teofilo Otoni,etanol,8,4.28,4.14,4.59
+2026-12-19,municipio,MG,Teofilo Otoni,gasolina,8,6.08,5.79,6.99
+2026-12-19,municipio,MG,Teofilo Otoni,gasolina_aditivada,4,6.13,5.87,6.39
+2026-12-19,municipio,MG,Teofilo Otoni,glp,7,126.71,110.0,135.0
+2026-12-19,municipio,MG,Teofilo Otoni,gnv,1,5.45,5.45,5.45
+2026-12-19,municipio,MG,Timoteo,diesel,5,6.21,6.2,6.27
+2026-12-19,municipio,MG,Timoteo,diesel_s10,4,6.71,6.7,6.77
+2026-12-19,municipio,MG,Timoteo,etanol,7,4.43,4.17,4.51
+2026-12-19,municipio,MG,Timoteo,gasolina,7,6.18,6.15,6.26
+2026-12-19,municipio,MG,Timoteo,gasolina_aditivada,4,6.32,6.19,6.46
+2026-12-19,municipio,MG,Timoteo,glp,6,115.83,110.0,120.0
+2026-12-19,municipio,MG,Tres Coracoes,diesel,4,6.94,6.49,7.09
+2026-12-19,municipio,MG,Tres Coracoes,diesel_s10,5,7.35,6.99,7.59
+2026-12-19,municipio,MG,Tres Coracoes,etanol,8,4.6,4.49,4.89
+2026-12-19,municipio,MG,Tres Coracoes,gasolina,8,6.66,6.57,6.79
+2026-12-19,municipio,MG,Tres Coracoes,gasolina_aditivada,6,6.83,6.67,6.89
+2026-12-19,municipio,MG,Tres Coracoes,glp,7,98.57,85.0,110.0
+2026-12-19,municipio,MG,Uberaba,diesel,7,6.78,6.49,6.99
+2026-12-19,municipio,MG,Uberaba,diesel_s10,12,6.96,6.49,7.99
+2026-12-19,municipio,MG,Uberaba,etanol,13,4.21,3.89,4.59
+2026-12-19,municipio,MG,Uberaba,gasolina,13,6.05,5.67,6.59
+2026-12-19,municipio,MG,Uberaba,gasolina_aditivada,7,6.19,5.79,6.89
+2026-12-19,municipio,MG,Uberaba,glp,8,104.75,90.0,120.0
+2026-12-19,municipio,MG,Uberlandia,diesel,5,6.67,6.49,6.89
+2026-12-19,municipio,MG,Uberlandia,diesel_s10,12,6.88,6.49,7.09
+2026-12-19,municipio,MG,Uberlandia,etanol,21,4.4,3.98,4.49
+2026-12-19,municipio,MG,Uberlandia,gasolina,21,6.5,5.97,6.59
+2026-12-19,municipio,MG,Uberlandia,gasolina_aditivada,19,6.78,6.17,7.07
+2026-12-19,municipio,MG,Uberlandia,glp,12,97.57,87.99,120.0
+2026-12-19,municipio,MG,Unai,diesel,2,6.72,6.69,6.75
+2026-12-19,municipio,MG,Unai,diesel_s10,1,6.79,6.79,6.79
+2026-12-19,municipio,MG,Unai,etanol,3,4.24,4.15,4.39
+2026-12-19,municipio,MG,Unai,gasolina,3,6.15,6.09,6.19
+2026-12-19,municipio,MG,Unai,gasolina_aditivada,3,6.29,6.19,6.39
+2026-12-19,municipio,MG,Unai,glp,2,120.0,110.0,130.0
+2026-12-19,municipio,MG,Varginha,diesel,2,6.99,6.99,6.99
+2026-12-19,municipio,MG,Varginha,diesel_s10,3,7.29,6.99,7.59
+2026-12-19,municipio,MG,Varginha,etanol,3,4.49,4.39,4.59
+2026-12-19,municipio,MG,Varginha,gasolina,3,6.35,5.99,6.69
+2026-12-19,municipio,MG,Varginha,gasolina_aditivada,3,6.52,6.19,6.79
+2026-12-19,municipio,MG,Varginha,glp,7,111.42,95.0,120.0
+2026-12-19,municipio,MG,Vicosa,diesel,2,7.09,6.99,7.19
+2026-12-19,municipio,MG,Vicosa,diesel_s10,5,7.18,6.99,7.39
+2026-12-19,municipio,MG,Vicosa,etanol,7,4.38,4.14,4.55
+2026-12-19,municipio,MG,Vicosa,gasolina,8,6.56,6.29,6.66
+2026-12-19,municipio,MG,Vicosa,gasolina_aditivada,6,6.8,6.69,6.99
+2026-12-19,municipio,MG,Vicosa,glp,7,116.42,105.0,120.0
+2026-12-19,municipio,MS,Campo Grande,diesel,11,6.66,6.48,6.89
+2026-12-19,municipio,MS,Campo Grande,diesel_s10,16,7.17,6.5,7.59
+2026-12-19,municipio,MS,Campo Grande,etanol,18,4.09,3.94,4.25
+2026-12-19,municipio,MS,Campo Grande,gasolina,23,6.27,6.05,6.49
+2026-12-19,municipio,MS,Campo Grande,gasolina_aditivada,18,6.5,6.05,6.79
+2026-12-19,municipio,MS,Campo Grande,glp,28,113.74,100.0,136.0
+2026-12-19,municipio,MS,Campo Grande,gnv,2,4.54,4.49,4.59
+2026-12-19,municipio,MS,Corumba,diesel,1,7.58,7.58,7.58
+2026-12-19,municipio,MS,Corumba,etanol,1,4.97,4.97,4.97
+2026-12-19,municipio,MS,Corumba,gasolina,6,6.98,6.89,7.06
+2026-12-19,municipio,MS,Corumba,gasolina_aditivada,5,7.05,6.95,7.18
+2026-12-19,municipio,MS,Corumba,glp,6,134.16,129.99,140.0
+2026-12-19,municipio,MS,Dourados,diesel,10,6.99,6.69,7.56
+2026-12-19,municipio,MS,Dourados,diesel_s10,10,7.35,7.09,7.79
+2026-12-19,municipio,MS,Dourados,etanol,11,4.28,4.07,4.7
+2026-12-19,municipio,MS,Dourados,gasolina,14,6.67,6.55,7.29
+2026-12-19,municipio,MS,Dourados,gasolina_aditivada,10,6.79,6.56,7.49
+2026-12-19,municipio,MS,Dourados,glp,14,121.5,115.0,145.0
+2026-12-19,municipio,MS,Ponta Pora,diesel,6,7.17,6.99,7.49
+2026-12-19,municipio,MS,Ponta Pora,diesel_s10,4,7.53,7.28,7.79
+2026-12-19,municipio,MS,Ponta Pora,etanol,5,4.28,4.25,4.33
+2026-12-19,municipio,MS,Ponta Pora,gasolina,6,6.6,6.29,6.89
+2026-12-19,municipio,MS,Ponta Pora,gasolina_aditivada,7,6.66,6.39,6.99
+2026-12-19,municipio,MS,Ponta Pora,glp,6,128.98,120.0,140.0
+2026-12-19,municipio,MS,Tres Lagoas,diesel,6,7.17,6.79,7.29
+2026-12-19,municipio,MS,Tres Lagoas,diesel_s10,5,7.44,7.09,7.59
+2026-12-19,municipio,MS,Tres Lagoas,etanol,7,4.25,4.09,4.39
+2026-12-19,municipio,MS,Tres Lagoas,gasolina,9,6.49,6.34,6.79
+2026-12-19,municipio,MS,Tres Lagoas,gasolina_aditivada,3,6.8,6.57,7.19
+2026-12-19,municipio,MS,Tres Lagoas,glp,9,133.88,125.0,160.0
+2026-12-19,municipio,MT,Alta Floresta,diesel,6,7.57,7.5,7.65
+2026-12-19,municipio,MT,Alta Floresta,diesel_s10,3,7.77,7.7,7.85
+2026-12-19,municipio,MT,Alta Floresta,etanol,8,4.21,4.12,4.32
+2026-12-19,municipio,MT,Alta Floresta,gasolina,8,6.7,6.43,7.07
+2026-12-19,municipio,MT,Alta Floresta,gasolina_aditivada,4,6.97,6.6,7.21
+2026-12-19,municipio,MT,Alta Floresta,glp,7,140.42,115.0,145.0
+2026-12-19,municipio,MT,Caceres,diesel,5,6.71,6.59,6.97
+2026-12-19,municipio,MT,Caceres,diesel_s10,8,6.82,6.59,6.99
+2026-12-19,municipio,MT,Caceres,etanol,8,4.35,4.35,4.35
+2026-12-19,municipio,MT,Caceres,gasolina,8,6.64,6.63,6.67
+2026-12-19,municipio,MT,Caceres,gasolina_aditivada,6,6.73,6.63,6.85
+2026-12-19,municipio,MT,Caceres,glp,10,125.4,125.0,129.0
+2026-12-19,municipio,MT,Cuiaba,diesel,9,7.11,6.45,7.69
+2026-12-19,municipio,MT,Cuiaba,diesel_s10,9,7.35,6.97,7.79
+2026-12-19,municipio,MT,Cuiaba,etanol,19,4.35,4.17,4.39
+2026-12-19,municipio,MT,Cuiaba,gasolina,19,6.91,6.59,6.99
+2026-12-19,municipio,MT,Cuiaba,gasolina_aditivada,9,7.08,6.59,7.49
+2026-12-19,municipio,MT,Cuiaba,glp,24,125.08,104.99,140.0
+2026-12-19,municipio,MT,Cuiaba,gnv,1,3.99,3.99,3.99
+2026-12-19,municipio,MT,Rondonopolis,diesel,13,7.01,6.29,7.49
+2026-12-19,municipio,MT,Rondonopolis,diesel_s10,14,7.08,6.29,7.59
+2026-12-19,municipio,MT,Rondonopolis,etanol,16,4.2,3.95,4.29
+2026-12-19,municipio,MT,Rondonopolis,gasolina,16,6.49,6.09,6.99
+2026-12-19,municipio,MT,Rondonopolis,gasolina_aditivada,9,6.6,6.39,6.79
+2026-12-19,municipio,MT,Rondonopolis,glp,7,133.85,125.0,140.0
+2026-12-19,municipio,MT,Sinop,diesel,4,7.06,6.49,7.29
+2026-12-19,municipio,MT,Sinop,diesel_s10,6,7.22,6.49,7.99
+2026-12-19,municipio,MT,Sinop,etanol,7,4.02,3.72,4.09
+2026-12-19,municipio,MT,Sinop,gasolina,8,6.41,5.73,6.99
+2026-12-19,municipio,MT,Sinop,gasolina_aditivada,6,6.73,6.49,6.99
+2026-12-19,municipio,MT,Sinop,glp,10,141.5,125.0,145.0
+2026-12-19,municipio,MT,Sorriso,diesel,4,6.86,6.47,7.49
+2026-12-19,municipio,MT,Sorriso,diesel_s10,4,7.24,6.59,7.79
+2026-12-19,municipio,MT,Sorriso,etanol,7,4.12,3.9,4.29
+2026-12-19,municipio,MT,Sorriso,gasolina,7,6.68,6.25,6.89
+2026-12-19,municipio,MT,Sorriso,gasolina_aditivada,5,6.85,6.59,7.09
+2026-12-19,municipio,MT,Sorriso,glp,9,142.0,135.0,145.0
+2026-12-19,municipio,MT,Varzea Grande,diesel,10,6.94,6.43,7.49
+2026-12-19,municipio,MT,Varzea Grande,diesel_s10,10,7.34,6.43,7.79
+2026-12-19,municipio,MT,Varzea Grande,etanol,17,4.37,4.35,4.39
+2026-12-19,municipio,MT,Varzea Grande,gasolina,17,6.86,6.75,6.99
+2026-12-19,municipio,MT,Varzea Grande,gasolina_aditivada,11,7.11,6.95,7.49
+2026-12-19,municipio,MT,Varzea Grande,glp,17,119.11,95.0,135.0
+2026-12-19,municipio,MT,Varzea Grande,gnv,1,3.99,3.99,3.99
+2026-12-19,municipio,PA,Abaetetuba,diesel,1,7.63,7.63,7.63
+2026-12-19,municipio,PA,Abaetetuba,diesel_s10,6,7.15,6.65,7.79
+2026-12-19,municipio,PA,Abaetetuba,gasolina,6,6.87,6.49,7.19
+2026-12-19,municipio,PA,Abaetetuba,gasolina_aditivada,3,7.07,6.69,7.55
+2026-12-19,municipio,PA,Abaetetuba,glp,6,113.0,113.0,113.0
+2026-12-19,municipio,PA,Altamira,diesel,9,7.85,7.52,8.33
+2026-12-19,municipio,PA,Altamira,diesel_s10,10,8.11,7.52,8.53
+2026-12-19,municipio,PA,Altamira,etanol,5,5.71,5.68,5.82
+2026-12-19,municipio,PA,Altamira,gasolina,10,7.26,6.79,7.42
+2026-12-19,municipio,PA,Altamira,gasolina_aditivada,4,7.34,7.19,7.41
+2026-12-19,municipio,PA,Altamira,glp,7,133.28,118.0,140.0
+2026-12-19,municipio,PA,Ananindeua,diesel_s10,6,6.82,6.39,7.59
+2026-12-19,municipio,PA,Ananindeua,etanol,7,4.46,4.24,5.25
+2026-12-19,municipio,PA,Ananindeua,gasolina,11,5.78,5.59,5.95
+2026-12-19,municipio,PA,Ananindeua,gasolina_aditivada,10,6.07,5.89,6.54
+2026-12-19,municipio,PA,Ananindeua,glp,13,109.15,99.0,119.0
+2026-12-19,municipio,PA,Belem,diesel_s10,4,7.0,6.71,7.39
+2026-12-19,municipio,PA,Belem,etanol,9,4.48,4.13,4.99
+2026-12-19,municipio,PA,Belem,gasolina,19,6.27,5.57,6.59
+2026-12-19,municipio,PA,Belem,gasolina_aditivada,15,6.93,6.29,7.89
+2026-12-19,municipio,PA,Belem,glp,25,117.19,109.99,139.0
+2026-12-19,municipio,PA,Castanhal,diesel,5,6.87,6.79,7.23
+2026-12-19,municipio,PA,Castanhal,diesel_s10,6,6.89,6.33,7.5
+2026-12-19,municipio,PA,Castanhal,etanol,6,4.74,4.59,4.99
+2026-12-19,municipio,PA,Castanhal,gasolina,7,6.21,5.57,6.74
+2026-12-19,municipio,PA,Castanhal,gasolina_aditivada,6,6.47,6.29,6.78
+2026-12-19,municipio,PA,Castanhal,glp,4,115.0,115.0,115.0
+2026-12-19,municipio,PA,Conceicao do Araguaia,diesel,4,7.43,6.99,7.89
+2026-12-19,municipio,PA,Conceicao do Araguaia,diesel_s10,4,7.51,6.99,7.99
+2026-12-19,municipio,PA,Conceicao do Araguaia,etanol,2,5.6,5.45,5.75
+2026-12-19,municipio,PA,Conceicao do Araguaia,gasolina,6,6.75,6.67,6.99
+2026-12-19,municipio,PA,Conceicao do Araguaia,gasolina_aditivada,3,6.81,6.69,7.05
+2026-12-19,municipio,PA,Conceicao do Araguaia,glp,5,110.0,110.0,110.0
+2026-12-19,municipio,PA,Maraba,diesel,7,7.05,6.74,7.81
+2026-12-19,municipio,PA,Maraba,diesel_s10,7,7.04,6.94,7.27
+2026-12-19,municipio,PA,Maraba,etanol,8,4.8,4.49,5.1
+2026-12-19,municipio,PA,Maraba,gasolina,11,6.4,6.14,6.69
+2026-12-19,municipio,PA,Maraba,gasolina_aditivada,5,6.51,6.3,6.65
+2026-12-19,municipio,PA,Maraba,glp,10,129.5,120.0,135.0
+2026-12-19,municipio,PA,Paragominas,diesel,2,6.8,6.55,7.05
+2026-12-19,municipio,PA,Paragominas,diesel_s10,6,7.14,6.78,7.49
+2026-12-19,municipio,PA,Paragominas,etanol,3,5.1,4.8,5.35
+2026-12-19,municipio,PA,Paragominas,gasolina,7,6.87,6.59,7.28
+2026-12-19,municipio,PA,Paragominas,gasolina_aditivada,5,6.95,6.69,7.39
+2026-12-19,municipio,PA,Paragominas,glp,5,143.0,135.0,145.0
+2026-12-19,municipio,PA,Parauapebas,diesel,4,7.55,6.99,8.08
+2026-12-19,municipio,PA,Parauapebas,diesel_s10,10,7.53,7.19,7.77
+2026-12-19,municipio,PA,Parauapebas,etanol,10,4.95,4.67,5.49
+2026-12-19,municipio,PA,Parauapebas,gasolina,13,6.68,6.35,7.18
+2026-12-19,municipio,PA,Parauapebas,gasolina_aditivada,5,7.0,6.73,7.38
+2026-12-19,municipio,PA,Parauapebas,glp,6,135.0,135.0,135.0
+2026-12-19,municipio,PA,Santarem,glp,15,95.13,89.5,110.0
+2026-12-19,municipio,PB,Bayeux,diesel_s10,8,7.0,6.99,7.09
+2026-12-19,municipio,PB,Bayeux,etanol,7,4.3,4.24,4.49
+2026-12-19,municipio,PB,Bayeux,gasolina,8,6.19,6.17,6.29
+2026-12-19,municipio,PB,Bayeux,gasolina_aditivada,3,6.42,6.29,6.59
+2026-12-19,municipio,PB,Bayeux,glp,6,120.83,120.0,125.0
+2026-12-19,municipio,PB,Bayeux,gnv,4,4.94,4.89,4.99
+2026-12-19,municipio,PB,Cabedelo,diesel,3,7.22,6.99,7.39
+2026-12-19,municipio,PB,Cabedelo,diesel_s10,3,7.26,6.92,7.48
+2026-12-19,municipio,PB,Cabedelo,etanol,7,4.62,4.39,5.13
+2026-12-19,municipio,PB,Cabedelo,gasolina,8,6.28,6.18,6.47
+2026-12-19,municipio,PB,Cabedelo,gasolina_aditivada,5,6.52,6.18,6.99
+2026-12-19,municipio,PB,Cabedelo,glp,4,120.5,120.0,122.0
+2026-12-19,municipio,PB,Cabedelo,gnv,1,4.99,4.99,4.99
+2026-12-19,municipio,PB,Campina Grande,diesel,12,6.98,6.79,7.39
+2026-12-19,municipio,PB,Campina Grande,diesel_s10,15,7.15,6.79,7.59
+2026-12-19,municipio,PB,Campina Grande,etanol,16,4.67,4.25,4.79
+2026-12-19,municipio,PB,Campina Grande,gasolina,16,6.29,6.04,6.39
+2026-12-19,municipio,PB,Campina Grande,gasolina_aditivada,12,6.45,6.04,6.69
+2026-12-19,municipio,PB,Campina Grande,glp,10,107.2,95.0,120.0
+2026-12-19,municipio,PB,Campina Grande,gnv,3,5.67,5.67,5.67
+2026-12-19,municipio,PB,Joao Pessoa,diesel,5,6.84,6.59,6.99
+2026-12-19,municipio,PB,Joao Pessoa,diesel_s10,12,7.01,6.89,7.19
+2026-12-19,municipio,PB,Joao Pessoa,etanol,16,4.31,4.26,4.49
+2026-12-19,municipio,PB,Joao Pessoa,gasolina,19,6.19,6.16,6.29
+2026-12-19,municipio,PB,Joao Pessoa,gasolina_aditivada,10,6.5,6.35,6.67
+2026-12-19,municipio,PB,Joao Pessoa,glp,23,106.73,92.99,120.0
+2026-12-19,municipio,PB,Joao Pessoa,gnv,3,4.99,4.99,4.99
+2026-12-19,municipio,PB,Patos,diesel,7,7.04,6.74,7.29
+2026-12-19,municipio,PB,Patos,diesel_s10,7,7.35,7.19,7.79
+2026-12-19,municipio,PB,Patos,etanol,7,4.81,4.59,5.25
+2026-12-19,municipio,PB,Patos,gasolina,9,6.21,5.99,6.55
+2026-12-19,municipio,PB,Patos,gasolina_aditivada,6,6.27,5.99,6.62
+2026-12-19,municipio,PB,Patos,glp,6,118.66,115.0,120.0
+2026-12-19,municipio,PB,Patos,gnv,1,6.15,6.15,6.15
+2026-12-19,municipio,PB,Sousa,diesel,3,7.11,6.95,7.39
+2026-12-19,municipio,PB,Sousa,diesel_s10,7,7.33,6.95,7.59
+2026-12-19,municipio,PB,Sousa,etanol,4,5.35,4.99,5.59
+2026-12-19,municipio,PB,Sousa,gasolina,7,6.28,6.15,6.49
+2026-12-19,municipio,PB,Sousa,gasolina_aditivada,5,6.42,6.28,6.59
+2026-12-19,municipio,PB,Sousa,glp,3,115.0,115.0,115.0
+2026-12-19,municipio,PE,Araripina,diesel_s10,9,6.66,6.29,7.69
+2026-12-19,municipio,PE,Araripina,etanol,4,4.99,4.99,4.99
+2026-12-19,municipio,PE,Araripina,gasolina,10,6.98,6.89,6.99
+2026-12-19,municipio,PE,Araripina,gasolina_aditivada,8,6.99,6.89,7.09
+2026-12-19,municipio,PE,Araripina,glp,7,110.71,110.0,115.0
+2026-12-19,municipio,PE,Arcoverde,diesel,1,6.68,6.68,6.68
+2026-12-19,municipio,PE,Arcoverde,diesel_s10,8,6.84,6.59,7.69
+2026-12-19,municipio,PE,Arcoverde,etanol,7,5.1,4.79,6.09
+2026-12-19,municipio,PE,Arcoverde,gasolina,8,6.4,6.25,7.29
+2026-12-19,municipio,PE,Arcoverde,gasolina_aditivada,6,6.51,6.29,7.39
+2026-12-19,municipio,PE,Arcoverde,glp,5,99.6,95.0,105.0
+2026-12-19,municipio,PE,Cabo de Santo Agostinho,diesel_s10,7,6.67,6.57,6.99
+2026-12-19,municipio,PE,Cabo de Santo Agostinho,etanol,5,4.94,4.93,4.95
+2026-12-19,municipio,PE,Cabo de Santo Agostinho,gasolina,7,6.73,6.67,6.78
+2026-12-19,municipio,PE,Cabo de Santo Agostinho,gasolina_aditivada,4,6.91,6.79,7.05
+2026-12-19,municipio,PE,Cabo de Santo Agostinho,glp,7,93.57,90.0,100.0
+2026-12-19,municipio,PE,Cabo de Santo Agostinho,gnv,3,4.89,4.89,4.89
+2026-12-19,municipio,PE,Caruaru,diesel_s10,15,6.76,6.55,7.19
+2026-12-19,municipio,PE,Caruaru,etanol,15,4.7,4.39,4.89
+2026-12-19,municipio,PE,Caruaru,gasolina,17,6.48,6.45,6.64
+2026-12-19,municipio,PE,Caruaru,gasolina_aditivada,11,6.53,6.45,6.65
+2026-12-19,municipio,PE,Caruaru,glp,10,95.69,93.0,100.0
+2026-12-19,municipio,PE,Caruaru,gnv,1,4.89,4.89,4.89
+2026-12-19,municipio,PE,Garanhuns,diesel_s10,6,6.64,6.63,6.66
+2026-12-19,municipio,PE,Garanhuns,etanol,8,4.74,4.71,4.76
+2026-12-19,municipio,PE,Garanhuns,gasolina,10,6.05,6.03,6.09
+2026-12-19,municipio,PE,Garanhuns,gasolina_aditivada,7,6.21,6.04,6.29
+2026-12-19,municipio,PE,Garanhuns,glp,6,118.33,109.99,120.0
+2026-12-19,municipio,PE,Goiana,diesel,1,6.59,6.59,6.59
+2026-12-19,municipio,PE,Goiana,diesel_s10,5,6.59,6.59,6.59
+2026-12-19,municipio,PE,Goiana,etanol,6,4.95,4.95,4.95
+2026-12-19,municipio,PE,Goiana,gasolina,6,6.71,6.65,6.75
+2026-12-19,municipio,PE,Goiana,gasolina_aditivada,5,6.91,6.65,7.05
+2026-12-19,municipio,PE,Goiana,glp,4,98.75,95.0,100.0
+2026-12-19,municipio,PE,Goiana,gnv,2,4.84,4.79,4.89
+2026-12-19,municipio,PE,Igarassu,diesel_s10,7,6.63,6.59,6.79
+2026-12-19,municipio,PE,Igarassu,etanol,7,4.94,4.93,4.95
+2026-12-19,municipio,PE,Igarassu,gasolina,8,6.73,6.63,6.75
+2026-12-19,municipio,PE,Igarassu,gasolina_aditivada,4,6.92,6.85,7.05
+2026-12-19,municipio,PE,Igarassu,glp,7,106.42,100.0,115.0
+2026-12-19,municipio,PE,Igarassu,gnv,4,4.89,4.89,4.89
+2026-12-19,municipio,PE,Jaboatao dos Guararapes,diesel_s10,11,6.78,6.59,6.99
+2026-12-19,municipio,PE,Jaboatao dos Guararapes,etanol,14,4.95,4.79,4.99
+2026-12-19,municipio,PE,Jaboatao dos Guararapes,gasolina,14,6.74,6.59,6.79
+2026-12-19,municipio,PE,Jaboatao dos Guararapes,gasolina_aditivada,13,6.93,6.77,7.09
+2026-12-19,municipio,PE,Jaboatao dos Guararapes,glp,11,105.36,98.99,125.0
+2026-12-19,municipio,PE,Jaboatao dos Guararapes,gnv,4,4.89,4.89,4.89
+2026-12-19,municipio,PE,Lajedo,diesel_s10,6,6.57,6.29,6.79
+2026-12-19,municipio,PE,Lajedo,etanol,4,5.2,4.58,6.49
+2026-12-19,municipio,PE,Lajedo,gasolina,6,5.93,5.85,5.99
+2026-12-19,municipio,PE,Lajedo,gasolina_aditivada,4,6.0,5.85,6.08
+2026-12-19,municipio,PE,Lajedo,glp,3,103.33,100.0,105.0
+2026-12-19,municipio,PE,Olinda,diesel_s10,6,7.06,6.58,7.49
+2026-12-19,municipio,PE,Olinda,etanol,10,4.94,4.93,4.95
+2026-12-19,municipio,PE,Olinda,gasolina,10,6.74,6.73,6.75
+2026-12-19,municipio,PE,Olinda,gasolina_aditivada,7,6.86,6.73,6.99
+2026-12-19,municipio,PE,Olinda,glp,10,101.5,95.0,110.0
+2026-12-19,municipio,PE,Olinda,gnv,1,4.89,4.89,4.89
+2026-12-19,municipio,PE,Paulista,diesel_s10,9,6.68,6.55,6.99
+2026-12-19,municipio,PE,Paulista,etanol,9,4.94,4.92,4.95
+2026-12-19,municipio,PE,Paulista,gasolina,9,6.74,6.71,6.75
+2026-12-19,municipio,PE,Paulista,gasolina_aditivada,7,6.87,6.75,6.95
+2026-12-19,municipio,PE,Paulista,glp,10,103.99,99.99,115.0
+2026-12-19,municipio,PE,Paulista,gnv,2,4.89,4.89,4.89
+2026-12-19,municipio,PE,Petrolina,diesel,7,7.11,7.08,7.29
+2026-12-19,municipio,PE,Petrolina,diesel_s10,15,7.14,7.08,7.68
+2026-12-19,municipio,PE,Petrolina,etanol,16,5.08,5.04,5.19
+2026-12-19,municipio,PE,Petrolina,gasolina,17,6.89,6.82,6.99
+2026-12-19,municipio,PE,Petrolina,gasolina_aditivada,16,6.92,6.82,7.19
+2026-12-19,municipio,PE,Petrolina,glp,12,115.58,102.99,130.0
+2026-12-19,municipio,PE,Recife,diesel_s10,17,6.75,6.39,7.19
+2026-12-19,municipio,PE,Recife,etanol,27,4.91,4.39,4.99
+2026-12-19,municipio,PE,Recife,gasolina,28,6.73,6.55,6.79
+2026-12-19,municipio,PE,Recife,gasolina_aditivada,26,6.91,6.55,7.09
+2026-12-19,municipio,PE,Recife,glp,15,104.33,99.99,110.0
+2026-12-19,municipio,PE,Recife,gnv,10,4.89,4.89,4.89
+2026-12-19,municipio,PE,Salgueiro,diesel_s10,7,6.53,6.19,7.19
+2026-12-19,municipio,PE,Salgueiro,etanol,5,5.55,5.49,5.59
+2026-12-19,municipio,PE,Salgueiro,gasolina,8,6.8,6.79,6.89
+2026-12-19,municipio,PE,Salgueiro,gasolina_aditivada,7,6.87,6.79,6.99
+2026-12-19,municipio,PE,Salgueiro,glp,4,118.75,115.0,120.0
+2026-12-19,municipio,PE,Santa Cruz do Capibaribe,diesel,1,6.99,6.99,6.99
+2026-12-19,municipio,PE,Santa Cruz do Capibaribe,diesel_s10,6,7.05,6.89,7.39
+2026-12-19,municipio,PE,Santa Cruz do Capibaribe,etanol,5,5.02,4.89,5.47
+2026-12-19,municipio,PE,Santa Cruz do Capibaribe,gasolina,7,6.69,6.45,6.79
+2026-12-19,municipio,PE,Santa Cruz do Capibaribe,gasolina_aditivada,7,6.79,6.45,7.13
+2026-12-19,municipio,PE,Santa Cruz do Capibaribe,glp,3,115.0,115.0,115.0
+2026-12-19,municipio,PE,Serra Talhada,diesel_s10,2,6.69,6.39,6.99
+2026-12-19,municipio,PE,Serra Talhada,etanol,1,4.99,4.99,4.99
+2026-12-19,municipio,PE,Serra Talhada,gasolina,2,5.79,5.79,5.79
+2026-12-19,municipio,PE,Serra Talhada,glp,6,122.5,115.0,130.0
+2026-12-19,municipio,PE,Vitoria de Santo Antao,diesel_s10,8,6.39,6.34,6.79
+2026-12-19,municipio,PE,Vitoria de Santo Antao,etanol,8,4.8,4.79,4.89
+2026-12-19,municipio,PE,Vitoria de Santo Antao,gasolina,8,6.41,6.39,6.59
+2026-12-19,municipio,PE,Vitoria de Santo Antao,gasolina_aditivada,5,6.57,6.39,6.69
+2026-12-19,municipio,PE,Vitoria de Santo Antao,glp,7,102.28,98.0,105.0
+2026-12-19,municipio,PE,Vitoria de Santo Antao,gnv,2,4.89,4.89,4.89
+2026-12-19,municipio,PI,Parnaiba,diesel,7,6.95,6.79,7.09
+2026-12-19,municipio,PI,Parnaiba,diesel_s10,8,7.14,6.79,7.79
+2026-12-19,municipio,PI,Parnaiba,etanol,8,4.58,4.49,4.89
+2026-12-19,municipio,PI,Parnaiba,gasolina,12,6.08,5.85,6.49
+2026-12-19,municipio,PI,Parnaiba,gasolina_aditivada,6,6.12,5.89,6.79
+2026-12-19,municipio,PI,Parnaiba,glp,7,122.14,99.99,130.0
+2026-12-19,municipio,PI,Picos,diesel,5,7.18,6.99,7.3
+2026-12-19,municipio,PI,Picos,diesel_s10,7,7.23,6.86,7.65
+2026-12-19,municipio,PI,Picos,etanol,4,5.02,4.6,5.4
+2026-12-19,municipio,PI,Picos,gasolina,10,6.25,6.17,6.32
+2026-12-19,municipio,PI,Picos,gasolina_aditivada,6,6.5,6.29,6.75
+2026-12-19,municipio,PI,Picos,glp,7,115.71,100.0,125.0
+2026-12-19,municipio,PI,Piripiri,diesel,5,7.73,7.45,7.95
+2026-12-19,municipio,PI,Piripiri,diesel_s10,6,7.71,7.49,7.99
+2026-12-19,municipio,PI,Piripiri,etanol,4,4.96,4.9,4.99
+2026-12-19,municipio,PI,Piripiri,gasolina,8,6.29,5.99,6.89
+2026-12-19,municipio,PI,Piripiri,gasolina_aditivada,6,6.53,6.16,6.98
+2026-12-19,municipio,PI,Piripiri,glp,7,120.71,114.99,130.0
+2026-12-19,municipio,PI,Teresina,diesel,2,7.14,6.99,7.29
+2026-12-19,municipio,PI,Teresina,diesel_s10,11,7.53,7.09,7.89
+2026-12-19,municipio,PI,Teresina,etanol,21,4.69,4.38,5.19
+2026-12-19,municipio,PI,Teresina,gasolina,24,6.56,6.37,6.89
+2026-12-19,municipio,PI,Teresina,gasolina_aditivada,19,6.81,6.37,7.19
+2026-12-19,municipio,PI,Teresina,glp,1,110.0,110.0,110.0
+2026-12-19,municipio,PR,Apucarana,diesel,2,6.94,6.89,6.99
+2026-12-19,municipio,PR,Apucarana,diesel_s10,2,7.44,7.09,7.79
+2026-12-19,municipio,PR,Apucarana,etanol,2,4.28,4.27,4.29
+2026-12-19,municipio,PR,Apucarana,gasolina,2,6.53,6.52,6.54
+2026-12-19,municipio,PR,Apucarana,gasolina_aditivada,2,6.68,6.68,6.69
+2026-12-19,municipio,PR,Apucarana,glp,8,110.61,109.9,115.0
+2026-12-19,municipio,PR,Arapongas,diesel,6,6.43,6.19,6.89
+2026-12-19,municipio,PR,Arapongas,diesel_s10,6,7.3,6.49,7.89
+2026-12-19,municipio,PR,Arapongas,etanol,9,4.3,4.19,4.39
+2026-12-19,municipio,PR,Arapongas,gasolina,9,6.33,6.21,6.39
+2026-12-19,municipio,PR,Arapongas,gasolina_aditivada,9,6.52,6.39,6.69
+2026-12-19,municipio,PR,Arapongas,glp,8,107.83,99.9,113.0
+2026-12-19,municipio,PR,Cambe,diesel,6,6.97,6.79,7.29
+2026-12-19,municipio,PR,Cambe,diesel_s10,3,7.45,6.99,7.89
+2026-12-19,municipio,PR,Cambe,etanol,8,4.29,3.99,4.39
+2026-12-19,municipio,PR,Cambe,gasolina,8,6.52,5.89,6.79
+2026-12-19,municipio,PR,Cambe,gasolina_aditivada,5,6.65,5.99,6.89
+2026-12-19,municipio,PR,Cambe,glp,7,123.57,115.0,135.0
+2026-12-19,municipio,PR,Campo Mourao,diesel,3,6.45,6.29,6.59
+2026-12-19,municipio,PR,Campo Mourao,diesel_s10,4,6.97,6.64,7.19
+2026-12-19,municipio,PR,Campo Mourao,etanol,6,4.05,3.94,4.19
+2026-12-19,municipio,PR,Campo Mourao,gasolina,6,6.02,5.87,6.29
+2026-12-19,municipio,PR,Campo Mourao,gasolina_aditivada,6,6.17,5.89,6.59
+2026-12-19,municipio,PR,Campo Mourao,glp,5,127.6,120.0,135.0
+2026-12-19,municipio,PR,Castro,diesel,6,6.85,6.59,7.19
+2026-12-19,municipio,PR,Castro,diesel_s10,6,7.49,6.99,7.89
+2026-12-19,municipio,PR,Castro,etanol,6,4.93,4.83,4.99
+2026-12-19,municipio,PR,Castro,gasolina,8,6.94,6.86,7.09
+2026-12-19,municipio,PR,Castro,gasolina_aditivada,8,7.12,6.99,7.29
+2026-12-19,municipio,PR,Castro,glp,7,123.0,120.0,125.0
+2026-12-19,municipio,PR,Cianorte,diesel,4,6.6,6.29,6.75
+2026-12-19,municipio,PR,Cianorte,diesel_s10,5,7.1,6.99,7.29
+2026-12-19,municipio,PR,Cianorte,etanol,9,4.12,3.89,4.39
+2026-12-19,municipio,PR,Cianorte,gasolina,9,6.02,5.89,6.19
+2026-12-19,municipio,PR,Cianorte,gasolina_aditivada,6,6.11,5.99,6.29
+2026-12-19,municipio,PR,Cianorte,glp,7,122.12,104.9,135.0
+2026-12-19,municipio,PR,Colombo,diesel,3,6.65,6.49,6.79
+2026-12-19,municipio,PR,Colombo,diesel_s10,7,7.23,6.87,7.49
+2026-12-19,municipio,PR,Colombo,etanol,10,4.95,4.89,4.99
+2026-12-19,municipio,PR,Colombo,gasolina,10,6.95,6.89,6.99
+2026-12-19,municipio,PR,Colombo,gasolina_aditivada,6,7.17,6.89,7.39
+2026-12-19,municipio,PR,Colombo,glp,9,106.19,100.0,110.0
+2026-12-19,municipio,PR,Cornelio Procopio,diesel,4,7.09,6.79,7.39
+2026-12-19,municipio,PR,Cornelio Procopio,diesel_s10,3,7.77,7.69,7.84
+2026-12-19,municipio,PR,Cornelio Procopio,etanol,8,4.71,4.39,4.89
+2026-12-19,municipio,PR,Cornelio Procopio,gasolina,8,6.71,6.39,6.89
+2026-12-19,municipio,PR,Cornelio Procopio,gasolina_aditivada,5,6.82,6.39,6.99
+2026-12-19,municipio,PR,Cornelio Procopio,glp,4,125.0,125.0,125.0
+2026-12-19,municipio,PR,Curitiba,diesel,2,6.49,6.39,6.59
+2026-12-19,municipio,PR,Curitiba,diesel_s10,23,7.15,6.49,7.69
+2026-12-19,municipio,PR,Curitiba,etanol,43,4.92,4.05,4.99
+2026-12-19,municipio,PR,Curitiba,gasolina,48,6.93,6.0,6.99
+2026-12-19,municipio,PR,Curitiba,gasolina_aditivada,27,7.15,6.1,7.49
+2026-12-19,municipio,PR,Curitiba,glp,40,111.87,99.9,120.0
+2026-12-19,municipio,PR,Foz do Iguacu,diesel,7,6.97,6.69,7.09
+2026-12-19,municipio,PR,Foz do Iguacu,diesel_s10,11,7.59,6.99,7.97
+2026-12-19,municipio,PR,Foz do Iguacu,etanol,14,4.14,3.94,4.29
+2026-12-19,municipio,PR,Foz do Iguacu,gasolina,14,6.48,6.19,6.69
+2026-12-19,municipio,PR,Foz do Iguacu,gasolina_aditivada,14,6.62,6.19,6.89
+2026-12-19,municipio,PR,Foz do Iguacu,glp,15,117.33,109.99,130.0
+2026-12-19,municipio,PR,Francisco Beltrao,diesel,4,6.76,6.57,7.09
+2026-12-19,municipio,PR,Francisco Beltrao,diesel_s10,6,7.16,6.99,7.39
+2026-12-19,municipio,PR,Francisco Beltrao,etanol,8,4.36,4.29,4.49
+2026-12-19,municipio,PR,Francisco Beltrao,gasolina,8,6.34,6.09,6.48
+2026-12-19,municipio,PR,Francisco Beltrao,gasolina_aditivada,7,6.51,6.09,6.69
+2026-12-19,municipio,PR,Francisco Beltrao,glp,7,133.57,130.0,135.0
+2026-12-19,municipio,PR,Guarapuava,diesel,9,6.59,6.19,7.09
+2026-12-19,municipio,PR,Guarapuava,diesel_s10,11,7.0,6.39,7.79
+2026-12-19,municipio,PR,Guarapuava,etanol,14,4.24,3.97,4.39
+2026-12-19,municipio,PR,Guarapuava,gasolina,14,6.1,5.57,6.39
+2026-12-19,municipio,PR,Guarapuava,gasolina_aditivada,11,6.24,5.59,6.69
+2026-12-19,municipio,PR,Guarapuava,glp,9,116.66,112.0,120.0
+2026-12-19,municipio,PR,Londrina,diesel,7,6.86,6.69,7.19
+2026-12-19,municipio,PR,Londrina,diesel_s10,10,7.57,6.99,8.68
+2026-12-19,municipio,PR,Londrina,etanol,16,4.21,3.75,4.89
+2026-12-19,municipio,PR,Londrina,gasolina,17,6.4,5.77,7.38
+2026-12-19,municipio,PR,Londrina,gasolina_aditivada,16,6.67,5.77,7.38
+2026-12-19,municipio,PR,Londrina,glp,14,119.42,100.0,135.0
+2026-12-19,municipio,PR,Maringa,diesel,5,6.59,6.29,6.99
+2026-12-19,municipio,PR,Maringa,diesel_s10,10,6.95,6.59,7.59
+2026-12-19,municipio,PR,Maringa,etanol,17,4.41,4.09,4.59
+2026-12-19,municipio,PR,Maringa,gasolina,17,6.9,5.99,6.99
+2026-12-19,municipio,PR,Maringa,gasolina_aditivada,14,7.05,5.99,7.29
+2026-12-19,municipio,PR,Maringa,glp,12,111.39,99.99,130.0
+2026-12-19,municipio,PR,Paranagua,diesel,1,6.49,6.49,6.49
+2026-12-19,municipio,PR,Paranagua,diesel_s10,2,7.9,7.69,8.12
+2026-12-19,municipio,PR,Paranagua,etanol,1,4.09,4.09,4.09
+2026-12-19,municipio,PR,Paranagua,gasolina,2,6.49,6.29,6.69
+2026-12-19,municipio,PR,Paranagua,gasolina_aditivada,2,6.79,6.59,6.99
+2026-12-19,municipio,PR,Paranavai,diesel,4,6.96,6.19,7.39
+2026-12-19,municipio,PR,Paranavai,diesel_s10,5,7.26,6.59,7.77
+2026-12-19,municipio,PR,Paranavai,etanol,8,4.15,3.89,4.49
+2026-12-19,municipio,PR,Paranavai,gasolina,5,6.43,5.89,6.69
+2026-12-19,municipio,PR,Paranavai,gasolina_aditivada,6,6.33,5.79,6.99
+2026-12-19,municipio,PR,Paranavai,glp,7,107.53,102.9,125.0
+2026-12-19,municipio,PR,Pato Branco,diesel,2,7.19,7.19,7.19
+2026-12-19,municipio,PR,Pato Branco,diesel_s10,4,7.44,7.09,7.89
+2026-12-19,municipio,PR,Pato Branco,etanol,8,4.44,4.29,4.59
+2026-12-19,municipio,PR,Pato Branco,gasolina,8,6.42,6.39,6.49
+2026-12-19,municipio,PR,Pato Branco,gasolina_aditivada,8,6.58,6.39,6.69
+2026-12-19,municipio,PR,Pato Branco,glp,7,127.84,124.9,135.0
+2026-12-19,municipio,PR,Ponta Grossa,diesel,9,6.59,6.19,6.79
+2026-12-19,municipio,PR,Ponta Grossa,diesel_s10,15,6.91,6.69,7.29
+2026-12-19,municipio,PR,Ponta Grossa,etanol,16,4.24,3.99,4.49
+2026-12-19,municipio,PR,Ponta Grossa,gasolina,16,6.09,5.94,6.39
+2026-12-19,municipio,PR,Ponta Grossa,gasolina_aditivada,15,6.33,5.99,6.79
+2026-12-19,municipio,PR,Ponta Grossa,glp,7,120.55,115.0,125.0
+2026-12-19,municipio,PR,Ponta Grossa,gnv,2,4.99,4.99,4.99
+2026-12-19,municipio,PR,Santo Antonio da Platina,diesel,3,6.89,6.19,7.49
+2026-12-19,municipio,PR,Santo Antonio da Platina,diesel_s10,2,7.24,6.69,7.79
+2026-12-19,municipio,PR,Santo Antonio da Platina,etanol,4,4.6,4.34,4.69
+2026-12-19,municipio,PR,Santo Antonio da Platina,gasolina,4,6.85,6.64,6.99
+2026-12-19,municipio,PR,Santo Antonio da Platina,glp,6,115.99,110.0,120.0
+2026-12-19,municipio,PR,Sao Jose dos Pinhais,diesel,6,6.57,6.09,6.99
+2026-12-19,municipio,PR,Sao Jose dos Pinhais,diesel_s10,9,7.0,6.79,7.34
+2026-12-19,municipio,PR,Sao Jose dos Pinhais,etanol,14,4.92,4.54,4.99
+2026-12-19,municipio,PR,Sao Jose dos Pinhais,gasolina,14,6.93,6.54,6.99
+2026-12-19,municipio,PR,Sao Jose dos Pinhais,gasolina_aditivada,7,7.25,6.95,7.39
+2026-12-19,municipio,PR,Sao Jose dos Pinhais,glp,13,102.63,95.0,105.0
+2026-12-19,municipio,PR,Sao Jose dos Pinhais,gnv,1,4.69,4.69,4.69
+2026-12-19,municipio,PR,Toledo,diesel,7,6.7,6.39,7.25
+2026-12-19,municipio,PR,Toledo,diesel_s10,10,6.99,6.49,7.88
+2026-12-19,municipio,PR,Toledo,etanol,12,4.33,3.99,4.89
+2026-12-19,municipio,PR,Toledo,gasolina,10,6.46,6.09,7.25
+2026-12-19,municipio,PR,Toledo,gasolina_aditivada,11,6.55,5.99,7.46
+2026-12-19,municipio,PR,Toledo,glp,10,114.78,100.0,130.0
+2026-12-19,municipio,PR,Umuarama,diesel,7,6.54,6.29,7.09
+2026-12-19,municipio,PR,Umuarama,diesel_s10,8,6.99,6.59,7.99
+2026-12-19,municipio,PR,Umuarama,etanol,13,4.37,4.21,4.59
+2026-12-19,municipio,PR,Umuarama,gasolina,12,6.46,6.21,6.89
+2026-12-19,municipio,PR,Umuarama,gasolina_aditivada,9,6.72,6.25,7.09
+2026-12-19,municipio,PR,Umuarama,glp,7,121.55,102.9,135.0
+2026-12-19,municipio,PR,Uniao da Vitoria,diesel,7,6.85,6.18,7.22
+2026-12-19,municipio,PR,Uniao da Vitoria,diesel_s10,5,7.44,6.69,7.88
+2026-12-19,municipio,PR,Uniao da Vitoria,etanol,8,4.58,4.39,4.89
+2026-12-19,municipio,PR,Uniao da Vitoria,gasolina,8,6.61,6.29,6.88
+2026-12-19,municipio,PR,Uniao da Vitoria,gasolina_aditivada,6,6.69,6.29,6.99
+2026-12-19,municipio,PR,Uniao da Vitoria,glp,7,113.85,110.0,132.0
+2026-12-19,municipio,RJ,Angra dos Reis,diesel,4,7.43,7.29,7.49
+2026-12-19,municipio,RJ,Angra dos Reis,diesel_s10,4,7.85,7.79,7.89
+2026-12-19,municipio,RJ,Angra dos Reis,etanol,5,5.7,5.59,5.79
+2026-12-19,municipio,RJ,Angra dos Reis,gasolina,8,7.17,6.93,7.59
+2026-12-19,municipio,RJ,Angra dos Reis,gasolina_aditivada,8,7.37,7.16,7.69
+2026-12-19,municipio,RJ,Angra dos Reis,glp,7,132.57,130.0,135.0
+2026-12-19,municipio,RJ,Angra dos Reis,gnv,1,5.99,5.99,5.99
+2026-12-19,municipio,RJ,Araruama,diesel,3,6.91,6.87,6.99
+2026-12-19,municipio,RJ,Araruama,diesel_s10,7,7.4,7.19,7.59
+2026-12-19,municipio,RJ,Araruama,etanol,7,5.04,4.99,5.29
+2026-12-19,municipio,RJ,Araruama,gasolina,7,6.91,6.59,6.99
+2026-12-19,municipio,RJ,Araruama,gasolina_aditivada,5,7.01,6.99,7.09
+2026-12-19,municipio,RJ,Araruama,glp,7,96.42,85.0,105.0
+2026-12-19,municipio,RJ,Araruama,gnv,2,6.24,5.99,6.49
+2026-12-19,municipio,RJ,Barra Mansa,diesel,5,7.04,6.89,7.19
+2026-12-19,municipio,RJ,Barra Mansa,diesel_s10,7,7.24,6.99,7.48
+2026-12-19,municipio,RJ,Barra Mansa,etanol,10,4.96,4.79,5.19
+2026-12-19,municipio,RJ,Barra Mansa,gasolina,10,6.63,6.49,6.9
+2026-12-19,municipio,RJ,Barra Mansa,gasolina_aditivada,8,6.74,6.49,6.99
+2026-12-19,municipio,RJ,Barra Mansa,glp,7,105.96,99.99,111.9
+2026-12-19,municipio,RJ,Barra Mansa,gnv,4,4.56,4.39,4.79
+2026-12-19,municipio,RJ,Barra do Pirai,diesel,4,7.63,7.59,7.65
+2026-12-19,municipio,RJ,Barra do Pirai,diesel_s10,6,7.45,6.99,7.69
+2026-12-19,municipio,RJ,Barra do Pirai,etanol,6,5.15,4.89,5.29
+2026-12-19,municipio,RJ,Barra do Pirai,gasolina,8,6.91,6.69,6.99
+2026-12-19,municipio,RJ,Barra do Pirai,gasolina_aditivada,8,7.04,6.79,7.19
+2026-12-19,municipio,RJ,Barra do Pirai,glp,4,108.49,105.0,112.0
+2026-12-19,municipio,RJ,Barra do Pirai,gnv,4,4.98,4.98,4.99
+2026-12-19,municipio,RJ,Belford Roxo,diesel,2,6.88,6.88,6.89
+2026-12-19,municipio,RJ,Belford Roxo,diesel_s10,6,6.87,6.69,6.99
+2026-12-19,municipio,RJ,Belford Roxo,etanol,8,4.79,4.55,4.99
+2026-12-19,municipio,RJ,Belford Roxo,gasolina,8,6.39,6.29,6.49
+2026-12-19,municipio,RJ,Belford Roxo,gasolina_aditivada,6,6.59,6.39,6.79
+2026-12-19,municipio,RJ,Belford Roxo,glp,6,98.99,90.0,109.99
+2026-12-19,municipio,RJ,Belford Roxo,gnv,6,4.73,4.59,4.89
+2026-12-19,municipio,RJ,Cabo Frio,diesel,3,7.35,7.19,7.59
+2026-12-19,municipio,RJ,Cabo Frio,diesel_s10,3,7.28,7.08,7.49
+2026-12-19,municipio,RJ,Cabo Frio,etanol,8,5.08,4.87,5.37
+2026-12-19,municipio,RJ,Cabo Frio,gasolina,8,6.86,6.78,6.97
+2026-12-19,municipio,RJ,Cabo Frio,gasolina_aditivada,8,7.08,6.79,7.28
+2026-12-19,municipio,RJ,Cabo Frio,glp,3,94.99,89.99,99.99
+2026-12-19,municipio,RJ,Cabo Frio,gnv,6,4.91,4.75,4.99
+2026-12-19,municipio,RJ,Campos dos Goytacazes,diesel,3,6.39,6.19,6.69
+2026-12-19,municipio,RJ,Campos dos Goytacazes,diesel_s10,2,6.74,6.69,6.79
+2026-12-19,municipio,RJ,Campos dos Goytacazes,etanol,3,4.87,4.69,5.05
+2026-12-19,municipio,RJ,Campos dos Goytacazes,gasolina,3,6.47,6.19,6.74
+2026-12-19,municipio,RJ,Campos dos Goytacazes,gasolina_aditivada,2,6.59,6.39,6.79
+2026-12-19,municipio,RJ,Duque de Caxias,diesel,3,7.25,6.89,7.89
+2026-12-19,municipio,RJ,Duque de Caxias,diesel_s10,12,7.06,6.58,7.99
+2026-12-19,municipio,RJ,Duque de Caxias,etanol,12,4.92,4.57,5.19
+2026-12-19,municipio,RJ,Duque de Caxias,gasolina,14,6.48,6.29,6.79
+2026-12-19,municipio,RJ,Duque de Caxias,gasolina_aditivada,13,6.67,6.34,6.99
+2026-12-19,municipio,RJ,Duque de Caxias,glp,7,101.42,94.99,105.0
+2026-12-19,municipio,RJ,Duque de Caxias,gnv,11,4.77,4.59,4.89
+2026-12-19,municipio,RJ,Itaborai,diesel,9,7.1,6.69,7.89
+2026-12-19,municipio,RJ,Itaborai,diesel_s10,10,7.31,6.99,7.99
+2026-12-19,municipio,RJ,Itaborai,etanol,9,5.01,4.79,5.39
+2026-12-19,municipio,RJ,Itaborai,gasolina,10,6.55,6.39,6.79
+2026-12-19,municipio,RJ,Itaborai,gasolina_aditivada,7,6.82,6.59,7.3
+2026-12-19,municipio,RJ,Itaborai,glp,10,120.19,119.99,121.99
+2026-12-19,municipio,RJ,Itaborai,gnv,9,4.7,4.58,4.99
+2026-12-19,municipio,RJ,Itaperuna,diesel,5,7.07,6.89,7.59
+2026-12-19,municipio,RJ,Itaperuna,diesel_s10,4,7.61,7.59,7.69
+2026-12-19,municipio,RJ,Itaperuna,etanol,6,4.95,4.89,5.09
+2026-12-19,municipio,RJ,Itaperuna,gasolina,6,6.79,6.59,6.89
+2026-12-19,municipio,RJ,Itaperuna,gasolina_aditivada,6,6.89,6.69,6.99
+2026-12-19,municipio,RJ,Itaperuna,glp,6,120.83,120.0,125.0
+2026-12-19,municipio,RJ,Itaperuna,gnv,1,6.49,6.49,6.49
+2026-12-19,municipio,RJ,Macae,diesel,4,7.58,7.5,7.65
+2026-12-19,municipio,RJ,Macae,diesel_s10,6,7.68,7.49,7.79
+2026-12-19,municipio,RJ,Macae,etanol,7,5.31,5.27,5.49
+2026-12-19,municipio,RJ,Macae,gasolina,9,6.8,6.69,6.99
+2026-12-19,municipio,RJ,Macae,gasolina_aditivada,9,7.02,6.75,7.29
+2026-12-19,municipio,RJ,Macae,glp,7,148.85,145.0,151.99
+2026-12-19,municipio,RJ,Macae,gnv,4,4.95,4.85,4.99
+2026-12-19,municipio,RJ,Nilopolis,diesel_s10,4,7.46,7.19,7.99
+2026-12-19,municipio,RJ,Nilopolis,etanol,7,4.84,4.77,4.98
+2026-12-19,municipio,RJ,Nilopolis,gasolina,7,6.44,6.39,6.49
+2026-12-19,municipio,RJ,Nilopolis,gasolina_aditivada,6,6.57,6.49,6.69
+2026-12-19,municipio,RJ,Nilopolis,glp,7,120.14,115.0,122.0
+2026-12-19,municipio,RJ,Nilopolis,gnv,2,4.49,4.29,4.69
+2026-12-19,municipio,RJ,Niteroi,diesel,2,7.14,6.89,7.39
+2026-12-19,municipio,RJ,Niteroi,diesel_s10,12,6.99,6.69,7.49
+2026-12-19,municipio,RJ,Niteroi,etanol,16,4.86,4.64,4.99
+2026-12-19,municipio,RJ,Niteroi,gasolina,16,6.48,6.29,6.69
+2026-12-19,municipio,RJ,Niteroi,gasolina_aditivada,14,6.68,6.44,6.99
+2026-12-19,municipio,RJ,Niteroi,glp,1,118.9,118.9,118.9
+2026-12-19,municipio,RJ,Niteroi,gnv,5,4.72,4.69,4.79
+2026-12-19,municipio,RJ,Nova Friburgo,diesel,5,7.32,6.95,7.89
+2026-12-19,municipio,RJ,Nova Friburgo,diesel_s10,4,7.44,6.69,7.99
+2026-12-19,municipio,RJ,Nova Friburgo,etanol,9,5.05,4.83,5.19
+2026-12-19,municipio,RJ,Nova Friburgo,gasolina,11,7.03,6.74,7.25
+2026-12-19,municipio,RJ,Nova Friburgo,gasolina_aditivada,9,7.23,6.74,7.49
+2026-12-19,municipio,RJ,Nova Friburgo,glp,7,114.99,104.99,120.0
+2026-12-19,municipio,RJ,Petropolis,diesel,1,6.94,6.94,6.94
+2026-12-19,municipio,RJ,Petropolis,diesel_s10,2,7.56,7.14,7.99
+2026-12-19,municipio,RJ,Petropolis,etanol,3,5.29,5.29,5.29
+2026-12-19,municipio,RJ,Petropolis,gasolina,3,7.07,7.07,7.08
+2026-12-19,municipio,RJ,Petropolis,gasolina_aditivada,3,7.09,7.07,7.15
+2026-12-19,municipio,RJ,Petropolis,glp,3,100.0,95.0,110.0
+2026-12-19,municipio,RJ,Resende,diesel,4,6.51,6.19,7.0
+2026-12-19,municipio,RJ,Resende,diesel_s10,8,7.01,6.49,7.7
+2026-12-19,municipio,RJ,Resende,etanol,8,4.96,4.45,5.19
+2026-12-19,municipio,RJ,Resende,gasolina,8,6.5,6.09,6.99
+2026-12-19,municipio,RJ,Resende,gasolina_aditivada,7,6.59,6.29,7.14
+2026-12-19,municipio,RJ,Resende,glp,6,131.33,130.0,132.0
+2026-12-19,municipio,RJ,Resende,gnv,5,4.44,4.27,4.69
+2026-12-19,municipio,RJ,Rio Bonito,diesel,3,7.14,6.69,7.54
+2026-12-19,municipio,RJ,Rio Bonito,diesel_s10,6,7.2,6.88,7.59
+2026-12-19,municipio,RJ,Rio Bonito,etanol,5,4.96,4.78,5.08
+2026-12-19,municipio,RJ,Rio Bonito,gasolina,6,6.7,6.44,6.99
+2026-12-19,municipio,RJ,Rio Bonito,gasolina_aditivada,5,6.92,6.59,7.39
+2026-12-19,municipio,RJ,Rio Bonito,gnv,1,4.69,4.69,4.69
+2026-12-19,municipio,RJ,Rio de Janeiro,diesel,7,7.04,6.79,7.87
+2026-12-19,municipio,RJ,Rio de Janeiro,diesel_s10,38,7.1,6.69,7.99
+2026-12-19,municipio,RJ,Rio de Janeiro,etanol,64,4.94,4.09,5.59
+2026-12-19,municipio,RJ,Rio de Janeiro,gasolina,81,6.52,6.08,6.99
+2026-12-19,municipio,RJ,Rio de Janeiro,gasolina_aditivada,73,6.79,6.29,7.59
+2026-12-19,municipio,RJ,Rio de Janeiro,glp,21,100.28,89.99,113.0
+2026-12-19,municipio,RJ,Rio de Janeiro,gnv,46,4.68,4.34,4.99
+2026-12-19,municipio,RJ,Santo Antonio de Padua,diesel,7,7.01,6.64,7.59
+2026-12-19,municipio,RJ,Santo Antonio de Padua,diesel_s10,8,7.32,6.94,7.79
+2026-12-19,municipio,RJ,Santo Antonio de Padua,etanol,10,4.89,4.68,4.99
+2026-12-19,municipio,RJ,Santo Antonio de Padua,gasolina,10,6.5,6.26,6.69
+2026-12-19,municipio,RJ,Santo Antonio de Padua,gasolina_aditivada,9,6.54,6.25,7.09
+2026-12-19,municipio,RJ,Santo Antonio de Padua,glp,4,106.25,90.0,115.0
+2026-12-19,municipio,RJ,Santo Antonio de Padua,gnv,1,5.98,5.98,5.98
+2026-12-19,municipio,RJ,Sao Goncalo,diesel,8,7.07,6.99,7.25
+2026-12-19,municipio,RJ,Sao Goncalo,diesel_s10,10,7.1,6.69,7.49
+2026-12-19,municipio,RJ,Sao Goncalo,etanol,13,5.0,4.59,5.24
+2026-12-19,municipio,RJ,Sao Goncalo,gasolina,17,6.55,6.29,6.79
+2026-12-19,municipio,RJ,Sao Goncalo,gasolina_aditivada,13,6.71,6.49,6.99
+2026-12-19,municipio,RJ,Sao Goncalo,glp,14,110.06,104.99,115.0
+2026-12-19,municipio,RJ,Sao Goncalo,gnv,6,4.73,4.69,4.79
+2026-12-19,municipio,RJ,Sao Joao de Meriti,diesel,3,6.74,6.46,6.99
+2026-12-19,municipio,RJ,Sao Joao de Meriti,diesel_s10,6,6.83,6.67,7.09
+2026-12-19,municipio,RJ,Sao Joao de Meriti,etanol,9,4.79,4.59,4.99
+2026-12-19,municipio,RJ,Sao Joao de Meriti,gasolina,10,6.48,6.29,6.89
+2026-12-19,municipio,RJ,Sao Joao de Meriti,gasolina_aditivada,9,6.61,6.29,6.79
+2026-12-19,municipio,RJ,Sao Joao de Meriti,gnv,7,4.72,4.57,4.89
+2026-12-19,municipio,RJ,Saquarema,glp,1,98.0,98.0,98.0
+2026-12-19,municipio,RJ,Tres Rios,diesel,1,6.39,6.39,6.39
+2026-12-19,municipio,RJ,Tres Rios,diesel_s10,5,6.69,6.54,6.89
+2026-12-19,municipio,RJ,Tres Rios,etanol,5,5.55,5.49,5.59
+2026-12-19,municipio,RJ,Tres Rios,gasolina,6,6.85,6.79,6.89
+2026-12-19,municipio,RJ,Tres Rios,gasolina_aditivada,6,6.95,6.89,6.99
+2026-12-19,municipio,RJ,Tres Rios,glp,5,102.99,100.0,109.99
+2026-12-19,municipio,RJ,Tres Rios,gnv,3,5.95,5.89,5.99
+2026-12-19,municipio,RJ,Valenca,diesel,4,6.88,6.85,6.89
+2026-12-19,municipio,RJ,Valenca,diesel_s10,5,7.28,7.25,7.29
+2026-12-19,municipio,RJ,Valenca,etanol,6,4.88,4.69,5.17
+2026-12-19,municipio,RJ,Valenca,gasolina,8,6.64,6.39,6.89
+2026-12-19,municipio,RJ,Valenca,gasolina_aditivada,8,6.77,6.39,7.09
+2026-12-19,municipio,RJ,Valenca,glp,6,103.5,100.0,110.0
+2026-12-19,municipio,RJ,Valenca,gnv,1,5.98,5.98,5.98
+2026-12-19,municipio,RJ,Volta Redonda,diesel,3,7.04,6.79,7.19
+2026-12-19,municipio,RJ,Volta Redonda,diesel_s10,8,7.22,6.99,7.49
+2026-12-19,municipio,RJ,Volta Redonda,etanol,10,5.19,4.99,5.39
+2026-12-19,municipio,RJ,Volta Redonda,gasolina,11,6.93,6.74,7.09
+2026-12-19,municipio,RJ,Volta Redonda,gasolina_aditivada,11,7.02,6.79,7.19
+2026-12-19,municipio,RJ,Volta Redonda,glp,8,107.46,99.99,109.99
+2026-12-19,municipio,RJ,Volta Redonda,gnv,4,4.99,4.99,4.99
+2026-12-19,municipio,RN,Caico,diesel,6,7.54,7.39,7.79
+2026-12-19,municipio,RN,Caico,diesel_s10,8,7.59,7.39,7.99
+2026-12-19,municipio,RN,Caico,etanol,6,6.02,5.95,6.25
+2026-12-19,municipio,RN,Caico,gasolina,8,6.55,6.29,6.79
+2026-12-19,municipio,RN,Caico,gasolina_aditivada,5,6.65,6.39,6.99
+2026-12-19,municipio,RN,Caico,glp,6,121.66,104.99,125.0
+2026-12-19,municipio,RN,Natal,diesel,7,7.1,6.79,7.39
+2026-12-19,municipio,RN,Natal,diesel_s10,17,7.13,6.69,7.98
+2026-12-19,municipio,RN,Natal,etanol,18,4.63,4.39,4.99
+2026-12-19,municipio,RN,Natal,gasolina,18,6.0,5.87,6.49
+2026-12-19,municipio,RN,Natal,gasolina_aditivada,17,6.07,5.87,6.69
+2026-12-19,municipio,RN,Natal,glp,16,119.5,97.0,135.0
+2026-12-19,municipio,RN,Natal,gnv,3,4.98,4.97,4.99
+2026-12-19,municipio,RN,Parnamirim,diesel,2,6.99,6.99,6.99
+2026-12-19,municipio,RN,Parnamirim,diesel_s10,1,6.99,6.99,6.99
+2026-12-19,municipio,RN,Parnamirim,etanol,2,4.37,4.37,4.37
+2026-12-19,municipio,RN,Parnamirim,gasolina,2,5.78,5.78,5.78
+2026-12-19,municipio,RN,Parnamirim,gasolina_aditivada,2,5.93,5.88,5.98
+2026-12-19,municipio,RN,Parnamirim,glp,7,111.42,110.0,115.0
+2026-12-19,municipio,RO,Ariquemes,diesel,8,7.33,6.71,7.88
+2026-12-19,municipio,RO,Ariquemes,diesel_s10,7,7.48,6.79,7.94
+2026-12-19,municipio,RO,Ariquemes,etanol,3,5.26,5.25,5.29
+2026-12-19,municipio,RO,Ariquemes,gasolina,9,7.33,7.15,7.38
+2026-12-19,municipio,RO,Ariquemes,gasolina_aditivada,9,7.51,7.26,7.8
+2026-12-19,municipio,RO,Ariquemes,glp,7,133.27,129.89,140.0
+2026-12-19,municipio,RO,Cacoal,diesel,4,7.13,6.74,7.49
+2026-12-19,municipio,RO,Cacoal,diesel_s10,6,7.46,6.81,7.99
+2026-12-19,municipio,RO,Cacoal,etanol,7,5.08,4.97,5.39
+2026-12-19,municipio,RO,Cacoal,gasolina,8,7.34,7.11,7.4
+2026-12-19,municipio,RO,Cacoal,gasolina_aditivada,7,7.42,7.22,7.5
+2026-12-19,municipio,RO,Cacoal,glp,7,138.85,136.0,144.0
+2026-12-19,municipio,RO,Ji-Parana,diesel,12,7.49,6.84,7.94
+2026-12-19,municipio,RO,Ji-Parana,diesel_s10,7,7.87,7.65,7.99
+2026-12-19,municipio,RO,Ji-Parana,etanol,4,5.03,4.87,5.34
+2026-12-19,municipio,RO,Ji-Parana,gasolina,12,7.26,7.14,7.96
+2026-12-19,municipio,RO,Ji-Parana,gasolina_aditivada,11,7.48,7.14,7.98
+2026-12-19,municipio,RO,Ji-Parana,glp,10,129.2,118.0,145.0
+2026-12-19,municipio,RO,Pimenta Bueno,diesel,5,7.02,6.99,7.15
+2026-12-19,municipio,RO,Pimenta Bueno,diesel_s10,7,7.29,7.24,7.59
+2026-12-19,municipio,RO,Pimenta Bueno,etanol,6,5.49,5.49,5.49
+2026-12-19,municipio,RO,Pimenta Bueno,gasolina,8,7.41,7.39,7.47
+2026-12-19,municipio,RO,Pimenta Bueno,gasolina_aditivada,7,7.5,7.49,7.53
+2026-12-19,municipio,RO,Pimenta Bueno,glp,3,148.33,147.0,150.0
+2026-12-19,municipio,RO,Porto Velho,diesel,10,7.32,6.76,8.24
+2026-12-19,municipio,RO,Porto Velho,diesel_s10,17,7.4,6.93,8.29
+2026-12-19,municipio,RO,Porto Velho,etanol,14,5.11,4.88,5.99
+2026-12-19,municipio,RO,Porto Velho,gasolina,19,7.46,6.99,8.29
+2026-12-19,municipio,RO,Porto Velho,gasolina_aditivada,14,7.52,7.39,7.79
+2026-12-19,municipio,RO,Porto Velho,glp,23,127.65,115.0,143.0
+2026-12-19,municipio,RO,Vilhena,diesel,4,7.29,6.99,7.44
+2026-12-19,municipio,RO,Vilhena,diesel_s10,8,7.51,7.24,7.99
+2026-12-19,municipio,RO,Vilhena,etanol,5,5.2,5.09,5.3
+2026-12-19,municipio,RO,Vilhena,gasolina,7,7.43,7.33,7.49
+2026-12-19,municipio,RO,Vilhena,gasolina_aditivada,8,7.49,7.35,7.59
+2026-12-19,municipio,RO,Vilhena,glp,7,127.64,118.0,140.0
+2026-12-19,municipio,RR,Boa Vista,diesel,13,7.38,7.26,7.55
+2026-12-19,municipio,RR,Boa Vista,diesel_s10,11,7.54,7.38,7.65
+2026-12-19,municipio,RR,Boa Vista,etanol,8,5.37,5.37,5.4
+2026-12-19,municipio,RR,Boa Vista,gasolina,15,7.57,7.57,7.57
+2026-12-19,municipio,RR,Boa Vista,gasolina_aditivada,15,7.61,7.59,7.69
+2026-12-19,municipio,RR,Boa Vista,glp,21,145.04,135.0,156.0
+2026-12-19,municipio,RS,Alegrete,diesel,3,7.05,6.89,7.29
+2026-12-19,municipio,RS,Alegrete,diesel_s10,1,7.19,7.19,7.19
+2026-12-19,municipio,RS,Alegrete,etanol,1,5.14,5.14,5.14
+2026-12-19,municipio,RS,Alegrete,gasolina,4,6.59,6.49,6.89
+2026-12-19,municipio,RS,Alegrete,gasolina_aditivada,4,6.78,6.65,6.99
+2026-12-19,municipio,RS,Alegrete,glp,7,117.14,115.0,120.0
+2026-12-19,municipio,RS,Alvorada,diesel,4,6.79,6.59,6.99
+2026-12-19,municipio,RS,Alvorada,diesel_s10,3,6.92,6.89,6.99
+2026-12-19,municipio,RS,Alvorada,etanol,3,4.75,4.59,4.99
+2026-12-19,municipio,RS,Alvorada,gasolina,6,6.22,6.09,6.39
+2026-12-19,municipio,RS,Alvorada,gasolina_aditivada,6,6.42,6.19,6.69
+2026-12-19,municipio,RS,Alvorada,glp,7,114.28,110.0,115.0
+2026-12-19,municipio,RS,Bage,diesel,4,7.64,7.56,7.67
+2026-12-19,municipio,RS,Bage,diesel_s10,5,7.78,7.69,7.89
+2026-12-19,municipio,RS,Bage,etanol,5,5.29,5.29,5.29
+2026-12-19,municipio,RS,Bage,gasolina,9,7.06,6.86,7.43
+2026-12-19,municipio,RS,Bage,gasolina_aditivada,9,7.35,7.25,7.63
+2026-12-19,municipio,RS,Bage,glp,8,120.12,112.0,130.0
+2026-12-19,municipio,RS,Bento Goncalves,diesel,7,6.79,6.59,7.12
+2026-12-19,municipio,RS,Bento Goncalves,diesel_s10,8,6.91,6.79,7.12
+2026-12-19,municipio,RS,Bento Goncalves,etanol,5,4.77,4.29,4.99
+2026-12-19,municipio,RS,Bento Goncalves,gasolina,10,6.24,6.09,6.29
+2026-12-19,municipio,RS,Bento Goncalves,gasolina_aditivada,10,6.52,6.24,6.59
+2026-12-19,municipio,RS,Bento Goncalves,glp,6,128.98,127.0,134.9
+2026-12-19,municipio,RS,Bento Goncalves,gnv,1,5.29,5.29,5.29
+2026-12-19,municipio,RS,Cachoeira do Sul,diesel,6,6.62,6.39,6.79
+2026-12-19,municipio,RS,Cachoeira do Sul,diesel_s10,5,6.82,6.69,6.99
+2026-12-19,municipio,RS,Cachoeira do Sul,etanol,2,4.76,4.75,4.77
+2026-12-19,municipio,RS,Cachoeira do Sul,gasolina,8,5.95,5.85,5.99
+2026-12-19,municipio,RS,Cachoeira do Sul,gasolina_aditivada,8,6.25,6.14,6.39
+2026-12-19,municipio,RS,Cachoeira do Sul,glp,6,115.83,115.0,120.0
+2026-12-19,municipio,RS,Cachoeirinha,diesel,3,6.72,6.59,6.89
+2026-12-19,municipio,RS,Cachoeirinha,diesel_s10,3,6.82,6.79,6.89
+2026-12-19,municipio,RS,Cachoeirinha,etanol,2,4.59,4.49,4.69
+2026-12-19,municipio,RS,Cachoeirinha,gasolina,5,6.42,6.19,6.49
+2026-12-19,municipio,RS,Cachoeirinha,gasolina_aditivada,5,6.68,6.39,6.79
+2026-12-19,municipio,RS,Cachoeirinha,glp,7,115.99,109.99,120.0
+2026-12-19,municipio,RS,Cachoeirinha,gnv,1,5.49,5.49,5.49
+2026-12-19,municipio,RS,Canoas,diesel,5,6.76,6.39,6.99
+2026-12-19,municipio,RS,Canoas,diesel_s10,5,7.08,6.69,7.96
+2026-12-19,municipio,RS,Canoas,etanol,8,4.65,4.29,4.99
+2026-12-19,municipio,RS,Canoas,gasolina,15,6.23,5.99,6.39
+2026-12-19,municipio,RS,Canoas,gasolina_aditivada,11,6.29,6.09,6.59
+2026-12-19,municipio,RS,Canoas,glp,15,112.64,99.9,120.0
+2026-12-19,municipio,RS,Canoas,gnv,1,5.49,5.49,5.49
+2026-12-19,municipio,RS,Caxias do Sul,diesel,9,6.78,6.64,6.94
+2026-12-19,municipio,RS,Caxias do Sul,diesel_s10,10,6.97,6.85,7.04
+2026-12-19,municipio,RS,Caxias do Sul,etanol,12,4.8,4.29,5.19
+2026-12-19,municipio,RS,Caxias do Sul,gasolina,19,6.21,5.99,6.39
+2026-12-19,municipio,RS,Caxias do Sul,gasolina_aditivada,18,6.42,6.09,6.64
+2026-12-19,municipio,RS,Caxias do Sul,glp,13,123.28,115.0,140.0
+2026-12-19,municipio,RS,Erechim,diesel,7,6.94,6.69,7.25
+2026-12-19,municipio,RS,Erechim,diesel_s10,6,7.09,6.9,7.35
+2026-12-19,municipio,RS,Erechim,etanol,2,5.17,4.99,5.35
+2026-12-19,municipio,RS,Erechim,gasolina,11,6.31,6.09,6.59
+2026-12-19,municipio,RS,Erechim,gasolina_aditivada,11,6.54,6.19,6.69
+2026-12-19,municipio,RS,Erechim,glp,9,135.55,125.0,140.0
+2026-12-19,municipio,RS,Esteio,diesel,6,6.81,6.29,7.39
+2026-12-19,municipio,RS,Esteio,diesel_s10,5,6.85,6.69,6.99
+2026-12-19,municipio,RS,Esteio,etanol,5,4.72,4.47,4.99
+2026-12-19,municipio,RS,Esteio,gasolina,8,6.43,6.23,6.49
+2026-12-19,municipio,RS,Esteio,gasolina_aditivada,8,6.65,6.23,6.89
+2026-12-19,municipio,RS,Esteio,glp,7,116.42,110.0,125.0
+2026-12-19,municipio,RS,Esteio,gnv,1,5.09,5.09,5.09
+2026-12-19,municipio,RS,Gramado,etanol,5,5.31,5.09,5.59
+2026-12-19,municipio,RS,Gramado,gasolina,7,6.64,6.49,6.89
+2026-12-19,municipio,RS,Gramado,gasolina_aditivada,7,6.89,6.69,7.09
+2026-12-19,municipio,RS,Gramado,glp,6,134.16,125.0,142.0
+2026-12-19,municipio,RS,Gravatai,diesel,3,6.67,6.55,6.89
+2026-12-19,municipio,RS,Gravatai,diesel_s10,2,6.84,6.69,6.99
+2026-12-19,municipio,RS,Gravatai,etanol,1,4.56,4.56,4.56
+2026-12-19,municipio,RS,Gravatai,gasolina,5,6.48,6.46,6.49
+2026-12-19,municipio,RS,Gravatai,gasolina_aditivada,5,6.78,6.66,6.89
+2026-12-19,municipio,RS,Gravatai,glp,9,112.99,104.99,125.0
+2026-12-19,municipio,RS,Gravatai,gnv,1,5.49,5.49,5.49
+2026-12-19,municipio,RS,Guaiba,diesel,6,6.79,6.54,6.89
+2026-12-19,municipio,RS,Guaiba,diesel_s10,8,6.95,6.79,6.99
+2026-12-19,municipio,RS,Guaiba,etanol,7,4.97,4.89,4.99
+2026-12-19,municipio,RS,Guaiba,gasolina,8,6.09,5.99,6.19
+2026-12-19,municipio,RS,Guaiba,gasolina_aditivada,8,6.19,6.15,6.39
+2026-12-19,municipio,RS,Guaiba,glp,7,105.65,99.9,112.0
+2026-12-19,municipio,RS,Guaiba,gnv,1,5.29,5.29,5.29
+2026-12-19,municipio,RS,Ijui,diesel,9,6.93,6.54,7.49
+2026-12-19,municipio,RS,Ijui,diesel_s10,8,7.07,6.64,7.49
+2026-12-19,municipio,RS,Ijui,etanol,2,5.41,4.99,5.83
+2026-12-19,municipio,RS,Ijui,gasolina,8,6.23,6.09,6.42
+2026-12-19,municipio,RS,Ijui,gasolina_aditivada,8,6.36,6.09,6.52
+2026-12-19,municipio,RS,Ijui,glp,7,115.25,109.9,137.0
+2026-12-19,municipio,RS,Lajeado,diesel,5,6.66,6.47,6.89
+2026-12-19,municipio,RS,Lajeado,diesel_s10,9,6.9,6.47,7.29
+2026-12-19,municipio,RS,Lajeado,etanol,5,4.96,4.85,4.99
+2026-12-19,municipio,RS,Lajeado,gasolina,10,6.0,5.97,6.09
+2026-12-19,municipio,RS,Lajeado,gasolina_aditivada,10,6.24,5.97,6.35
+2026-12-19,municipio,RS,Lajeado,glp,4,130.97,125.0,135.0
+2026-12-19,municipio,RS,Lajeado,gnv,1,5.49,5.49,5.49
+2026-12-19,municipio,RS,Novo Hamburgo,diesel,5,6.35,6.29,6.49
+2026-12-19,municipio,RS,Novo Hamburgo,diesel_s10,10,6.65,6.45,7.09
+2026-12-19,municipio,RS,Novo Hamburgo,etanol,9,4.72,4.49,4.99
+2026-12-19,municipio,RS,Novo Hamburgo,gasolina,12,6.43,6.19,6.49
+2026-12-19,municipio,RS,Novo Hamburgo,gasolina_aditivada,11,6.53,6.35,6.79
+2026-12-19,municipio,RS,Novo Hamburgo,glp,9,104.88,100.0,115.0
+2026-12-19,municipio,RS,Osorio,diesel,5,6.68,6.29,6.99
+2026-12-19,municipio,RS,Osorio,diesel_s10,7,6.9,6.49,7.49
+2026-12-19,municipio,RS,Osorio,etanol,5,4.7,4.49,4.99
+2026-12-19,municipio,RS,Osorio,gasolina,9,6.03,5.89,6.25
+2026-12-19,municipio,RS,Osorio,gasolina_aditivada,8,6.19,5.89,6.45
+2026-12-19,municipio,RS,Osorio,glp,6,114.79,105.0,124.9
+2026-12-19,municipio,RS,Osorio,gnv,1,5.79,5.79,5.79
+2026-12-19,municipio,RS,Passo Fundo,diesel,6,6.71,6.54,6.99
+2026-12-19,municipio,RS,Passo Fundo,diesel_s10,9,6.96,6.79,7.29
+2026-12-19,municipio,RS,Passo Fundo,etanol,6,4.95,4.69,5.29
+2026-12-19,municipio,RS,Passo Fundo,gasolina,11,6.33,5.96,6.49
+2026-12-19,municipio,RS,Passo Fundo,gasolina_aditivada,11,6.6,6.16,6.79
+2026-12-19,municipio,RS,Passo Fundo,glp,12,123.16,119.95,130.0
+2026-12-19,municipio,RS,Pelotas,diesel,11,6.97,6.54,7.19
+2026-12-19,municipio,RS,Pelotas,diesel_s10,14,7.11,6.89,7.29
+2026-12-19,municipio,RS,Pelotas,etanol,7,4.94,4.79,4.99
+2026-12-19,municipio,RS,Pelotas,gasolina,17,6.54,6.44,6.89
+2026-12-19,municipio,RS,Pelotas,gasolina_aditivada,16,6.73,6.58,6.89
+2026-12-19,municipio,RS,Pelotas,glp,15,122.32,118.0,132.0
+2026-12-19,municipio,RS,Porto Alegre,diesel,8,6.86,6.79,6.96
+2026-12-19,municipio,RS,Porto Alegre,diesel_s10,10,6.83,6.39,7.19
+2026-12-19,municipio,RS,Porto Alegre,etanol,25,4.82,4.36,6.16
+2026-12-19,municipio,RS,Porto Alegre,gasolina,36,6.24,5.94,6.49
+2026-12-19,municipio,RS,Porto Alegre,gasolina_aditivada,34,6.42,5.95,6.79
+2026-12-19,municipio,RS,Porto Alegre,glp,15,120.46,105.0,139.9
+2026-12-19,municipio,RS,Porto Alegre,gnv,8,5.4,5.27,5.57
+2026-12-19,municipio,RS,Santa Cruz do Sul,diesel,8,6.76,6.45,7.09
+2026-12-19,municipio,RS,Santa Cruz do Sul,diesel_s10,12,6.88,6.55,7.39
+2026-12-19,municipio,RS,Santa Cruz do Sul,etanol,6,5.34,4.99,5.93
+2026-12-19,municipio,RS,Santa Cruz do Sul,gasolina,14,6.52,6.28,6.79
+2026-12-19,municipio,RS,Santa Cruz do Sul,gasolina_aditivada,13,6.73,6.48,6.99
+2026-12-19,municipio,RS,Santa Cruz do Sul,glp,10,123.09,117.0,129.9
+2026-12-19,municipio,RS,Santa Maria,diesel,8,7.12,6.79,7.49
+2026-12-19,municipio,RS,Santa Maria,diesel_s10,10,7.25,6.99,7.49
+2026-12-19,municipio,RS,Santa Maria,etanol,8,4.86,4.39,5.39
+2026-12-19,municipio,RS,Santa Maria,gasolina,14,6.26,5.87,6.59
+2026-12-19,municipio,RS,Santa Maria,gasolina_aditivada,13,6.6,6.17,7.09
+2026-12-19,municipio,RS,Santa Maria,glp,15,118.43,109.9,128.0
+2026-12-19,municipio,RS,Santa Rosa,diesel,6,6.94,6.84,7.09
+2026-12-19,municipio,RS,Santa Rosa,diesel_s10,7,7.03,6.94,7.19
+2026-12-19,municipio,RS,Santa Rosa,etanol,2,4.98,4.98,4.99
+2026-12-19,municipio,RS,Santa Rosa,gasolina,7,6.59,6.54,6.73
+2026-12-19,municipio,RS,Santa Rosa,gasolina_aditivada,7,6.75,6.69,6.83
+2026-12-19,municipio,RS,Santa Rosa,glp,7,132.57,125.0,140.0
+2026-12-19,municipio,RS,Santana do Livramento,diesel,6,7.3,6.89,7.49
+2026-12-19,municipio,RS,Santana do Livramento,diesel_s10,8,7.35,6.99,7.49
+2026-12-19,municipio,RS,Santana do Livramento,etanol,5,5.69,5.29,5.89
+2026-12-19,municipio,RS,Santana do Livramento,gasolina,9,6.87,6.39,6.99
+2026-12-19,municipio,RS,Santana do Livramento,gasolina_aditivada,9,7.04,6.59,7.26
+2026-12-19,municipio,RS,Santana do Livramento,glp,7,131.28,109.0,135.0
+2026-12-19,municipio,RS,Santo Angelo,diesel,7,7.11,6.9,7.69
+2026-12-19,municipio,RS,Santo Angelo,diesel_s10,8,7.34,6.99,7.89
+2026-12-19,municipio,RS,Santo Angelo,etanol,5,5.24,4.98,5.95
+2026-12-19,municipio,RS,Santo Angelo,gasolina,8,6.47,6.29,6.79
+2026-12-19,municipio,RS,Santo Angelo,gasolina_aditivada,8,6.6,6.38,6.89
+2026-12-19,municipio,RS,Santo Angelo,glp,4,127.49,114.99,135.0
+2026-12-19,municipio,RS,Sao Gabriel,diesel,5,6.68,6.64,6.74
+2026-12-19,municipio,RS,Sao Gabriel,diesel_s10,6,6.94,6.89,6.99
+2026-12-19,municipio,RS,Sao Gabriel,etanol,1,5.09,5.09,5.09
+2026-12-19,municipio,RS,Sao Gabriel,gasolina,8,6.34,6.26,6.49
+2026-12-19,municipio,RS,Sao Gabriel,gasolina_aditivada,8,6.52,6.26,6.79
+2026-12-19,municipio,RS,Sao Gabriel,glp,7,121.85,115.0,125.0
+2026-12-19,municipio,RS,Sao Leopoldo,diesel,7,6.59,6.29,7.09
+2026-12-19,municipio,RS,Sao Leopoldo,diesel_s10,6,6.69,6.49,7.19
+2026-12-19,municipio,RS,Sao Leopoldo,etanol,3,4.92,4.69,5.09
+2026-12-19,municipio,RS,Sao Leopoldo,gasolina,10,6.45,6.39,6.49
+2026-12-19,municipio,RS,Sao Leopoldo,gasolina_aditivada,8,6.63,6.46,6.79
+2026-12-19,municipio,RS,Sao Leopoldo,glp,7,99.57,95.0,105.0
+2026-12-19,municipio,RS,Sao Leopoldo,gnv,1,5.69,5.69,5.69
+2026-12-19,municipio,RS,Sao Luiz Gonzaga,diesel,6,6.98,6.79,7.19
+2026-12-19,municipio,RS,Sao Luiz Gonzaga,diesel_s10,6,7.15,6.97,7.29
+2026-12-19,municipio,RS,Sao Luiz Gonzaga,etanol,3,5.04,4.9,5.24
+2026-12-19,municipio,RS,Sao Luiz Gonzaga,gasolina,6,6.53,6.38,6.79
+2026-12-19,municipio,RS,Sao Luiz Gonzaga,gasolina_aditivada,6,6.69,6.48,6.99
+2026-12-19,municipio,RS,Sao Luiz Gonzaga,glp,6,113.0,105.0,120.0
+2026-12-19,municipio,RS,Sapiranga,diesel,3,6.51,6.45,6.59
+2026-12-19,municipio,RS,Sapiranga,diesel_s10,4,6.87,6.65,6.99
+2026-12-19,municipio,RS,Sapiranga,etanol,5,4.73,4.59,4.84
+2026-12-19,municipio,RS,Sapiranga,gasolina,8,6.46,6.37,6.59
+2026-12-19,municipio,RS,Sapiranga,gasolina_aditivada,7,6.54,6.45,6.69
+2026-12-19,municipio,RS,Sapiranga,glp,7,107.77,99.5,115.0
+2026-12-19,municipio,RS,Sapucaia do Sul,diesel,4,6.57,6.49,6.69
+2026-12-19,municipio,RS,Sapucaia do Sul,diesel_s10,3,6.72,6.59,6.99
+2026-12-19,municipio,RS,Sapucaia do Sul,etanol,4,4.78,4.49,4.99
+2026-12-19,municipio,RS,Sapucaia do Sul,gasolina,8,6.39,6.19,6.49
+2026-12-19,municipio,RS,Sapucaia do Sul,gasolina_aditivada,6,6.63,6.36,6.89
+2026-12-19,municipio,RS,Sapucaia do Sul,glp,8,116.12,109.99,120.0
+2026-12-19,municipio,RS,Sapucaia do Sul,gnv,1,5.49,5.49,5.49
+2026-12-19,municipio,RS,Torres,diesel,4,6.81,6.69,6.99
+2026-12-19,municipio,RS,Torres,diesel_s10,4,7.04,6.79,7.19
+2026-12-19,municipio,RS,Torres,etanol,5,4.95,4.89,4.99
+2026-12-19,municipio,RS,Torres,gasolina,5,6.42,6.16,6.59
+2026-12-19,municipio,RS,Torres,gasolina_aditivada,5,6.71,6.39,6.89
+2026-12-19,municipio,RS,Torres,glp,3,119.63,109.99,128.9
+2026-12-19,municipio,RS,Torres,gnv,1,5.59,5.59,5.59
+2026-12-19,municipio,RS,Uruguaiana,diesel,4,7.1,6.91,7.35
+2026-12-19,municipio,RS,Uruguaiana,diesel_s10,8,7.28,6.99,7.66
+2026-12-19,municipio,RS,Uruguaiana,etanol,1,5.49,5.49,5.49
+2026-12-19,municipio,RS,Uruguaiana,gasolina,8,6.45,6.19,6.59
+2026-12-19,municipio,RS,Uruguaiana,gasolina_aditivada,7,6.65,6.49,6.82
+2026-12-19,municipio,RS,Uruguaiana,glp,7,135.14,125.0,161.0
+2026-12-19,municipio,RS,Vacaria,diesel,8,6.72,6.17,6.99
+2026-12-19,municipio,RS,Vacaria,diesel_s10,8,6.9,6.79,7.04
+2026-12-19,municipio,RS,Vacaria,etanol,4,4.95,4.75,5.19
+2026-12-19,municipio,RS,Vacaria,gasolina,8,6.17,5.92,6.49
+2026-12-19,municipio,RS,Vacaria,gasolina_aditivada,8,6.48,6.22,6.79
+2026-12-19,municipio,RS,Vacaria,glp,6,123.83,115.0,128.0
+2026-12-19,municipio,RS,Viamao,diesel,2,6.96,6.69,7.24
+2026-12-19,municipio,RS,Viamao,diesel_s10,2,7.06,6.79,7.34
+2026-12-19,municipio,RS,Viamao,etanol,1,4.99,4.99,4.99
+2026-12-19,municipio,RS,Viamao,gasolina,2,5.99,5.99,5.99
+2026-12-19,municipio,RS,Viamao,gasolina_aditivada,2,6.24,6.19,6.29
+2026-12-19,municipio,RS,Viamao,glp,4,117.45,110.0,125.0
+2026-12-19,municipio,SC,Ararangua,diesel,2,6.89,6.89,6.89
+2026-12-19,municipio,SC,Ararangua,diesel_s10,4,6.96,6.89,6.99
+2026-12-19,municipio,SC,Ararangua,etanol,3,5.05,4.99,5.19
+2026-12-19,municipio,SC,Ararangua,gasolina,8,6.39,6.25,6.69
+2026-12-19,municipio,SC,Ararangua,gasolina_aditivada,8,6.63,6.39,6.99
+2026-12-19,municipio,SC,Ararangua,glp,5,100.59,94.99,110.0
+2026-12-19,municipio,SC,Blumenau,diesel,2,6.59,6.55,6.64
+2026-12-19,municipio,SC,Blumenau,diesel_s10,6,7.1,6.81,7.49
+2026-12-19,municipio,SC,Blumenau,etanol,9,4.54,4.17,4.69
+2026-12-19,municipio,SC,Blumenau,gasolina,16,6.29,5.79,6.49
+2026-12-19,municipio,SC,Blumenau,gasolina_aditivada,11,6.43,5.99,6.69
+2026-12-19,municipio,SC,Blumenau,glp,7,137.42,129.99,145.0
+2026-12-19,municipio,SC,Blumenau,gnv,1,4.89,4.89,4.89
+2026-12-19,municipio,SC,Brusque,diesel,3,6.97,6.97,6.98
+2026-12-19,municipio,SC,Brusque,diesel_s10,6,7.48,7.12,7.79
+2026-12-19,municipio,SC,Brusque,etanol,7,4.69,4.39,4.89
+2026-12-19,municipio,SC,Brusque,gasolina,10,6.34,6.27,6.39
+2026-12-19,municipio,SC,Brusque,gasolina_aditivada,10,6.46,6.35,6.59
+2026-12-19,municipio,SC,Brusque,glp,1,139.99,139.99,139.99
+2026-12-19,municipio,SC,Brusque,gnv,3,4.95,4.87,4.99
+2026-12-19,municipio,SC,Cacador,diesel,5,6.86,6.58,6.99
+2026-12-19,municipio,SC,Cacador,diesel_s10,8,7.34,7.09,7.79
+2026-12-19,municipio,SC,Cacador,etanol,6,4.92,4.79,5.19
+2026-12-19,municipio,SC,Cacador,gasolina,8,6.64,6.59,6.99
+2026-12-19,municipio,SC,Cacador,gasolina_aditivada,8,6.71,6.59,7.19
+2026-12-19,municipio,SC,Cacador,glp,6,129.16,120.0,145.0
+2026-12-19,municipio,SC,Chapeco,diesel,5,6.85,6.69,7.15
+2026-12-19,municipio,SC,Chapeco,diesel_s10,12,7.07,6.79,7.46
+2026-12-19,municipio,SC,Chapeco,etanol,10,4.87,4.65,5.28
+2026-12-19,municipio,SC,Chapeco,gasolina,13,6.41,6.29,6.94
+2026-12-19,municipio,SC,Chapeco,gasolina_aditivada,13,6.53,6.29,6.99
+2026-12-19,municipio,SC,Chapeco,glp,9,133.53,119.9,145.0
+2026-12-19,municipio,SC,Concordia,diesel,7,7.12,6.89,7.85
+2026-12-19,municipio,SC,Concordia,diesel_s10,7,7.26,6.99,7.87
+2026-12-19,municipio,SC,Concordia,etanol,5,5.12,4.59,5.37
+2026-12-19,municipio,SC,Concordia,gasolina,8,6.52,6.39,6.78
+2026-12-19,municipio,SC,Concordia,gasolina_aditivada,8,6.7,6.44,6.98
+2026-12-19,municipio,SC,Concordia,glp,6,101.65,94.99,135.0
+2026-12-19,municipio,SC,Criciuma,diesel,8,6.83,6.69,7.49
+2026-12-19,municipio,SC,Criciuma,diesel_s10,6,7.05,6.79,7.99
+2026-12-19,municipio,SC,Criciuma,etanol,9,4.81,4.69,5.19
+2026-12-19,municipio,SC,Criciuma,gasolina,11,6.31,6.27,6.57
+2026-12-19,municipio,SC,Criciuma,gasolina_aditivada,11,6.51,6.46,6.67
+2026-12-19,municipio,SC,Criciuma,glp,1,105.0,105.0,105.0
+2026-12-19,municipio,SC,Criciuma,gnv,3,4.92,4.89,4.98
+2026-12-19,municipio,SC,Florianopolis,diesel_s10,3,7.35,7.19,7.69
+2026-12-19,municipio,SC,Florianopolis,etanol,12,4.81,4.39,4.99
+2026-12-19,municipio,SC,Florianopolis,gasolina,16,6.51,5.99,6.89
+2026-12-19,municipio,SC,Florianopolis,gasolina_aditivada,13,6.73,6.19,6.99
+2026-12-19,municipio,SC,Florianopolis,glp,6,123.93,119.9,139.0
+2026-12-19,municipio,SC,Itajai,diesel,5,6.96,6.66,7.19
+2026-12-19,municipio,SC,Itajai,diesel_s10,11,7.29,6.99,7.59
+2026-12-19,municipio,SC,Itajai,etanol,13,4.57,4.28,4.69
+2026-12-19,municipio,SC,Itajai,gasolina,14,6.55,6.16,6.69
+2026-12-19,municipio,SC,Itajai,gasolina_aditivada,13,6.7,6.16,6.97
+2026-12-19,municipio,SC,Itajai,glp,11,126.71,115.0,135.0
+2026-12-19,municipio,SC,Itajai,gnv,2,5.14,4.99,5.29
+2026-12-19,municipio,SC,Joinville,diesel,2,6.64,6.59,6.69
+2026-12-19,municipio,SC,Joinville,diesel_s10,11,7.12,6.75,7.29
+2026-12-19,municipio,SC,Joinville,etanol,16,4.45,4.27,4.59
+2026-12-19,municipio,SC,Joinville,gasolina,19,5.92,5.75,6.29
+2026-12-19,municipio,SC,Joinville,gasolina_aditivada,19,6.14,5.75,6.49
+2026-12-19,municipio,SC,Joinville,glp,10,122.1,115.0,136.0
+2026-12-19,municipio,SC,Joinville,gnv,3,4.75,4.59,4.99
+2026-12-19,municipio,SC,Laguna,diesel,4,6.9,6.69,7.27
+2026-12-19,municipio,SC,Laguna,diesel_s10,6,7.06,6.79,7.45
+2026-12-19,municipio,SC,Laguna,etanol,3,4.73,4.59,4.83
+2026-12-19,municipio,SC,Laguna,gasolina,5,6.49,6.09,6.99
+2026-12-19,municipio,SC,Laguna,gasolina_aditivada,6,6.64,6.19,7.19
+2026-12-19,municipio,SC,Laguna,glp,7,114.71,108.0,125.0
+2026-12-19,municipio,SC,Laguna,gnv,2,5.02,4.89,5.16
+2026-12-19,municipio,SC,Sao Jose,diesel_s10,12,7.03,6.64,7.49
+2026-12-19,municipio,SC,Sao Jose,etanol,11,4.63,4.54,4.84
+2026-12-19,municipio,SC,Sao Jose,gasolina,14,6.44,6.41,6.49
+2026-12-19,municipio,SC,Sao Jose,gasolina_aditivada,13,6.56,6.41,6.76
+2026-12-19,municipio,SC,Sao Jose,glp,6,124.16,120.0,128.0
+2026-12-19,municipio,SC,Sao Jose,gnv,3,4.49,4.49,4.49
+2026-12-19,municipio,SC,Tubarao,diesel,6,6.52,6.29,6.89
+2026-12-19,municipio,SC,Tubarao,diesel_s10,9,6.66,6.49,6.99
+2026-12-19,municipio,SC,Tubarao,etanol,5,4.86,4.78,4.99
+2026-12-19,municipio,SC,Tubarao,gasolina,10,6.28,6.23,6.43
+2026-12-19,municipio,SC,Tubarao,gasolina_aditivada,9,6.41,6.28,6.63
+2026-12-19,municipio,SC,Tubarao,glp,7,111.42,100.0,120.0
+2026-12-19,municipio,SC,Tubarao,gnv,7,4.94,4.89,4.96
+2026-12-19,municipio,SC,Videira,diesel,4,7.07,6.81,7.29
+2026-12-19,municipio,SC,Videira,diesel_s10,5,7.26,6.99,7.42
+2026-12-19,municipio,SC,Videira,etanol,3,4.91,4.69,5.07
+2026-12-19,municipio,SC,Videira,gasolina,7,6.47,6.25,6.65
+2026-12-19,municipio,SC,Videira,gasolina_aditivada,7,6.57,6.25,6.79
+2026-12-19,municipio,SC,Videira,glp,5,124.99,114.99,133.0
+2026-12-19,municipio,SC,Xanxere,diesel,4,6.69,6.39,6.99
+2026-12-19,municipio,SC,Xanxere,diesel_s10,7,7.14,6.89,7.39
+2026-12-19,municipio,SC,Xanxere,etanol,3,4.92,4.79,4.99
+2026-12-19,municipio,SC,Xanxere,gasolina,8,6.21,5.95,6.58
+2026-12-19,municipio,SC,Xanxere,gasolina_aditivada,8,6.32,5.95,6.77
+2026-12-19,municipio,SC,Xanxere,glp,4,117.45,115.0,119.9
+2026-12-19,municipio,SE,Aracaju,diesel_s10,2,7.08,6.77,7.39
+2026-12-19,municipio,SE,Aracaju,etanol,9,5.11,5.1,5.15
+2026-12-19,municipio,SE,Aracaju,gasolina,16,6.84,6.82,6.89
+2026-12-19,municipio,SE,Aracaju,gasolina_aditivada,15,6.93,6.82,7.27
+2026-12-19,municipio,SE,Aracaju,glp,15,112.29,100.0,120.0
+2026-12-19,municipio,SE,Aracaju,gnv,5,4.75,4.75,4.75
+2026-12-19,municipio,SE,Itabaiana,diesel,6,6.78,6.69,7.27
+2026-12-19,municipio,SE,Itabaiana,diesel_s10,7,6.77,6.77,6.77
+2026-12-19,municipio,SE,Itabaiana,etanol,2,5.29,5.29,5.29
+2026-12-19,municipio,SE,Itabaiana,gasolina,8,6.7,6.7,6.7
+2026-12-19,municipio,SE,Itabaiana,gasolina_aditivada,6,6.73,6.7,6.9
+2026-12-19,municipio,SE,Itabaiana,glp,7,113.28,109.99,118.0
+2026-12-19,municipio,SE,Lagarto,glp,4,113.75,100.0,120.0
+2026-12-19,municipio,SE,Nossa Senhora do Socorro,diesel,2,6.82,6.69,6.95
+2026-12-19,municipio,SE,Nossa Senhora do Socorro,diesel_s10,7,7.1,6.79,7.49
+2026-12-19,municipio,SE,Nossa Senhora do Socorro,etanol,7,5.14,5.1,5.2
+2026-12-19,municipio,SE,Nossa Senhora do Socorro,gasolina,8,6.87,6.82,6.92
+2026-12-19,municipio,SE,Nossa Senhora do Socorro,gasolina_aditivada,7,6.93,6.87,7.05
+2026-12-19,municipio,SE,Nossa Senhora do Socorro,glp,9,111.44,105.0,117.0
+2026-12-19,municipio,SE,Nossa Senhora do Socorro,gnv,2,4.75,4.75,4.75
+2026-12-19,municipio,SP,Adamantina,diesel,4,6.71,6.49,7.29
+2026-12-19,municipio,SP,Adamantina,diesel_s10,7,6.89,6.69,7.29
+2026-12-19,municipio,SP,Adamantina,etanol,8,3.81,3.66,4.39
+2026-12-19,municipio,SP,Adamantina,gasolina,8,6.2,5.88,6.69
+2026-12-19,municipio,SP,Adamantina,gasolina_aditivada,7,6.3,5.88,6.89
+2026-12-19,municipio,SP,Adamantina,glp,7,103.82,99.9,110.0
+2026-12-19,municipio,SP,Aracatuba,diesel,3,6.45,6.29,6.79
+2026-12-19,municipio,SP,Aracatuba,diesel_s10,8,6.75,6.39,7.39
+2026-12-19,municipio,SP,Aracatuba,etanol,14,3.9,3.77,4.09
+2026-12-19,municipio,SP,Aracatuba,gasolina,13,6.22,5.69,6.59
+2026-12-19,municipio,SP,Aracatuba,gasolina_aditivada,11,6.54,5.97,6.99
+2026-12-19,municipio,SP,Aracatuba,glp,14,107.56,95.99,115.0
+2026-12-19,municipio,SP,Araraquara,diesel,9,6.97,6.37,7.79
+2026-12-19,municipio,SP,Araraquara,diesel_s10,15,7.13,6.39,7.79
+2026-12-19,municipio,SP,Araraquara,etanol,17,4.17,3.74,4.49
+2026-12-19,municipio,SP,Araraquara,gasolina,17,6.24,5.39,6.79
+2026-12-19,municipio,SP,Araraquara,gasolina_aditivada,11,6.55,5.99,6.99
+2026-12-19,municipio,SP,Araraquara,glp,12,117.83,110.0,127.0
+2026-12-19,municipio,SP,Araraquara,gnv,1,5.19,5.19,5.19
+2026-12-19,municipio,SP,Araras,diesel,7,7.05,6.89,7.33
+2026-12-19,municipio,SP,Araras,diesel_s10,7,7.26,6.99,7.53
+2026-12-19,municipio,SP,Araras,etanol,9,4.01,3.67,4.37
+2026-12-19,municipio,SP,Araras,gasolina,11,6.32,5.89,6.79
+2026-12-19,municipio,SP,Araras,gasolina_aditivada,7,6.56,5.99,6.99
+2026-12-19,municipio,SP,Araras,glp,7,114.0,112.0,123.0
+2026-12-19,municipio,SP,Assis,diesel,1,7.39,7.39,7.39
+2026-12-19,municipio,SP,Assis,diesel_s10,9,7.55,6.24,8.09
+2026-12-19,municipio,SP,Assis,etanol,10,4.42,3.77,4.89
+2026-12-19,municipio,SP,Assis,gasolina,10,6.51,5.44,6.99
+2026-12-19,municipio,SP,Assis,gasolina_aditivada,6,7.07,6.39,7.29
+2026-12-19,municipio,SP,Assis,glp,9,115.2,105.9,120.0
+2026-12-19,municipio,SP,Atibaia,diesel,7,6.97,6.39,7.49
+2026-12-19,municipio,SP,Atibaia,diesel_s10,12,7.58,6.69,7.99
+2026-12-19,municipio,SP,Atibaia,etanol,14,4.76,4.08,5.19
+2026-12-19,municipio,SP,Atibaia,gasolina,14,6.9,6.18,7.49
+2026-12-19,municipio,SP,Atibaia,gasolina_aditivada,11,7.18,6.99,7.49
+2026-12-19,municipio,SP,Atibaia,glp,8,123.74,110.0,135.0
+2026-12-19,municipio,SP,Avare,diesel,4,7.45,6.89,8.39
+2026-12-19,municipio,SP,Avare,diesel_s10,7,7.33,6.49,8.59
+2026-12-19,municipio,SP,Avare,etanol,8,4.19,3.77,4.49
+2026-12-19,municipio,SP,Avare,gasolina,8,6.24,5.49,6.69
+2026-12-19,municipio,SP,Avare,gasolina_aditivada,6,6.47,5.79,6.79
+2026-12-19,municipio,SP,Avare,glp,6,102.32,97.99,109.99
+2026-12-19,municipio,SP,Barretos,diesel,3,6.99,6.49,7.89
+2026-12-19,municipio,SP,Barretos,diesel_s10,9,7.11,6.69,7.99
+2026-12-19,municipio,SP,Barretos,etanol,9,4.14,3.69,4.49
+2026-12-19,municipio,SP,Barretos,gasolina,10,6.55,6.19,7.09
+2026-12-19,municipio,SP,Barretos,gasolina_aditivada,5,6.7,6.19,7.25
+2026-12-19,municipio,SP,Barretos,glp,6,109.16,105.0,115.0
+2026-12-19,municipio,SP,Barueri,diesel,3,6.65,6.39,7.09
+2026-12-19,municipio,SP,Barueri,diesel_s10,11,7.13,6.59,7.59
+2026-12-19,municipio,SP,Barueri,etanol,14,4.34,3.99,5.99
+2026-12-19,municipio,SP,Barueri,gasolina,14,6.38,5.99,7.79
+2026-12-19,municipio,SP,Barueri,gasolina_aditivada,12,6.81,6.27,7.99
+2026-12-19,municipio,SP,Barueri,glp,8,118.74,109.99,135.0
+2026-12-19,municipio,SP,Bauru,diesel,4,6.55,6.43,6.69
+2026-12-19,municipio,SP,Bauru,diesel_s10,4,6.86,6.69,7.19
+2026-12-19,municipio,SP,Bauru,etanol,17,4.05,3.71,4.19
+2026-12-19,municipio,SP,Bauru,gasolina,17,6.24,5.51,6.49
+2026-12-19,municipio,SP,Bauru,gasolina_aditivada,5,6.42,5.99,6.79
+2026-12-19,municipio,SP,Bauru,glp,10,113.9,105.0,122.0
+2026-12-19,municipio,SP,Bebedouro,diesel,4,6.81,6.59,6.99
+2026-12-19,municipio,SP,Bebedouro,diesel_s10,4,6.8,6.79,6.85
+2026-12-19,municipio,SP,Bebedouro,etanol,6,4.09,3.94,4.19
+2026-12-19,municipio,SP,Bebedouro,gasolina,7,6.26,6.08,6.49
+2026-12-19,municipio,SP,Bebedouro,gasolina_aditivada,5,6.34,6.08,6.69
+2026-12-19,municipio,SP,Bebedouro,glp,5,128.0,125.0,130.0
+2026-12-19,municipio,SP,Birigui,diesel,6,6.59,6.29,7.09
+2026-12-19,municipio,SP,Birigui,diesel_s10,4,6.56,6.39,6.79
+2026-12-19,municipio,SP,Birigui,etanol,10,4.07,3.89,4.39
+2026-12-19,municipio,SP,Birigui,gasolina,10,6.54,5.99,6.99
+2026-12-19,municipio,SP,Birigui,gasolina_aditivada,7,6.8,6.39,7.29
+2026-12-19,municipio,SP,Birigui,glp,9,110.0,100.0,120.0
+2026-12-19,municipio,SP,Botucatu,diesel,3,6.65,6.49,6.79
+2026-12-19,municipio,SP,Botucatu,diesel_s10,9,7.03,6.59,7.85
+2026-12-19,municipio,SP,Botucatu,etanol,9,4.11,3.88,4.49
+2026-12-19,municipio,SP,Botucatu,gasolina,10,6.12,5.59,6.77
+2026-12-19,municipio,SP,Botucatu,gasolina_aditivada,9,6.21,5.59,6.89
+2026-12-19,municipio,SP,Botucatu,glp,7,103.57,100.0,115.0
+2026-12-19,municipio,SP,Braganca Paulista,diesel,4,7.13,6.69,7.88
+2026-12-19,municipio,SP,Braganca Paulista,diesel_s10,7,7.53,6.97,7.99
+2026-12-19,municipio,SP,Braganca Paulista,etanol,10,4.31,3.97,4.79
+2026-12-19,municipio,SP,Braganca Paulista,gasolina,10,6.35,6.09,6.59
+2026-12-19,municipio,SP,Braganca Paulista,gasolina_aditivada,7,6.58,6.29,7.29
+2026-12-19,municipio,SP,Braganca Paulista,glp,9,115.52,109.0,120.0
+2026-12-19,municipio,SP,Cacapava,diesel,4,6.5,6.14,6.79
+2026-12-19,municipio,SP,Cacapava,diesel_s10,7,7.09,6.49,8.19
+2026-12-19,municipio,SP,Cacapava,etanol,7,4.43,3.99,4.99
+2026-12-19,municipio,SP,Cacapava,gasolina,8,6.43,6.07,6.99
+2026-12-19,municipio,SP,Cacapava,gasolina_aditivada,8,6.58,6.07,7.39
+2026-12-19,municipio,SP,Cacapava,glp,6,101.33,81.0,110.0
+2026-12-19,municipio,SP,Cacapava,gnv,1,6.49,6.49,6.49
+2026-12-19,municipio,SP,Campinas,diesel,8,7.03,6.59,7.99
+2026-12-19,municipio,SP,Campinas,diesel_s10,19,7.27,6.27,8.39
+2026-12-19,municipio,SP,Campinas,etanol,25,4.3,3.95,4.79
+2026-12-19,municipio,SP,Campinas,gasolina,24,6.4,5.67,6.99
+2026-12-19,municipio,SP,Campinas,gasolina_aditivada,23,6.7,5.89,7.19
+2026-12-19,municipio,SP,Campinas,glp,11,121.81,119.99,129.99
+2026-12-19,municipio,SP,Campinas,gnv,3,6.17,5.99,6.55
+2026-12-19,municipio,SP,Caraguatatuba,diesel,5,7.25,6.99,7.39
+2026-12-19,municipio,SP,Caraguatatuba,diesel_s10,5,7.55,7.09,7.79
+2026-12-19,municipio,SP,Caraguatatuba,etanol,9,4.61,4.37,4.69
+2026-12-19,municipio,SP,Caraguatatuba,gasolina,9,6.84,6.39,6.99
+2026-12-19,municipio,SP,Caraguatatuba,gasolina_aditivada,8,7.0,6.49,7.14
+2026-12-19,municipio,SP,Caraguatatuba,glp,6,113.33,105.0,150.0
+2026-12-19,municipio,SP,Carapicuiba,diesel_s10,8,7.09,6.68,7.59
+2026-12-19,municipio,SP,Carapicuiba,etanol,10,4.22,3.88,4.99
+2026-12-19,municipio,SP,Carapicuiba,gasolina,10,6.24,5.79,6.99
+2026-12-19,municipio,SP,Carapicuiba,gasolina_aditivada,8,6.48,5.88,7.39
+2026-12-19,municipio,SP,Carapicuiba,glp,9,110.32,94.99,130.0
+2026-12-19,municipio,SP,Catanduva,diesel,2,7.44,7.09,7.79
+2026-12-19,municipio,SP,Catanduva,diesel_s10,8,7.16,6.59,7.99
+2026-12-19,municipio,SP,Catanduva,etanol,10,4.2,3.99,4.49
+2026-12-19,municipio,SP,Catanduva,gasolina,10,6.44,5.99,6.79
+2026-12-19,municipio,SP,Catanduva,gasolina_aditivada,6,6.7,6.29,6.89
+2026-12-19,municipio,SP,Catanduva,glp,4,117.5,110.0,125.0
+2026-12-19,municipio,SP,Cosmopolis,diesel,3,7.29,7.19,7.39
+2026-12-19,municipio,SP,Cosmopolis,etanol,8,4.15,4.09,4.34
+2026-12-19,municipio,SP,Cosmopolis,gasolina,8,6.21,6.18,6.29
+2026-12-19,municipio,SP,Cosmopolis,gasolina_aditivada,3,6.49,6.29,6.69
+2026-12-19,municipio,SP,Cosmopolis,glp,6,102.49,99.99,104.99
+2026-12-19,municipio,SP,Cotia,diesel,5,6.84,6.59,7.37
+2026-12-19,municipio,SP,Cotia,diesel_s10,10,7.15,6.94,7.69
+2026-12-19,municipio,SP,Cotia,etanol,12,4.27,4.07,4.49
+2026-12-19,municipio,SP,Cotia,gasolina,12,6.24,5.89,6.69
+2026-12-19,municipio,SP,Cotia,gasolina_aditivada,11,6.52,5.99,7.29
+2026-12-19,municipio,SP,Cotia,glp,7,122.0,114.99,129.09
+2026-12-19,municipio,SP,Cruzeiro,diesel,2,7.26,6.99,7.54
+2026-12-19,municipio,SP,Cruzeiro,diesel_s10,4,7.35,6.99,7.84
+2026-12-19,municipio,SP,Cruzeiro,etanol,5,4.28,4.09,4.39
+2026-12-19,municipio,SP,Cruzeiro,gasolina,7,6.27,6.15,6.49
+2026-12-19,municipio,SP,Cruzeiro,gasolina_aditivada,6,6.4,6.19,6.79
+2026-12-19,municipio,SP,Cruzeiro,glp,7,95.71,89.0,105.0
+2026-12-19,municipio,SP,Cruzeiro,gnv,2,6.49,6.49,6.49
+2026-12-19,municipio,SP,Cubatao,diesel,2,7.73,7.68,7.79
+2026-12-19,municipio,SP,Cubatao,diesel_s10,6,7.77,7.49,7.99
+2026-12-19,municipio,SP,Cubatao,etanol,8,4.81,4.39,4.99
+2026-12-19,municipio,SP,Cubatao,gasolina,8,6.87,6.59,6.99
+2026-12-19,municipio,SP,Cubatao,gasolina_aditivada,6,7.2,6.79,7.39
+2026-12-19,municipio,SP,Cubatao,glp,7,125.25,120.0,129.9
+2026-12-19,municipio,SP,Diadema,diesel,2,6.63,6.48,6.79
+2026-12-19,municipio,SP,Diadema,diesel_s10,7,7.11,6.57,7.69
+2026-12-19,municipio,SP,Diadema,etanol,14,4.29,3.89,4.77
+2026-12-19,municipio,SP,Diadema,gasolina,14,6.34,5.69,6.99
+2026-12-19,municipio,SP,Diadema,gasolina_aditivada,12,6.89,6.19,7.79
+2026-12-19,municipio,SP,Diadema,glp,4,114.99,99.99,130.0
+2026-12-19,municipio,SP,Embu das Artes,diesel,4,6.95,6.75,7.09
+2026-12-19,municipio,SP,Embu das Artes,diesel_s10,3,7.17,6.85,7.69
+2026-12-19,municipio,SP,Embu das Artes,etanol,8,4.44,4.23,4.89
+2026-12-19,municipio,SP,Embu das Artes,gasolina,7,6.47,5.93,6.99
+2026-12-19,municipio,SP,Embu das Artes,gasolina_aditivada,6,6.94,6.34,7.49
+2026-12-19,municipio,SP,Embu das Artes,glp,9,115.86,104.99,128.0
+2026-12-19,municipio,SP,Franca,diesel,9,6.73,6.49,6.99
+2026-12-19,municipio,SP,Franca,diesel_s10,11,6.97,6.59,7.49
+2026-12-19,municipio,SP,Franca,etanol,14,4.31,3.99,4.39
+2026-12-19,municipio,SP,Franca,gasolina,14,6.57,5.99,6.79
+2026-12-19,municipio,SP,Franca,gasolina_aditivada,8,6.68,6.24,7.09
+2026-12-19,municipio,SP,Franca,glp,3,119.96,114.9,125.0
+2026-12-19,municipio,SP,Garca,diesel,4,6.69,6.39,6.99
+2026-12-19,municipio,SP,Garca,diesel_s10,6,6.85,6.69,7.09
+2026-12-19,municipio,SP,Garca,etanol,8,3.98,3.75,4.19
+2026-12-19,municipio,SP,Garca,gasolina,8,6.17,5.89,6.39
+2026-12-19,municipio,SP,Garca,gasolina_aditivada,6,6.3,5.99,6.59
+2026-12-19,municipio,SP,Garca,glp,7,133.55,119.9,140.0
+2026-12-19,municipio,SP,Guaratingueta,diesel,3,6.5,6.19,7.04
+2026-12-19,municipio,SP,Guaratingueta,diesel_s10,6,7.17,6.49,7.88
+2026-12-19,municipio,SP,Guaratingueta,etanol,8,4.4,4.19,4.69
+2026-12-19,municipio,SP,Guaratingueta,gasolina,9,6.64,6.19,6.99
+2026-12-19,municipio,SP,Guaratingueta,gasolina_aditivada,6,6.78,6.24,7.13
+2026-12-19,municipio,SP,Guaratingueta,glp,6,103.31,95.0,120.0
+2026-12-19,municipio,SP,Guaratingueta,gnv,1,6.19,6.19,6.19
+2026-12-19,municipio,SP,Guaruja,diesel,3,7.23,6.71,7.79
+2026-12-19,municipio,SP,Guaruja,diesel_s10,9,7.7,7.09,8.49
+2026-12-19,municipio,SP,Guaruja,etanol,9,4.57,3.89,5.19
+2026-12-19,municipio,SP,Guaruja,gasolina,10,6.86,6.09,7.99
+2026-12-19,municipio,SP,Guaruja,gasolina_aditivada,7,7.13,6.79,7.99
+2026-12-19,municipio,SP,Guaruja,glp,7,119.28,105.0,134.99
+2026-12-19,municipio,SP,Guarulhos,diesel,9,6.98,6.44,7.29
+2026-12-19,municipio,SP,Guarulhos,diesel_s10,20,7.02,6.39,7.69
+2026-12-19,municipio,SP,Guarulhos,etanol,24,4.22,3.79,4.79
+2026-12-19,municipio,SP,Guarulhos,gasolina,24,6.34,5.69,6.99
+2026-12-19,municipio,SP,Guarulhos,gasolina_aditivada,18,6.57,5.89,7.39
+2026-12-19,municipio,SP,Guarulhos,glp,12,108.99,94.99,130.0
+2026-12-19,municipio,SP,Guarulhos,gnv,4,6.19,5.99,6.39
+2026-12-19,municipio,SP,Ibitinga,diesel,6,6.88,6.39,7.19
+2026-12-19,municipio,SP,Ibitinga,diesel_s10,8,7.32,6.39,7.69
+2026-12-19,municipio,SP,Ibitinga,etanol,8,4.3,3.99,4.59
+2026-12-19,municipio,SP,Ibitinga,gasolina,8,6.37,5.89,6.59
+2026-12-19,municipio,SP,Ibitinga,gasolina_aditivada,8,6.45,5.89,6.79
+2026-12-19,municipio,SP,Ibitinga,glp,7,117.42,112.0,135.0
+2026-12-19,municipio,SP,Indaiatuba,diesel,5,6.66,6.39,6.99
+2026-12-19,municipio,SP,Indaiatuba,diesel_s10,9,7.07,6.67,7.49
+2026-12-19,municipio,SP,Indaiatuba,etanol,12,4.2,3.74,4.39
+2026-12-19,municipio,SP,Indaiatuba,gasolina,12,6.22,5.74,6.59
+2026-12-19,municipio,SP,Indaiatuba,gasolina_aditivada,12,6.46,6.19,6.79
+2026-12-19,municipio,SP,Indaiatuba,glp,6,123.83,122.0,130.0
+2026-12-19,municipio,SP,Itanhaem,diesel,3,7.69,7.69,7.69
+2026-12-19,municipio,SP,Itanhaem,diesel_s10,5,7.71,7.29,7.99
+2026-12-19,municipio,SP,Itanhaem,etanol,8,4.77,3.99,5.25
+2026-12-19,municipio,SP,Itanhaem,gasolina,8,6.69,6.09,7.15
+2026-12-19,municipio,SP,Itanhaem,gasolina_aditivada,5,7.12,6.44,7.32
+2026-12-19,municipio,SP,Itanhaem,glp,4,114.49,99.99,120.0
+2026-12-19,municipio,SP,Itapecerica da Serra,diesel,3,6.64,6.34,6.89
+2026-12-19,municipio,SP,Itapecerica da Serra,diesel_s10,8,7.05,6.73,7.39
+2026-12-19,municipio,SP,Itapecerica da Serra,etanol,8,4.26,4.09,4.49
+2026-12-19,municipio,SP,Itapecerica da Serra,gasolina,8,6.28,5.69,6.84
+2026-12-19,municipio,SP,Itapecerica da Serra,gasolina_aditivada,6,6.5,5.88,7.19
+2026-12-19,municipio,SP,Itapecerica da Serra,glp,7,126.4,119.9,130.0
+2026-12-19,municipio,SP,Itapetininga,diesel,3,6.69,6.09,7.59
+2026-12-19,municipio,SP,Itapetininga,diesel_s10,9,6.83,6.09,7.69
+2026-12-19,municipio,SP,Itapetininga,etanol,10,4.26,3.64,4.79
+2026-12-19,municipio,SP,Itapetininga,gasolina,10,6.25,5.49,6.99
+2026-12-19,municipio,SP,Itapetininga,gasolina_aditivada,6,6.85,6.05,7.29
+2026-12-19,municipio,SP,Itapetininga,glp,6,133.83,125.0,140.0
+2026-12-19,municipio,SP,Itapeva,diesel,5,6.82,6.6,7.59
+2026-12-19,municipio,SP,Itapeva,diesel_s10,6,6.89,6.59,7.59
+2026-12-19,municipio,SP,Itapeva,etanol,8,4.3,4.09,4.79
+2026-12-19,municipio,SP,Itapeva,gasolina,8,6.44,6.19,6.89
+2026-12-19,municipio,SP,Itapeva,gasolina_aditivada,1,7.19,7.19,7.19
+2026-12-19,municipio,SP,Itapeva,glp,4,113.96,109.99,120.9
+2026-12-19,municipio,SP,Itapira,diesel,5,6.85,6.27,7.29
+2026-12-19,municipio,SP,Itapira,diesel_s10,7,7.14,6.29,7.79
+2026-12-19,municipio,SP,Itapira,etanol,8,4.42,4.09,4.79
+2026-12-19,municipio,SP,Itapira,gasolina,8,6.61,6.09,6.99
+2026-12-19,municipio,SP,Itapira,gasolina_aditivada,6,6.9,6.29,7.19
+2026-12-19,municipio,SP,Itapira,glp,5,119.39,115.0,122.0
+2026-12-19,municipio,SP,Itapolis,diesel,4,6.93,6.75,7.09
+2026-12-19,municipio,SP,Itapolis,diesel_s10,5,6.93,6.75,7.19
+2026-12-19,municipio,SP,Itapolis,etanol,6,4.01,3.79,4.39
+2026-12-19,municipio,SP,Itapolis,gasolina,6,6.07,5.79,6.59
+2026-12-19,municipio,SP,Itapolis,gasolina_aditivada,3,6.22,5.79,6.69
+2026-12-19,municipio,SP,Itapolis,glp,7,138.57,130.0,140.0
+2026-12-19,municipio,SP,Itu,diesel,5,6.63,6.29,6.89
+2026-12-19,municipio,SP,Itu,diesel_s10,8,6.87,6.29,7.29
+2026-12-19,municipio,SP,Itu,etanol,9,4.11,3.79,4.39
+2026-12-19,municipio,SP,Itu,gasolina,10,6.25,5.59,6.69
+2026-12-19,municipio,SP,Itu,gasolina_aditivada,8,6.52,6.19,6.79
+2026-12-19,municipio,SP,Itu,glp,5,118.0,115.0,125.0
+2026-12-19,municipio,SP,Itu,gnv,1,4.59,4.59,4.59
+2026-12-19,municipio,SP,Jacarei,diesel,3,6.59,6.29,6.79
+2026-12-19,municipio,SP,Jacarei,diesel_s10,4,7.1,6.99,7.23
+2026-12-19,municipio,SP,Jacarei,etanol,12,4.15,3.99,4.29
+2026-12-19,municipio,SP,Jacarei,gasolina,12,6.14,5.96,6.59
+2026-12-19,municipio,SP,Jacarei,gasolina_aditivada,10,6.43,5.96,6.89
+2026-12-19,municipio,SP,Jacarei,glp,9,113.4,89.0,124.9
+2026-12-19,municipio,SP,Jacarei,gnv,1,6.29,6.29,6.29
+2026-12-19,municipio,SP,Jales,diesel,7,6.86,6.19,7.39
+2026-12-19,municipio,SP,Jales,diesel_s10,7,7.14,6.39,7.59
+2026-12-19,municipio,SP,Jales,etanol,8,4.1,3.97,4.29
+2026-12-19,municipio,SP,Jales,gasolina,7,6.46,5.99,6.79
+2026-12-19,municipio,SP,Jales,gasolina_aditivada,5,6.63,6.19,6.99
+2026-12-19,municipio,SP,Jales,glp,6,114.99,110.0,120.0
+2026-12-19,municipio,SP,Jau,diesel,5,6.91,6.79,6.99
+2026-12-19,municipio,SP,Jau,diesel_s10,7,7.02,6.99,7.09
+2026-12-19,municipio,SP,Jau,etanol,10,4.17,3.99,4.29
+2026-12-19,municipio,SP,Jau,gasolina,10,6.5,6.39,6.65
+2026-12-19,municipio,SP,Jau,gasolina_aditivada,7,6.68,6.49,6.85
+2026-12-19,municipio,SP,Jau,glp,7,115.7,102.0,137.9
+2026-12-19,municipio,SP,Jose Bonifacio,diesel,7,6.53,5.99,6.89
+2026-12-19,municipio,SP,Jose Bonifacio,diesel_s10,4,6.47,6.29,6.99
+2026-12-19,municipio,SP,Jose Bonifacio,etanol,8,4.1,3.89,4.29
+2026-12-19,municipio,SP,Jose Bonifacio,gasolina,7,6.27,5.99,6.49
+2026-12-19,municipio,SP,Jose Bonifacio,gasolina_aditivada,4,6.59,6.49,6.64
+2026-12-19,municipio,SP,Jose Bonifacio,glp,7,117.42,110.0,125.0
+2026-12-19,municipio,SP,Jundiai,diesel,2,7.38,6.79,7.97
+2026-12-19,municipio,SP,Jundiai,diesel_s10,9,7.2,6.79,7.99
+2026-12-19,municipio,SP,Jundiai,etanol,16,4.2,3.97,4.58
+2026-12-19,municipio,SP,Jundiai,gasolina,16,6.38,5.98,6.89
+2026-12-19,municipio,SP,Jundiai,gasolina_aditivada,15,6.64,6.09,7.29
+2026-12-19,municipio,SP,Jundiai,glp,4,125.5,120.0,130.0
+2026-12-19,municipio,SP,Leme,diesel,2,6.49,6.19,6.79
+2026-12-19,municipio,SP,Leme,diesel_s10,4,6.66,6.27,6.99
+2026-12-19,municipio,SP,Leme,etanol,8,4.29,4.17,4.59
+2026-12-19,municipio,SP,Leme,gasolina,8,6.41,6.17,6.89
+2026-12-19,municipio,SP,Leme,gasolina_aditivada,5,6.66,6.27,6.99
+2026-12-19,municipio,SP,Leme,glp,3,119.9,104.9,139.9
+2026-12-19,municipio,SP,Limeira,diesel,11,6.75,6.17,7.59
+2026-12-19,municipio,SP,Limeira,diesel_s10,12,7.1,6.27,7.79
+2026-12-19,municipio,SP,Limeira,etanol,14,4.37,3.97,5.09
+2026-12-19,municipio,SP,Limeira,gasolina,14,6.45,5.97,6.99
+2026-12-19,municipio,SP,Limeira,gasolina_aditivada,10,6.7,6.34,7.19
+2026-12-19,municipio,SP,Limeira,glp,5,108.99,105.0,114.99
+2026-12-19,municipio,SP,Lins,diesel,4,6.65,6.29,6.79
+2026-12-19,municipio,SP,Lins,diesel_s10,8,6.92,6.29,7.19
+2026-12-19,municipio,SP,Lins,etanol,10,4.01,3.84,4.09
+2026-12-19,municipio,SP,Lins,gasolina,10,6.2,5.73,6.59
+2026-12-19,municipio,SP,Lins,gasolina_aditivada,3,6.12,5.73,6.69
+2026-12-19,municipio,SP,Lins,glp,7,112.12,95.0,130.0
+2026-12-19,municipio,SP,Lorena,diesel,1,6.79,6.79,6.79
+2026-12-19,municipio,SP,Lorena,diesel_s10,3,7.24,6.79,7.59
+2026-12-19,municipio,SP,Lorena,etanol,8,4.43,4.05,4.89
+2026-12-19,municipio,SP,Lorena,gasolina,8,6.47,6.05,6.88
+2026-12-19,municipio,SP,Lorena,gasolina_aditivada,6,6.79,6.34,7.05
+2026-12-19,municipio,SP,Lorena,glp,6,96.98,85.0,110.0
+2026-12-19,municipio,SP,Marilia,diesel,3,6.45,6.19,6.99
+2026-12-19,municipio,SP,Marilia,diesel_s10,5,6.59,5.99,7.19
+2026-12-19,municipio,SP,Marilia,etanol,5,3.86,3.69,4.09
+2026-12-19,municipio,SP,Marilia,gasolina,5,5.76,5.29,6.39
+2026-12-19,municipio,SP,Marilia,gasolina_aditivada,3,5.89,5.39,6.89
+2026-12-19,municipio,SP,Marilia,glp,4,142.25,139.0,145.0
+2026-12-19,municipio,SP,Matao,diesel,4,6.94,6.47,7.43
+2026-12-19,municipio,SP,Matao,diesel_s10,7,7.05,6.75,7.45
+2026-12-19,municipio,SP,Matao,etanol,8,4.0,3.97,4.25
+2026-12-19,municipio,SP,Matao,gasolina,8,5.93,5.87,6.38
+2026-12-19,municipio,SP,Matao,gasolina_aditivada,3,6.14,5.87,6.48
+2026-12-19,municipio,SP,Matao,glp,8,117.49,99.99,130.0
+2026-12-19,municipio,SP,Maua,diesel,4,7.18,6.28,7.59
+2026-12-19,municipio,SP,Maua,diesel_s10,6,7.19,6.38,7.69
+2026-12-19,municipio,SP,Maua,etanol,10,4.39,3.88,4.69
+2026-12-19,municipio,SP,Maua,gasolina,11,6.42,5.66,6.99
+2026-12-19,municipio,SP,Maua,gasolina_aditivada,11,6.81,5.83,7.99
+2026-12-19,municipio,SP,Maua,glp,10,113.59,99.99,120.0
+2026-12-19,municipio,SP,Maua,gnv,1,5.79,5.79,5.79
+2026-12-19,municipio,SP,Mococa,diesel,6,6.72,6.09,7.29
+2026-12-19,municipio,SP,Mococa,diesel_s10,6,6.89,6.09,7.29
+2026-12-19,municipio,SP,Mococa,etanol,8,4.51,4.36,4.59
+2026-12-19,municipio,SP,Mococa,gasolina,8,6.66,6.56,6.74
+2026-12-19,municipio,SP,Mococa,gasolina_aditivada,5,6.86,6.79,6.89
+2026-12-19,municipio,SP,Mococa,glp,7,107.71,89.0,120.0
+2026-12-19,municipio,SP,Mogi Guacu,diesel,4,6.79,6.29,7.49
+2026-12-19,municipio,SP,Mogi Guacu,diesel_s10,7,7.09,6.49,7.49
+2026-12-19,municipio,SP,Mogi Guacu,etanol,9,4.24,3.99,4.69
+2026-12-19,municipio,SP,Mogi Guacu,gasolina,9,6.35,5.99,6.69
+2026-12-19,municipio,SP,Mogi Guacu,gasolina_aditivada,8,6.47,6.09,6.69
+2026-12-19,municipio,SP,Mogi Guacu,glp,5,124.0,120.0,125.0
+2026-12-19,municipio,SP,Mogi Mirim,diesel,5,6.53,6.09,6.99
+2026-12-19,municipio,SP,Mogi Mirim,diesel_s10,7,6.76,6.24,7.19
+2026-12-19,municipio,SP,Mogi Mirim,etanol,8,4.21,3.95,4.39
+2026-12-19,municipio,SP,Mogi Mirim,gasolina,8,6.16,5.78,6.49
+2026-12-19,municipio,SP,Mogi Mirim,gasolina_aditivada,4,6.51,6.39,6.59
+2026-12-19,municipio,SP,Mogi Mirim,glp,7,117.28,110.0,126.0
+2026-12-19,municipio,SP,Mogi das Cruzes,diesel,5,6.94,6.59,7.19
+2026-12-19,municipio,SP,Mogi das Cruzes,diesel_s10,8,7.24,6.79,7.44
+2026-12-19,municipio,SP,Mogi das Cruzes,etanol,17,4.24,3.99,4.59
+2026-12-19,municipio,SP,Mogi das Cruzes,gasolina,17,6.47,5.89,6.99
+2026-12-19,municipio,SP,Mogi das Cruzes,gasolina_aditivada,12,6.83,6.39,7.39
+2026-12-19,municipio,SP,Mogi das Cruzes,glp,5,116.6,107.0,122.0
+2026-12-19,municipio,SP,Mogi das Cruzes,gnv,2,6.04,5.59,6.49
+2026-12-19,municipio,SP,Monte Alto,diesel,4,6.99,6.69,7.29
+2026-12-19,municipio,SP,Monte Alto,diesel_s10,6,7.01,6.59,7.68
+2026-12-19,municipio,SP,Monte Alto,etanol,8,4.21,4.07,4.38
+2026-12-19,municipio,SP,Monte Alto,gasolina,7,6.51,5.99,6.79
+2026-12-19,municipio,SP,Monte Alto,gasolina_aditivada,5,6.85,6.39,7.19
+2026-12-19,municipio,SP,Monte Alto,glp,7,111.11,99.8,124.0
+2026-12-19,municipio,SP,Olimpia,diesel,2,7.22,6.46,7.99
+2026-12-19,municipio,SP,Olimpia,diesel_s10,2,7.41,6.64,8.19
+2026-12-19,municipio,SP,Olimpia,etanol,6,4.08,3.99,4.39
+2026-12-19,municipio,SP,Olimpia,gasolina,6,6.29,6.04,6.99
+2026-12-19,municipio,SP,Olimpia,gasolina_aditivada,5,6.55,6.26,7.19
+2026-12-19,municipio,SP,Olimpia,glp,2,95.0,95.0,95.0
+2026-12-19,municipio,SP,Osasco,diesel,4,6.76,6.39,7.29
+2026-12-19,municipio,SP,Osasco,diesel_s10,12,7.17,6.79,7.79
+2026-12-19,municipio,SP,Osasco,etanol,19,4.22,3.98,4.59
+2026-12-19,municipio,SP,Osasco,gasolina,19,6.32,5.87,6.59
+2026-12-19,municipio,SP,Osasco,gasolina_aditivada,15,6.64,6.09,6.99
+2026-12-19,municipio,SP,Osasco,glp,13,109.6,94.99,119.99
+2026-12-19,municipio,SP,Osasco,gnv,1,6.29,6.29,6.29
+2026-12-19,municipio,SP,Ourinhos,diesel,2,6.74,6.49,6.99
+2026-12-19,municipio,SP,Ourinhos,diesel_s10,5,7.0,6.29,7.99
+2026-12-19,municipio,SP,Ourinhos,etanol,8,4.39,3.94,4.99
+2026-12-19,municipio,SP,Ourinhos,gasolina,8,6.48,5.75,6.99
+2026-12-19,municipio,SP,Ourinhos,gasolina_aditivada,2,7.19,7.19,7.2
+2026-12-19,municipio,SP,Ourinhos,glp,5,112.37,102.99,124.0
+2026-12-19,municipio,SP,Paraguacu Paulista,diesel,3,6.41,5.89,6.97
+2026-12-19,municipio,SP,Paraguacu Paulista,diesel_s10,5,6.84,6.19,7.67
+2026-12-19,municipio,SP,Paraguacu Paulista,etanol,7,4.04,3.87,4.57
+2026-12-19,municipio,SP,Paraguacu Paulista,gasolina,7,5.97,5.67,6.87
+2026-12-19,municipio,SP,Paraguacu Paulista,gasolina_aditivada,5,5.99,5.67,6.97
+2026-12-19,municipio,SP,Paraguacu Paulista,glp,5,123.0,115.0,130.0
+2026-12-19,municipio,SP,Paulinia,diesel,3,6.65,6.39,7.09
+2026-12-19,municipio,SP,Paulinia,diesel_s10,4,6.91,6.69,7.09
+2026-12-19,municipio,SP,Paulinia,etanol,9,4.16,4.09,4.19
+2026-12-19,municipio,SP,Paulinia,gasolina,9,6.2,5.89,6.59
+2026-12-19,municipio,SP,Paulinia,gasolina_aditivada,8,6.34,5.89,6.59
+2026-12-19,municipio,SP,Paulinia,glp,6,119.16,114.99,130.0
+2026-12-19,municipio,SP,Piracicaba,diesel,8,6.7,6.49,6.99
+2026-12-19,municipio,SP,Piracicaba,diesel_s10,9,6.85,5.99,7.49
+2026-12-19,municipio,SP,Piracicaba,etanol,16,4.14,3.59,4.59
+2026-12-19,municipio,SP,Piracicaba,gasolina,16,6.22,5.39,6.89
+2026-12-19,municipio,SP,Piracicaba,gasolina_aditivada,12,6.46,5.99,7.39
+2026-12-19,municipio,SP,Piracicaba,glp,11,109.54,94.99,125.0
+2026-12-19,municipio,SP,Pirassununga,diesel,1,6.59,6.59,6.59
+2026-12-19,municipio,SP,Pirassununga,diesel_s10,4,6.93,6.37,7.49
+2026-12-19,municipio,SP,Pirassununga,etanol,7,4.13,3.99,4.29
+2026-12-19,municipio,SP,Pirassununga,gasolina,7,6.35,6.25,6.49
+2026-12-19,municipio,SP,Pirassununga,gasolina_aditivada,5,6.57,6.25,6.79
+2026-12-19,municipio,SP,Pirassununga,glp,7,118.52,110.0,130.0
+2026-12-19,municipio,SP,Poa,diesel,1,7.19,7.19,7.19
+2026-12-19,municipio,SP,Poa,diesel_s10,5,7.63,7.19,8.09
+2026-12-19,municipio,SP,Poa,etanol,8,4.4,4.09,4.79
+2026-12-19,municipio,SP,Poa,gasolina,8,6.69,6.19,6.99
+2026-12-19,municipio,SP,Poa,gasolina_aditivada,6,6.89,6.34,7.29
+2026-12-19,municipio,SP,Poa,glp,7,110.56,97.99,116.0
+2026-12-19,municipio,SP,Poa,gnv,1,5.49,5.49,5.49
+2026-12-19,municipio,SP,Porto Ferreira,diesel,4,6.94,6.65,7.5
+2026-12-19,municipio,SP,Porto Ferreira,diesel_s10,6,7.29,6.79,7.89
+2026-12-19,municipio,SP,Porto Ferreira,etanol,7,4.46,4.17,4.92
+2026-12-19,municipio,SP,Porto Ferreira,gasolina,7,6.71,6.51,6.99
+2026-12-19,municipio,SP,Porto Ferreira,gasolina_aditivada,4,7.06,6.69,7.35
+2026-12-19,municipio,SP,Porto Ferreira,glp,6,114.83,108.0,120.0
+2026-12-19,municipio,SP,Porto Ferreira,gnv,1,5.49,5.49,5.49
+2026-12-19,municipio,SP,Praia Grande,diesel,1,6.59,6.59,6.59
+2026-12-19,municipio,SP,Praia Grande,diesel_s10,10,7.43,6.69,8.29
+2026-12-19,municipio,SP,Praia Grande,etanol,13,4.77,4.09,5.29
+2026-12-19,municipio,SP,Praia Grande,gasolina,13,6.77,5.99,7.19
+2026-12-19,municipio,SP,Praia Grande,gasolina_aditivada,10,7.12,6.19,7.69
+2026-12-19,municipio,SP,Praia Grande,glp,10,126.47,117.99,130.0
+2026-12-19,municipio,SP,Presidente Prudente,diesel,7,6.94,6.59,7.39
+2026-12-19,municipio,SP,Presidente Prudente,diesel_s10,10,7.09,6.79,7.37
+2026-12-19,municipio,SP,Presidente Prudente,etanol,16,3.99,3.79,4.39
+2026-12-19,municipio,SP,Presidente Prudente,gasolina,14,6.37,5.59,6.69
+2026-12-19,municipio,SP,Presidente Prudente,gasolina_aditivada,10,6.86,5.97,7.29
+2026-12-19,municipio,SP,Presidente Prudente,glp,12,114.81,104.99,125.0
+2026-12-19,municipio,SP,Ribeirao Pires,diesel,3,6.85,6.69,7.09
+2026-12-19,municipio,SP,Ribeirao Pires,diesel_s10,8,7.14,6.69,7.29
+2026-12-19,municipio,SP,Ribeirao Pires,etanol,8,4.36,4.09,4.49
+2026-12-19,municipio,SP,Ribeirao Pires,gasolina,8,6.47,5.84,6.69
+2026-12-19,municipio,SP,Ribeirao Pires,gasolina_aditivada,7,6.87,6.59,6.99
+2026-12-19,municipio,SP,Ribeirao Pires,glp,7,108.55,94.99,120.0
+2026-12-19,municipio,SP,Ribeirao Preto,diesel,5,7.05,6.59,7.39
+2026-12-19,municipio,SP,Ribeirao Preto,diesel_s10,12,7.15,6.59,7.49
+2026-12-19,municipio,SP,Ribeirao Preto,etanol,25,4.28,4.14,4.49
+2026-12-19,municipio,SP,Ribeirao Preto,gasolina,24,6.66,6.39,7.19
+2026-12-19,municipio,SP,Ribeirao Preto,gasolina_aditivada,18,6.68,6.39,7.19
+2026-12-19,municipio,SP,Ribeirao Preto,glp,8,115.62,109.99,125.0
+2026-12-19,municipio,SP,Rio Claro,diesel,7,6.81,6.29,7.29
+2026-12-19,municipio,SP,Rio Claro,diesel_s10,8,7.06,6.39,7.49
+2026-12-19,municipio,SP,Rio Claro,etanol,13,4.09,3.79,4.39
+2026-12-19,municipio,SP,Rio Claro,gasolina,13,6.12,5.79,6.49
+2026-12-19,municipio,SP,Rio Claro,gasolina_aditivada,9,6.41,5.95,6.79
+2026-12-19,municipio,SP,Rio Claro,glp,1,99.0,99.0,99.0
+2026-12-19,municipio,SP,Salto,diesel,4,6.69,6.59,6.89
+2026-12-19,municipio,SP,Salto,diesel_s10,7,7.12,6.69,7.39
+2026-12-19,municipio,SP,Salto,etanol,8,4.18,3.89,4.39
+2026-12-19,municipio,SP,Salto,gasolina,8,6.23,5.69,6.59
+2026-12-19,municipio,SP,Salto,gasolina_aditivada,5,6.52,6.27,6.69
+2026-12-19,municipio,SP,Salto,glp,2,119.49,118.0,120.99
+2026-12-19,municipio,SP,Santo Andre,diesel,6,7.13,6.78,7.59
+2026-12-19,municipio,SP,Santo Andre,diesel_s10,13,7.18,6.59,7.69
+2026-12-19,municipio,SP,Santo Andre,etanol,19,4.24,3.97,4.69
+2026-12-19,municipio,SP,Santo Andre,gasolina,19,6.33,5.87,6.69
+2026-12-19,municipio,SP,Santo Andre,gasolina_aditivada,18,6.69,6.08,7.49
+2026-12-19,municipio,SP,Santo Andre,glp,10,117.29,104.99,129.99
+2026-12-19,municipio,SP,Santo Andre,gnv,3,6.12,5.79,6.29
+2026-12-19,municipio,SP,Santos,diesel,2,7.19,6.39,7.99
+2026-12-19,municipio,SP,Santos,diesel_s10,9,7.45,6.68,8.29
+2026-12-19,municipio,SP,Santos,etanol,15,4.5,3.97,5.29
+2026-12-19,municipio,SP,Santos,gasolina,15,6.44,5.84,7.39
+2026-12-19,municipio,SP,Santos,gasolina_aditivada,11,6.84,6.18,7.59
+2026-12-19,municipio,SP,Santos,glp,9,133.41,120.0,150.0
+2026-12-19,municipio,SP,Sao Bernardo do Campo,diesel,3,7.48,6.99,7.87
+2026-12-19,municipio,SP,Sao Bernardo do Campo,diesel_s10,14,7.46,6.99,7.97
+2026-12-19,municipio,SP,Sao Bernardo do Campo,etanol,19,4.44,4.04,4.89
+2026-12-19,municipio,SP,Sao Bernardo do Campo,gasolina,19,6.6,6.07,7.09
+2026-12-19,municipio,SP,Sao Bernardo do Campo,gasolina_aditivada,18,7.08,6.12,7.99
+2026-12-19,municipio,SP,Sao Bernardo do Campo,glp,5,140.99,125.0,150.0
+2026-12-19,municipio,SP,Sao Bernardo do Campo,gnv,1,6.19,6.19,6.19
+2026-12-19,municipio,SP,Sao Caetano do Sul,diesel,3,6.6,6.34,6.79
+2026-12-19,municipio,SP,Sao Caetano do Sul,diesel_s10,7,7.2,6.54,7.99
+2026-12-19,municipio,SP,Sao Caetano do Sul,etanol,10,4.43,3.87,4.89
+2026-12-19,municipio,SP,Sao Caetano do Sul,gasolina,11,6.45,5.77,7.19
+2026-12-19,municipio,SP,Sao Caetano do Sul,gasolina_aditivada,10,6.78,5.99,7.39
+2026-12-19,municipio,SP,Sao Caetano do Sul,glp,5,120.99,119.99,125.0
+2026-12-19,municipio,SP,Sao Carlos,diesel,5,6.67,6.39,7.09
+2026-12-19,municipio,SP,Sao Carlos,diesel_s10,11,6.89,6.49,7.39
+2026-12-19,municipio,SP,Sao Carlos,etanol,15,4.12,3.85,4.39
+2026-12-19,municipio,SP,Sao Carlos,gasolina,15,6.31,5.89,6.59
+2026-12-19,municipio,SP,Sao Carlos,gasolina_aditivada,11,6.54,5.99,6.89
+2026-12-19,municipio,SP,Sao Carlos,glp,14,133.35,124.0,139.0
+2026-12-19,municipio,SP,Sao Joao da Boa Vista,diesel,6,6.68,6.27,6.89
+2026-12-19,municipio,SP,Sao Joao da Boa Vista,diesel_s10,5,6.75,6.29,6.99
+2026-12-19,municipio,SP,Sao Joao da Boa Vista,etanol,8,4.26,3.87,4.94
+2026-12-19,municipio,SP,Sao Joao da Boa Vista,gasolina,9,6.19,5.87,6.89
+2026-12-19,municipio,SP,Sao Joao da Boa Vista,gasolina_aditivada,7,6.45,5.87,7.09
+2026-12-19,municipio,SP,Sao Joao da Boa Vista,glp,6,114.16,110.0,115.0
+2026-12-19,municipio,SP,Sao Jose do Rio Preto,diesel,9,6.63,6.09,6.89
+2026-12-19,municipio,SP,Sao Jose do Rio Preto,diesel_s10,12,7.0,6.29,7.99
+2026-12-19,municipio,SP,Sao Jose do Rio Preto,etanol,19,3.87,3.69,4.19
+2026-12-19,municipio,SP,Sao Jose do Rio Preto,gasolina,19,6.31,5.79,6.89
+2026-12-19,municipio,SP,Sao Jose do Rio Preto,gasolina_aditivada,11,6.74,6.39,7.29
+2026-12-19,municipio,SP,Sao Jose do Rio Preto,glp,21,127.09,115.0,145.0
+2026-12-19,municipio,SP,Sao Jose dos Campos,diesel,3,6.5,6.19,6.98
+2026-12-19,municipio,SP,Sao Jose dos Campos,diesel_s10,13,6.9,6.29,7.49
+2026-12-19,municipio,SP,Sao Jose dos Campos,etanol,19,4.14,3.84,4.59
+2026-12-19,municipio,SP,Sao Jose dos Campos,gasolina,19,6.15,5.84,6.69
+2026-12-19,municipio,SP,Sao Jose dos Campos,gasolina_aditivada,15,6.27,5.84,6.99
+2026-12-19,municipio,SP,Sao Jose dos Campos,glp,15,105.85,79.99,121.0
+2026-12-19,municipio,SP,Sao Jose dos Campos,gnv,2,5.59,5.59,5.59
+2026-12-19,municipio,SP,Sao Paulo,diesel,33,6.8,6.19,7.39
+2026-12-19,municipio,SP,Sao Paulo,diesel_s10,135,7.13,6.29,9.19
+2026-12-19,municipio,SP,Sao Paulo,etanol,210,4.29,3.74,5.99
+2026-12-19,municipio,SP,Sao Paulo,gasolina,210,6.38,5.49,8.97
+2026-12-19,municipio,SP,Sao Paulo,gasolina_aditivada,181,6.76,5.89,8.99
+2026-12-19,municipio,SP,Sao Paulo,glp,43,121.13,99.99,144.99
+2026-12-19,municipio,SP,Sao Paulo,gnv,11,5.81,5.34,5.99
+2026-12-19,municipio,SP,Sao Vicente,diesel,3,6.77,6.39,6.99
+2026-12-19,municipio,SP,Sao Vicente,diesel_s10,5,7.21,6.69,7.49
+2026-12-19,municipio,SP,Sao Vicente,etanol,8,4.53,4.17,4.99
+2026-12-19,municipio,SP,Sao Vicente,gasolina,8,6.55,6.19,6.99
+2026-12-19,municipio,SP,Sao Vicente,gasolina_aditivada,8,6.79,6.19,7.39
+2026-12-19,municipio,SP,Sao Vicente,glp,10,120.35,109.99,129.9
+2026-12-19,municipio,SP,Sertaozinho,diesel,4,7.31,7.09,7.49
+2026-12-19,municipio,SP,Sertaozinho,diesel_s10,5,7.59,7.59,7.59
+2026-12-19,municipio,SP,Sertaozinho,etanol,9,4.16,4.11,4.19
+2026-12-19,municipio,SP,Sertaozinho,gasolina,9,6.57,6.51,6.75
+2026-12-19,municipio,SP,Sertaozinho,gasolina_aditivada,4,6.66,6.59,6.79
+2026-12-19,municipio,SP,Sertaozinho,glp,10,108.56,99.9,115.0
+2026-12-19,municipio,SP,Sorocaba,diesel,6,6.78,6.39,7.48
+2026-12-19,municipio,SP,Sorocaba,diesel_s10,13,6.87,6.39,7.89
+2026-12-19,municipio,SP,Sorocaba,etanol,19,4.14,3.84,4.49
+2026-12-19,municipio,SP,Sorocaba,gasolina,19,6.23,5.57,6.59
+2026-12-19,municipio,SP,Sorocaba,gasolina_aditivada,15,6.47,6.14,6.99
+2026-12-19,municipio,SP,Sorocaba,glp,15,118.05,99.99,132.0
+2026-12-19,municipio,SP,Suzano,diesel,7,6.84,6.24,7.29
+2026-12-19,municipio,SP,Suzano,diesel_s10,8,6.92,6.34,7.69
+2026-12-19,municipio,SP,Suzano,etanol,9,4.11,3.82,4.39
+2026-12-19,municipio,SP,Suzano,gasolina,10,6.23,5.64,6.89
+2026-12-19,municipio,SP,Suzano,gasolina_aditivada,8,6.58,6.09,7.19
+2026-12-19,municipio,SP,Suzano,glp,9,104.54,89.99,122.0
+2026-12-19,municipio,SP,Suzano,gnv,2,6.02,5.56,6.49
+2026-12-19,municipio,SP,Taboao da Serra,diesel,3,7.47,6.57,8.69
+2026-12-19,municipio,SP,Taboao da Serra,diesel_s10,5,7.26,6.67,7.85
+2026-12-19,municipio,SP,Taboao da Serra,etanol,8,4.36,3.97,5.99
+2026-12-19,municipio,SP,Taboao da Serra,gasolina,8,6.41,5.89,7.99
+2026-12-19,municipio,SP,Taboao da Serra,gasolina_aditivada,7,6.64,5.89,8.49
+2026-12-19,municipio,SP,Taboao da Serra,glp,7,114.28,94.99,125.0
+2026-12-19,municipio,SP,Tatui,diesel,5,6.81,6.19,7.39
+2026-12-19,municipio,SP,Tatui,diesel_s10,9,6.96,6.49,7.59
+2026-12-19,municipio,SP,Tatui,etanol,9,4.36,3.94,4.99
+2026-12-19,municipio,SP,Tatui,gasolina,9,6.25,5.94,6.99
+2026-12-19,municipio,SP,Tatui,gasolina_aditivada,4,6.39,5.99,7.09
+2026-12-19,municipio,SP,Tatui,glp,7,124.28,114.99,130.0
+2026-12-19,municipio,SP,Taubate,diesel,4,6.51,6.19,6.8
+2026-12-19,municipio,SP,Taubate,diesel_s10,10,6.89,6.69,7.29
+2026-12-19,municipio,SP,Taubate,etanol,14,4.08,3.84,4.39
+2026-12-19,municipio,SP,Taubate,gasolina,15,5.94,5.59,6.29
+2026-12-19,municipio,SP,Taubate,gasolina_aditivada,12,6.19,5.97,6.39
+2026-12-19,municipio,SP,Taubate,glp,10,99.29,94.99,114.0
+2026-12-19,municipio,SP,Ubatuba,diesel_s10,6,7.64,7.19,7.99
+2026-12-19,municipio,SP,Ubatuba,etanol,8,4.65,4.42,5.09
+2026-12-19,municipio,SP,Ubatuba,gasolina,8,6.63,6.36,6.99
+2026-12-19,municipio,SP,Ubatuba,gasolina_aditivada,6,6.73,6.36,6.99
+2026-12-19,municipio,SP,Ubatuba,glp,8,109.12,89.99,120.0
+2026-12-19,municipio,SP,Valinhos,diesel,2,6.84,6.49,7.19
+2026-12-19,municipio,SP,Valinhos,diesel_s10,3,7.22,6.99,7.39
+2026-12-19,municipio,SP,Valinhos,etanol,5,4.28,4.09,4.47
+2026-12-19,municipio,SP,Valinhos,gasolina,5,6.32,5.89,6.79
+2026-12-19,municipio,SP,Valinhos,gasolina_aditivada,4,6.58,6.19,6.79
+2026-12-19,municipio,SP,Valinhos,glp,4,127.74,119.99,140.0
+2026-12-19,municipio,SP,Valinhos,gnv,1,6.09,6.09,6.09
+2026-12-19,municipio,SP,Varzea Paulista,diesel,4,6.63,6.39,6.77
+2026-12-19,municipio,SP,Varzea Paulista,diesel_s10,7,6.97,6.59,7.51
+2026-12-19,municipio,SP,Varzea Paulista,etanol,8,4.29,3.99,4.45
+2026-12-19,municipio,SP,Varzea Paulista,gasolina,8,6.22,5.99,6.56
+2026-12-19,municipio,SP,Varzea Paulista,gasolina_aditivada,6,6.4,6.19,6.89
+2026-12-19,municipio,SP,Varzea Paulista,glp,5,114.99,104.99,130.0
+2026-12-19,municipio,SP,Votorantim,diesel,4,6.99,6.19,7.53
+2026-12-19,municipio,SP,Votorantim,diesel_s10,4,6.66,6.29,7.39
+2026-12-19,municipio,SP,Votorantim,etanol,8,4.2,3.89,4.59
+2026-12-19,municipio,SP,Votorantim,gasolina,8,6.31,5.79,6.75
+2026-12-19,municipio,SP,Votorantim,gasolina_aditivada,6,6.56,6.09,7.15
+2026-12-19,municipio,SP,Votorantim,glp,7,120.56,114.0,125.0
+2026-12-19,municipio,SP,Votuporanga,diesel,4,6.61,6.54,6.69
+2026-12-19,municipio,SP,Votuporanga,diesel_s10,4,6.84,6.74,6.99
+2026-12-19,municipio,SP,Votuporanga,etanol,9,3.82,3.59,3.99
+2026-12-19,municipio,SP,Votuporanga,gasolina,7,6.19,5.59,6.39
+2026-12-19,municipio,SP,Votuporanga,gasolina_aditivada,5,6.57,5.94,7.49
+2026-12-19,municipio,SP,Votuporanga,glp,10,121.0,115.0,135.0
+2026-12-19,municipio,TO,Araguaina,diesel,7,6.68,6.39,6.99
+2026-12-19,municipio,TO,Araguaina,diesel_s10,10,6.76,6.49,6.99
+2026-12-19,municipio,TO,Araguaina,etanol,9,4.91,4.57,5.34
+2026-12-19,municipio,TO,Araguaina,gasolina,11,6.25,5.85,6.69
+2026-12-19,municipio,TO,Araguaina,gasolina_aditivada,9,6.62,5.92,6.99
+2026-12-19,municipio,TO,Araguaina,glp,8,135.0,135.0,135.0
+2026-12-19,municipio,TO,Gurupi,diesel,6,7.54,7.49,7.7
+2026-12-19,municipio,TO,Gurupi,diesel_s10,7,7.61,7.49,7.99
+2026-12-19,municipio,TO,Gurupi,etanol,8,4.91,4.7,4.99
+2026-12-19,municipio,TO,Gurupi,gasolina,9,6.87,6.79,6.99
+2026-12-19,municipio,TO,Gurupi,glp,8,137.5,125.0,145.0
+2026-12-19,municipio,TO,Palmas,diesel,5,7.31,6.69,7.79
+2026-12-19,municipio,TO,Palmas,diesel_s10,13,7.24,6.69,7.97
+2026-12-19,municipio,TO,Palmas,etanol,14,5.04,4.88,5.49
+2026-12-19,municipio,TO,Palmas,gasolina,14,7.05,6.89,7.29
+2026-12-19,municipio,TO,Palmas,gasolina_aditivada,12,7.13,6.98,7.49
+2026-12-19,municipio,TO,Palmas,glp,11,130.9,120.0,140.0
+2026-12-19,municipio,TO,Paraiso do Tocantins,diesel,3,6.76,6.75,6.78
+2026-12-19,municipio,TO,Paraiso do Tocantins,diesel_s10,3,6.76,6.75,6.78
+2026-12-19,municipio,TO,Paraiso do Tocantins,etanol,1,4.99,4.99,4.99
+2026-12-19,municipio,TO,Paraiso do Tocantins,gasolina,3,6.89,6.89,6.89
+2026-12-19,municipio,TO,Paraiso do Tocantins,gasolina_aditivada,3,6.89,6.89,6.9
+2026-12-19,municipio,TO,Paraiso do Tocantins,glp,3,135.0,135.0,135.0
+2026-12-19,municipio,TO,Porto Nacional,diesel,8,6.59,6.29,6.99
+2026-12-19,municipio,TO,Porto Nacional,diesel_s10,5,6.6,6.29,6.99
+2026-12-19,municipio,TO,Porto Nacional,etanol,5,4.72,4.4,4.99
+2026-12-19,municipio,TO,Porto Nacional,gasolina,8,6.59,6.38,6.89
+2026-12-19,municipio,TO,Porto Nacional,gasolina_aditivada,5,6.91,6.38,7.29
+2026-12-19,municipio,TO,Porto Nacional,glp,7,132.14,130.0,140.0
