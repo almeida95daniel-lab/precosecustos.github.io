@@ -222,6 +222,14 @@
       ],
       "itens": [
         {
+          "nome": "Calibrador de pneus digital",
+          "busca": "calibrador de pneus digital portatil",
+          "por_que": "carro carregado pede pneu na calibragem certa: gasta menos combustível e roda mais seguro",
+          "contextos": [
+            "combustivel"
+          ]
+        },
+        {
           "nome": "Película e protetor de para-brisa",
           "busca": "protetor solar para-brisa carro",
           "por_que": "carro menos quente liga menos o ar e gasta menos combustível"
@@ -449,6 +457,47 @@
           "nome": "Regulador de gás com manômetro",
           "busca": "regulador gas glp com manometro",
           "por_que": "mostra quanto gás resta e evita trocar o botijão antes da hora"
+        }
+      ]
+    },
+    {
+      "nome": "Cozinha econômica (pós-férias)",
+      "de": "02-01",
+      "ate": "05-14",
+      "contextos": [
+        "gas"
+      ],
+      "itens": [
+        {
+          "nome": "Panela de pressão",
+          "busca": "panela de pressao",
+          "por_que": "cozinha feijão e carnes em menos tempo, com menos gás"
+        },
+        {
+          "nome": "Regulador de gás com manômetro",
+          "busca": "regulador gas glp com manometro",
+          "por_que": "mostra quanto gás resta no botijão e ajuda a evitar troca antes da hora"
+        }
+      ]
+    },
+    {
+      "nome": "Feriados do 1º semestre",
+      "de": "02-16",
+      "ate": "06-19",
+      "contextos": [
+        "viagem"
+      ],
+      "itens": [
+        {
+          "nome": "Mala de bordo",
+          "busca": "mala de bordo 10kg",
+          "por_que": "evita pagar bagagem despachada nas viagens de feriado",
+          "ml": "mala de bordo 10kg"
+        },
+        {
+          "nome": "Balança de bagagem digital",
+          "busca": "balanca digital de bagagem",
+          "por_que": "pesar a mala em casa evita pagar excesso de bagagem"
         }
       ]
     }

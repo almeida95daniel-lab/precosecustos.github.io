@@ -121,6 +121,11 @@ def descobrir_semanas():
     # demora a ser atualizada), testa o endereço padrão das semanas mais recentes.
     achadas = [s for s, v in semanas.items() if "resumo" in v]
     mais_nova = max((s[1] for s in achadas), default=date(2000, 1, 1))
+    if not achadas:  # página fora do ar: não adivinha semanas que já temos
+        try:
+            mais_nova = max(mais_nova, date.fromisoformat(ler_json(PASTA / "ultima.json", {}).get("semana_fim", "")))
+        except ValueError:
+            pass
     hoje = date.today()
     sabado = hoje - timedelta(days=(hoje.weekday() - 5) % 7)
     for k in range(0, 16 if not achadas else 8):

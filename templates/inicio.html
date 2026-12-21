@@ -81,7 +81,7 @@
   {% if regras %}
   <section class="meta-card" id="salario">
     <h2><span class="ico">13º</span>Salário e 13º</h2>
-    <p class="meta-dica">A 1ª parcela do 13º sai até 30/11 e a 2ª até 20/12. Em {{ regras.ano }}, quem ganha até R$ 5.000 não paga imposto de renda no salário.</p>
+    <p class="meta-dica">{% if "10-01" <= hoje_md <= "11-30" %}A 1ª parcela do 13º sai até 30/11 e a 2ª até 20/12.{% elif "12-01" <= hoje_md <= "12-20" %}A 2ª parcela do 13º sai até 20/12, já com INSS e IR descontados.{% elif hoje_md >= "12-21" %}O prazo do 13º terminou em 20/12: confira se o valor que caiu na conta bate com o cálculo.{% else %}Saiba quanto sobra do salário depois do INSS e do imposto de renda.{% endif %} Em {{ regras.ano }}, quem ganha até R$ 5.000 não paga imposto de renda no salário.</p>
     <ul class="meta-links">
       <li><a href="/calculadoras/decimo-terceiro/">Calcular meu 13º líquido</a></li>
       <li><a href="/calculadoras/salario-liquido/">Salário líquido com INSS e IR</a></li>

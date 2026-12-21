@@ -733,6 +733,7 @@ def main():
     env.globals["cidades_js"] = cidades_js
     (SAIDA / "static" / "cidades.json").write_text(json.dumps(cidades_js, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     env.globals["rendes"] = []
+    env.globals["hoje_md"] = date.today().strftime("%m-%d")  # textos que mudam com a época (ex.: prazos do 13º)
 
     # Black Friday: no ar de 1º/11 a 2/12; depois vira um aviso "acabou" fora do sitemap e com noindex
     bf_ini, bf_fim = date(date.today().year, 11, 1), date(date.today().year, 12, 2)

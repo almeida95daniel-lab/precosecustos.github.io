@@ -111,7 +111,40 @@ def numero(valor) -> float | None:
         return None
 
 
+# "Disjuntor" por servidor: quando o mesmo servidor falha várias vezes seguidas na mesma
+# execução (ex.: gov.br travando conexões), as próximas tentativas desistem logo em vez de
+# esperar minutos a cada endereço. Em dez/2026 isso fazia a coleta da ANP levar 15+ min.
+_FALHAS_HOST: dict = {}
+DISJUNTOR = int(os.environ.get("BH_DISJUNTOR", "3"))  # 0 desliga
+
+
+def _host(url: str) -> str:
+    m = re.match(r"https?://([^/]+)", url)
+    return m[1].lower() if m else ""
+
+
 def baixar(url: str, tentativas: int = 3, timeout: int = 60) -> bytes:
+    host = _host(url)
+    falhas = _FALHAS_HOST.get(host, 0)
+    if DISJUNTOR and falhas >= DISJUNTOR:
+        raise RuntimeError(f"{host} sem resposta {falhas} vezes seguidas nesta execução; pulando {url}")
+    if DISJUNTOR and falhas >= DISJUNTOR - 1:
+        tentativas, timeout = 1, min(timeout, 30)  # servidor já falhou: só mais uma chance curta
+    try:
+        conteudo = _baixar(url, tentativas, timeout)
+    except FileNotFoundError:
+        _FALHAS_HOST[host] = 0  # o servidor respondeu (404): está no ar
+        raise
+    except RuntimeError:
+        _FALHAS_HOST[host] = falhas + 1
+        if DISJUNTOR and falhas + 1 == DISJUNTOR:
+            print(f"[rede] {host} falhou {DISJUNTOR} vezes seguidas; o resto desta execução não vai esperar por ele")
+        raise
+    _FALHAS_HOST[host] = 0
+    return conteudo
+
+
+def _baixar(url: str, tentativas: int, timeout: int) -> bytes:
     import requests
 
     ultimo = None
