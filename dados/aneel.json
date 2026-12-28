@@ -1,10 +1,6 @@
 {
  "bandeiras": [
   {
-   "mes": "2025-01",
-   "bandeira": "Verde"
-  },
-  {
    "mes": "2025-02",
    "bandeira": "Verde"
   },
@@ -95,6 +91,11 @@
   {
    "mes": "2026-12",
    "bandeira": "Verde"
+  },
+  {
+   "mes": "2027-01",
+   "bandeira": "Verde",
+   "anunciada": true
   }
  ],
  "adicional_100kwh": {
