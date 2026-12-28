@@ -18,6 +18,7 @@
   </div>
 </div>
 <p>{% if v %}Uma casa que consome 200 kWh paga {{ (v*2)|brl }} a mais neste mês por causa da bandeira, antes dos impostos.{% else %}Com bandeira verde, não há cobrança extra neste mês.{% endif %}</p>
+{% if energia.proxima %}<p>Já anunciada pela ANEEL para {{ (energia.proxima.mes ~ "-01")|data_br("mes") }}: bandeira {{ energia.proxima.bandeira|lower }}{% if energia.adicional.get(energia.proxima.bandeira) %}, com acréscimo de {{ energia.adicional[energia.proxima.bandeira]|brl(3) }} a cada 100 kWh{% else %}, sem cobrança extra{% endif %}.</p>{% endif %}
 {% endif %}
 
 <h2>Calculadora de consumo</h2>

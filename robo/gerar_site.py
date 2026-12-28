@@ -643,7 +643,11 @@ def montar_energia(aneel):
     adic.setdefault("Verde", 0.0)
     if not (adic.get("Amarela", 0) < adic.get("Vermelha Patamar 1", 0) < adic.get("Vermelha Patamar 2", 0)):
         adic = dict(RESERVA_BANDEIRAS)
-    atual = meses[-1] if meses else None
+    # Bandeira já anunciada para o mês seguinte não pode virar a "atual" antes do mês começar.
+    mes_hoje = date.today().strftime("%Y-%m")
+    vigentes = [b for b in meses if b["mes"] <= mes_hoje]
+    atual = vigentes[-1] if vigentes else (meses[0] if meses else None)
+    proxima = next((b for b in meses if b["mes"] > mes_hoje), None)
     extra = (adic.get(atual["bandeira"], 0) / 100) if atual else 0  # R$ por kWh
 
     limite = date(date.today().year - 2, date.today().month, 1).isoformat()
@@ -672,7 +676,7 @@ def montar_energia(aneel):
     ranking = sorted(principais, key=lambda d: d["kwh"])
     for i, d in enumerate(ranking, 1):
         d["posicao"], d["total"] = i, len(ranking)
-    return {"meses": meses, "atual": atual, "adicional": adic, "extra_kwh": extra, "impostos": IMPOSTOS_ENERGIA,
+    return {"meses": meses, "atual": atual, "proxima": proxima, "adicional": adic, "extra_kwh": extra, "impostos": IMPOSTOS_ENERGIA,
             "principais": principais, "outras": outras, "media": media, "ranking": ranking,
             "oficial": bool(aneel.get("adicional_oficial"))}
 
