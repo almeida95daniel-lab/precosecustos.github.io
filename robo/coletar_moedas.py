@@ -101,7 +101,13 @@ def main():
                 if reserva is None:
                     reserva = bce()
                 if reserva.get(codigo):
-                    pontos, fonte = reserva[codigo], "Banco Central Europeu (cruzada com o real)"
+                    fonte = "Banco Central Europeu (cruzada com o real)"
+                    # O arquivo do BCE só traz 90 dias: soma ao histórico já guardado da mesma fonte,
+                    # para o gráfico e a variação de 12 meses irem ganhando série com o tempo.
+                    antes = anterior.get(codigo, {})
+                    hist = dict(antes.get("pontos", [])) if antes.get("fonte") == fonte else {}
+                    hist.update(dict(reserva[codigo]))
+                    pontos = sorted(hist.items())[-500:]
             except Exception as e:
                 reserva = {}
                 print(f"[MOEDAS] reserva do BCE indisponível ({str(e)[:120]})")

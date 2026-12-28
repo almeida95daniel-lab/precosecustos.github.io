@@ -31,7 +31,8 @@
           "contextos": [
             "combustivel",
             "moto"
-          ]
+          ],
+          "ml": "calibrador de pneu digital"
         },
         {
           "nome": "Filtro de linha com interruptor",
@@ -72,7 +73,8 @@
           "por_que": "cozinha em menos tempo e gasta menos gás",
           "contextos": [
             "gas"
-          ]
+          ],
+          "ml": "panela de pressao"
         },
         {
           "nome": "Adaptador de tomada universal",
@@ -80,7 +82,8 @@
           "por_que": "comprar antes sai mais barato que no aeroporto ou no destino",
           "contextos": [
             "viagem"
-          ]
+          ],
+          "ml": "adaptador tomada universal viagem"
         }
       ]
     },
@@ -149,7 +152,8 @@
           "contextos": [
             "carro",
             "moto"
-          ]
+          ],
+          "ml": "calibrador de pneu digital"
         },
         {
           "nome": "Pisca-pisca de LED",
@@ -180,7 +184,8 @@
         {
           "nome": "Tomada inteligente com medidor de consumo",
           "busca": "tomada inteligente medidor de consumo",
-          "por_que": "mostra quanto o ar-condicionado, a geladeira ou o ventilador gastam de verdade, para cortar o desperdício no calor"
+          "por_que": "mostra quanto o ar-condicionado, a geladeira ou o ventilador gastam de verdade, para cortar o desperdício no calor",
+          "ml": "tomada inteligente medidor consumo"
         },
         {
           "nome": "Ventilador de teto",
@@ -227,7 +232,8 @@
           "por_que": "carro carregado pede pneu na calibragem certa: gasta menos combustível e roda mais seguro",
           "contextos": [
             "combustivel"
-          ]
+          ],
+          "ml": "calibrador de pneu digital"
         },
         {
           "nome": "Película e protetor de para-brisa",
@@ -238,6 +244,21 @@
           "nome": "Caixa térmica para viagem",
           "busca": "caixa termica",
           "por_que": "leva água e lanche e evita parar em restaurante de estrada"
+        }
+      ]
+    },
+    {
+      "nome": "Carnaval na estrada",
+      "de": "01-25",
+      "ate": "02-12",
+      "contextos": [
+        "viagem"
+      ],
+      "itens": [
+        {
+          "nome": "Garrafa térmica",
+          "busca": "garrafa termica inox",
+          "por_que": "leve água e café de casa e gaste menos nas paradas"
         }
       ]
     },
@@ -278,8 +299,28 @@
       ]
     },
     {
+      "nome": "Planejar o ano novo",
+      "de": "12-02",
+      "ate": "01-15",
+      "contextos": [
+        "dinheiro"
+      ],
+      "itens": [
+        {
+          "nome": "Caderno de controle de gastos",
+          "busca": "caderno controle de gastos",
+          "por_que": "anotar os gastos ajuda a decidir o que fazer com o 13º"
+        },
+        {
+          "nome": "Planner financeiro",
+          "busca": "planner financeiro",
+          "por_que": "ajuda a planejar as contas do começo do ano, como IPVA e IPTU"
+        }
+      ]
+    },
+    {
       "nome": "Volta às aulas",
-      "de": "01-05",
+      "de": "01-16",
       "ate": "02-28",
       "contextos": [
         "dinheiro"
@@ -289,6 +330,11 @@
           "nome": "Material escolar",
           "busca": "kit material escolar",
           "por_que": "compare o preço da lista antes de comprar na papelaria"
+        },
+        {
+          "nome": "Lancheira térmica",
+          "busca": "lancheira termica escolar",
+          "por_que": "levar o lanche de casa sai mais barato que a cantina todo dia"
         },
         {
           "nome": "Mochila escolar",
@@ -421,26 +467,6 @@
       ]
     },
     {
-      "nome": "Planejar o ano novo",
-      "de": "12-02",
-      "ate": "01-31",
-      "contextos": [
-        "dinheiro"
-      ],
-      "itens": [
-        {
-          "nome": "Caderno de controle de gastos",
-          "busca": "caderno controle de gastos",
-          "por_que": "anotar os gastos ajuda a decidir o que fazer com o 13º"
-        },
-        {
-          "nome": "Planner financeiro",
-          "busca": "planner financeiro",
-          "por_que": "ajuda a planejar as contas do começo do ano, como IPVA e IPTU"
-        }
-      ]
-    },
-    {
       "nome": "Cozinha de fim de ano",
       "de": "12-02",
       "ate": "01-31",
@@ -451,12 +477,14 @@
         {
           "nome": "Panela de pressão",
           "busca": "panela de pressao",
-          "por_que": "cozinha feijão e carnes em menos tempo e gasta menos gás"
+          "por_que": "cozinha feijão e carnes em menos tempo e gasta menos gás",
+          "ml": "panela de pressao"
         },
         {
           "nome": "Regulador de gás com manômetro",
           "busca": "regulador gas glp com manometro",
-          "por_que": "mostra quanto gás resta e evita trocar o botijão antes da hora"
+          "por_que": "mostra quanto gás resta e evita trocar o botijão antes da hora",
+          "ml": "regulador gas com manometro"
         }
       ]
     },
@@ -471,12 +499,14 @@
         {
           "nome": "Panela de pressão",
           "busca": "panela de pressao",
-          "por_que": "cozinha feijão e carnes em menos tempo, com menos gás"
+          "por_que": "cozinha feijão e carnes em menos tempo, com menos gás",
+          "ml": "panela de pressao"
         },
         {
           "nome": "Regulador de gás com manômetro",
           "busca": "regulador gas glp com manometro",
-          "por_que": "mostra quanto gás resta no botijão e ajuda a evitar troca antes da hora"
+          "por_que": "mostra quanto gás resta no botijão e ajuda a evitar troca antes da hora",
+          "ml": "regulador gas com manometro"
         }
       ]
     },
